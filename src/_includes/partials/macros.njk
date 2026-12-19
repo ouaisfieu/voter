@@ -1,0 +1,37 @@
+{# Graphique en barres horizontales, une seule série, valeurs en % #}
+{% macro bars(items, title, sub, max=40) %}
+<figure class="chart">
+  <figcaption>
+    <p class="chart-title">{{ title }}</p>
+    {% if sub %}<p class="chart-sub">{{ sub }}</p>{% endif %}
+  </figcaption>
+  <ul class="bars">
+    {%- for it in items %}
+    <li tabindex="0" data-tip="{{ it.parti }} : {{ it.valeur | pct }} %">
+      <span class="bar-label">{{ it.parti }}</span>
+      <span class="bar-track">
+        <span class="bar-fill" style="width: {{ (it.valeur / max * 100) | round(2) }}%"></span>
+        <span class="bar-value">{{ it.valeur | pct }} %</span>
+      </span>
+    </li>
+    {%- endfor %}
+  </ul>
+  <div class="chart-axis" aria-hidden="true"><span></span><span><span>0 %</span><span>{{ (max / 2) | round(0) }} %</span><span>{{ max }} %</span></span></div>
+</figure>
+{% endmacro %}
+
+{# Badge de vote #}
+{% macro vote(v) -%}
+{%- set cls = "nd" -%}
+{%- if v == "Pour" %}{% set cls = "pour" %}{% elif v == "Contre" %}{% set cls = "contre" %}{% elif v == "Abstention" %}{% set cls = "abstention" %}{% endif -%}
+<span class="vote vote--{{ cls }}">{{ v }}</span>
+{%- endmacro %}
+
+{# Pastille d'un parti (initiales, sans couleur partisane) #}
+{% macro badge(parti, size="") -%}
+<span class="party-badge{% if size %} party-badge--{{ size }}{% endif %}" aria-hidden="true">{{ parti.sigle | replace("Vlaams Belang", "VB") | replace("Les Engagés", "LE") | replace("PTB-PVDA", "PTB") | replace("Vooruit", "Vrt") | replace("Anders", "And") | replace("Groen", "Gr") | replace("Ecolo", "Eco") }}</span>
+{%- endmacro %}
+
+{% macro groupeLabel(g) -%}
+{%- if g == "fr" %}Francophone{% elif g == "nl" %}Néerlandophone{% else %}National (trois régions){% endif -%}
+{%- endmacro %}

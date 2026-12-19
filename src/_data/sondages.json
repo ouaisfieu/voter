@@ -1,0 +1,93 @@
+{
+  "dernier": {
+    "institut": "Ipsos – Grand Baromètre (Le Soir, RTL, Het Laatste Nieuws, VTM)",
+    "terrain": "12-16/12/2026 (en ligne, juste après la chute)",
+    "publication": "18/12/2026",
+    "echantillon": "2 563 personnes : 1 000 en Flandre, 1 002 en Wallonie, 561 à Bruxelles",
+    "marge": "± 3,1 points pour environ 1 000 répondants (Flandre, Wallonie) selon Bruzz ; environ ± 4,1 points à Bruxelles (calcul standard, non publié par la source)",
+    "src": ["lavenir-1812-ipsos", "bx1-ipsos", "bruzz-ipsos"]
+  },
+  "regions": [
+    {
+      "id": "flandre",
+      "nom": "Flandre",
+      "partis": ["Vlaams Belang", "N-VA", "Vooruit", "CD&V", "PVDA", "Groen", "Anders"],
+      "dernier": [
+        { "parti": "Vlaams Belang", "valeur": 30.0 },
+        { "parti": "N-VA", "valeur": 22.2 },
+        { "parti": "Vooruit", "valeur": 16.3 },
+        { "parti": "CD&V", "valeur": 13.0 },
+        { "parti": "PVDA", "valeur": 6.9 },
+        { "parti": "Groen", "valeur": 6.6 },
+        { "parti": "Anders", "valeur": 3.8 }
+      ],
+      "historique": [
+        { "label": "Ipsos – Grand Baromètre", "terrain": "n.c.", "publication": "12/06/2026", "valeurs": { "Vlaams Belang": 26.6, "N-VA": 22.3, "Vooruit": 12.9, "CD&V": 12.6, "PVDA": "≈10", "Groen": 7.0, "Anders": 6.9 }, "src": ["21news-ipsos-juin"] },
+        { "label": "Ipsos", "terrain": "n.c.", "publication": "18/09/2026", "valeurs": { "Vlaams Belang": 27.8, "N-VA": 23.0, "Vooruit": 12.9, "CD&V": 13.3, "PVDA": 10.0, "Groen": 6.2, "Anders": 6.1 }, "src": ["allepeilingen"] },
+        { "label": "Moyenne AllePeilingen", "terrain": "n.a.", "publication": "26/11/2026", "valeurs": { "Vlaams Belang": 25.9, "N-VA": 23.8, "Vooruit": 13.1, "CD&V": 12.3, "PVDA": 10.8, "Groen": 6.3, "Anders": 6.2 }, "src": ["allepeilingen"] },
+        { "label": "Flash HLN/VTM (attribué à Ipsos)", "terrain": "n.c.", "publication": "27-29/11/2026", "valeurs": { "Vlaams Belang": 28.5, "N-VA": 21.9, "Vooruit": 13.2, "CD&V": 12.4, "PVDA": 10.9, "Groen": 5.8, "Anders": "< 6" }, "src": ["vnieuws-2711", "allepeilingen"] },
+        { "label": "Ipsos – Grand Baromètre", "terrain": "12-16/12/2026", "publication": "18/12/2026", "valeurs": { "Vlaams Belang": 30.0, "N-VA": 22.2, "Vooruit": 16.3, "CD&V": 13.0, "PVDA": 6.9, "Groen": 6.6, "Anders": 3.8 }, "src": ["lavenir-1812-ipsos", "bruzz-ipsos"] }
+      ],
+      "notes": [
+        "Le PVDA à 6,9 % n'est pas une coquille : trois médias le confirment. C'est toutefois un recul de 3 à 4 points en trois semaines, au-delà de la marge d'erreur, alors que le même parti progresse fortement en Wallonie.",
+        "L'enquête académique De Stemming (UAntwerpen, terrain du 9 mars au 5 avril 2026) ne relevait par rapport à 2024 qu'un gain significatif du PVDA et une perte significative d'Anders, sans évolution significative pour la N-VA et le VB. Méthodes différentes, résultats non directement comparables."
+      ],
+      "notesSrc": [["lavenir-1812-ipsos", "bx1-ipsos", "bruzz-ipsos"], ["destemming-2026"]]
+    },
+    {
+      "id": "wallonie",
+      "nom": "Wallonie",
+      "partis": ["PS", "PTB", "MR", "Les Engagés", "Ecolo"],
+      "dernier": [
+        { "parti": "PS", "valeur": 28.1 },
+        { "parti": "PTB", "valeur": 24.5 },
+        { "parti": "MR", "valeur": 21.6 },
+        { "parti": "Les Engagés", "valeur": 14.8 },
+        { "parti": "Ecolo", "valeur": 7.2 }
+      ],
+      "historique": [
+        { "label": "Élections du 09/06/2024 (repère)", "terrain": "n.a.", "publication": "n.a.", "valeurs": { "PS": "≈22 (déduit)", "PTB": "n.d.", "MR": 28.2, "Les Engagés": "≈20", "Ecolo": 6.9 }, "src": ["rtbf-1312-saga", "lalibre-2311-dedicated"] },
+        { "label": "Ipsos – Grand Baromètre (n = 2 602, ± 3,1)", "terrain": "2-9/03/2026", "publication": "13/03/2026", "valeurs": { "PS": 27.9, "PTB": 17.0, "MR": 21.0, "Les Engagés": 19.4, "Ecolo": 7.9 }, "src": ["dh-ipsos-mars"] },
+        { "label": "Ipsos – Grand Baromètre", "terrain": "n.c.", "publication": "12/06/2026", "valeurs": { "PS": 29.0, "PTB": 16.8, "MR": 20.1, "Les Engagés": 20.2, "Ecolo": "n.d." }, "src": ["21news-ipsos-juin"] },
+        { "label": "Dedicated pour LN24", "terrain": "5-16/11/2026", "publication": "23/11/2026", "valeurs": { "PS": 27.1, "PTB": 18.2, "MR": 19.1, "Les Engagés": 16.1, "Ecolo": 8.2 }, "src": ["lalibre-2311-dedicated"] },
+        { "label": "Ipsos – Grand Baromètre", "terrain": "12-16/12/2026", "publication": "18/12/2026", "valeurs": { "PS": 28.1, "PTB": 24.5, "MR": 21.6, "Les Engagés": 14.8, "Ecolo": 7.2 }, "src": ["lavenir-1812-ipsos", "bx1-ipsos"] }
+      ],
+      "notes": [
+        "Le PTB passe de 16,8 % en juin à 24,5 % en décembre 2026 dans les sondages Ipsos.",
+        "Les résultats wallons de 2024 ne sont connus ici qu'indirectement (pourcentages déduits d'articles de presse)."
+      ],
+      "notesSrc": [["21news-ipsos-juin", "lavenir-1812-ipsos"], ["rtbf-1312-saga"]]
+    },
+    {
+      "id": "bruxelles",
+      "nom": "Bruxelles",
+      "partis": ["PTB-PVDA", "MR", "PS", "Les Engagés", "Ecolo", "DéFI"],
+      "dernier": [
+        { "parti": "PTB-PVDA", "valeur": 24.0 },
+        { "parti": "MR", "valeur": 16.6 },
+        { "parti": "PS", "valeur": 15.9 },
+        { "parti": "Les Engagés", "valeur": 10.7 },
+        { "parti": "Ecolo", "valeur": 7.7 },
+        { "parti": "DéFI", "valeur": 5.4 }
+      ],
+      "historique": [
+        { "label": "Élections 2024 (listes communes)", "terrain": "n.a.", "publication": "n.a.", "valeurs": { "PTB-PVDA": 16.75, "MR": "23,15 (MR-Open Vld)", "PS": "18,6 (PS-Vooruit)", "Les Engagés": "9,52 (avec CD&V)", "Ecolo": "11,3 (Ecolo-Groen)", "DéFI": 6.58 }, "src": ["wiki-bxl"] },
+        { "label": "Ipsos (± 4)", "terrain": "2-9/03/2026", "publication": "13/03/2026", "valeurs": { "PTB-PVDA": 25.5, "MR": 16.4, "PS": 18.4, "Les Engagés": 11.7, "Ecolo": 7.1, "DéFI": 4.5 }, "src": ["dh-ipsos-mars"] },
+        { "label": "Dedicated pour LN24 (par familles)", "terrain": "5-16/11/2026", "publication": "23/11/2026", "valeurs": { "PTB-PVDA": 22.4, "MR": "16,6 (avec Anders)", "PS": "21,1 (avec Vooruit)", "Les Engagés": "11,1 (avec CD&V)", "Ecolo": "9,6 (avec Groen)", "DéFI": "n.d." }, "src": ["lalibre-2311-dedicated"] },
+        { "label": "Ipsos, par parti (Belga, BX1)", "terrain": "12-16/12/2026", "publication": "18-19/12/2026", "valeurs": { "PTB-PVDA": 24.0, "MR": 16.6, "PS": 15.9, "Les Engagés": 10.7, "Ecolo": 7.7, "DéFI": 5.4 }, "src": ["bx1-ipsos", "lavenir-1812-ipsos"] },
+        { "label": "Ipsos, par familles (Bruzz)", "terrain": "12-16/12/2026", "publication": "19/12/2026", "valeurs": { "PTB-PVDA": 19.6, "MR": "17 (libéraux)", "PS": "18,6 (PS-Vooruit)", "Les Engagés": "n.d.", "Ecolo": "n.d.", "DéFI": "n.d." }, "src": ["bruzz-ipsos"] }
+      ],
+      "notes": [
+        "Les sources divergent sur le PTB-PVDA à Bruxelles en décembre : 24,0 % selon Belga et BX1, 19,6 % selon Bruzz. Pour le PS et le MR, les deux présentations concordent une fois les partis néerlandophones ajoutés ; pour le PTB-PVDA (liste unique), elles ne concordent pas. L'écart n'est pas résolu.",
+        "À Bruxelles, on peut voter pour une liste francophone ou néerlandophone : les partis néerlandophones (Vooruit, Anders, Groen, CD&V, N-VA, VB…) y obtiennent aussi des voix."
+      ],
+      "notesSrc": [["bx1-ipsos", "bruzz-ipsos"], ["wiki-bxl"]]
+    }
+  ],
+  "precautions": [
+    "Un sondage est une photographie à un moment donné, avec une marge d'erreur : un écart de 2 points entre deux partis peut ne pas être significatif.",
+    "Les intentions de vote ne se traduisent pas directement en sièges : ceux-ci sont attribués par circonscription, avec un seuil de 5 % et la méthode D'Hondt. Aucune projection en sièges n'a été vérifiée.",
+    "Les sondages sont présentés par région parce que les partis ne sont pas les mêmes au nord et au sud. Il n'existe pas de « sondage national » parti par parti, sauf pour le PTB-PVDA.",
+    "Les dates de terrain, la taille de l'échantillon et la méthode ne sont pas toujours publiées par les médias : nous indiquons « n.c. » (non communiqué) quand nous ne les avons pas trouvées."
+  ]
+}

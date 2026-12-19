@@ -1,0 +1,25 @@
+---
+layout: layouts/base.njk
+---
+<article class="page">
+  <header class="page-header">
+    <div class="wrap">
+      {% if kicker %}<p class="kicker">{{ kicker }}</p>{% endif %}
+      <h1>{{ title }}</h1>
+      {% if lead %}<p class="lead">{{ lead | mdi | safe }}</p>{% endif %}
+      {% if toc %}
+      <nav class="toc" aria-label="Sur cette page">
+        <p class="toc-title">Sur cette page</p>
+        <ol>
+          {%- for item in toc %}
+          <li><a href="#{{ item.id }}">{{ item.label }}</a></li>
+          {%- endfor %}
+        </ol>
+      </nav>
+      {% endif %}
+    </div>
+  </header>
+  <div class="wrap page-body">
+    {{ content | safe }}
+  </div>
+</article>

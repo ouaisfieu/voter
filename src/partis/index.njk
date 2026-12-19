@@ -1,0 +1,95 @@
+---
+layout: layouts/page.njk
+title: "Les partis"
+kicker: "Qui est qui"
+lead: "Douze partis sont représentés à la Chambre. En Belgique, les partis ne sont pas les mêmes au nord et au sud, sauf le PTB-PVDA. À Bruxelles, on peut voter pour une liste francophone ou néerlandophone."
+description: "Les 12 partis représentés à la Chambre belge : présidents, sièges, rôle dans la crise de décembre 2026 et positions."
+permalink: /partis/
+---
+{% import "partials/macros.njk" as m %}
+
+<div class="callout callout--neutral prose">
+  <span class="callout-title">Comment lire ces fiches</span>
+  <p>Les partis sont classés par groupe linguistique, puis par ordre alphabétique. « Majorité sortante » désigne les cinq partis du gouvernement De Wever (aujourd'hui en affaires courantes). Les sièges « 2024 » sont ceux obtenus aux élections du 9 juin 2024 ; les sièges « groupe 2026 » tiennent compte des départs de députés devenus indépendants (composition déduite de la presse, non lue sur le site de la Chambre). {% cite "wiki-2024", "vrt-dedecker", "vrt-lachaert" %}</p>
+</div>
+
+<div class="filter-bar" data-filter-group data-filter-target="#liste-partis" role="group" aria-label="Filtrer les partis">
+  <span class="label">Afficher :</span>
+  <button class="chip" type="button" data-filter="tous" aria-pressed="true">Tous</button>
+  <button class="chip" type="button" data-filter="fr" aria-pressed="false">Francophones</button>
+  <button class="chip" type="button" data-filter="nl" aria-pressed="false">Néerlandophones</button>
+  <button class="chip" type="button" data-filter="maj" aria-pressed="false">Majorité sortante</button>
+  <button class="chip" type="button" data-filter="opp" aria-pressed="false">Opposition</button>
+</div>
+
+<div id="liste-partis">
+{%- for g in [{ id: "fr", titre: "Partis francophones" }, { id: "national", titre: "Parti national" }, { id: "nl", titre: "Partis néerlandophones" }] %}
+  <section class="block">
+    <h2>{{ g.titre }}</h2>
+    <ul class="party-grid">
+      {%- for p in partis | where("groupe", g.id) %}
+      <li data-groupe="{% if p.groupe == 'national' %}fr nl{% else %}{{ p.groupe }}{% endif %} {% if p.statut == 'Majorité sortante' %}maj{% else %}opp{% endif %}">
+        <a class="card party-card" href="/partis/{{ p.slug }}/">
+          <div class="party-head">
+            {{ m.badge(p) }}
+            <div>
+              <h3>{{ p.sigle }}</h3>
+              <span class="small muted">{{ p.nom if p.nom != p.sigle else m.groupeLabel(p.groupe) }}</span>
+            </div>
+          </div>
+          <div class="party-meta">
+            <span class="tag{% if p.statut == 'Majorité sortante' %} tag--accent{% endif %}">{{ p.statut }}</span>
+            <span class="tag">{{ p.groupe2026 }} siège{% if p.groupe2026 > 1 %}s{% endif %} (groupe 2026)</span>
+          </div>
+          <dl class="party-facts">
+            <dt>Présidence</dt><dd>{{ p.president }}</dd>
+            <dt>Famille</dt><dd>{{ p.famille | truncate(90) }}</dd>
+            {%- if p.sondages.length %}
+            <dt>Sondage</dt><dd>{% for s in p.sondages %}{{ s.region }} {{ s.valeur | pct }} %{% if not loop.last %} · {% endif %}{% endfor %}<br><span class="small muted">Ipsos, 18/12/2026</span></dd>
+            {%- endif %}
+          </dl>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+{%- endfor %}
+</div>
+
+<section class="block">
+  <h2>La Chambre en un tableau</h2>
+  <div class="table-wrap" tabindex="0">
+    <table>
+      <caption>Composition de la Chambre (150 sièges) <span class="small">Majorité absolue : 76 sièges. La majorité Arizona compte 81 sièges au sens des groupes (82 élus en 2024 sur ses listes).</span></caption>
+      <thead><tr><th scope="col">Parti</th><th scope="col" class="num">Voix 2024 (% national)</th><th scope="col" class="num">Sièges 2024</th><th scope="col" class="num">Groupe 2026 (déduit)</th><th scope="col">Position au fédéral</th></tr></thead>
+      <tbody>
+        {%- for p in partis | sortByNum("sieges2024") %}
+        <tr{% if p.statut == "Majorité sortante" %} class="is-highlight"{% endif %}>
+          <th scope="row"><a href="/partis/{{ p.slug }}/">{{ p.sigle }}</a></th>
+          <td class="num">{{ p.voix2024 | pct(2) }}</td>
+          <td class="num">{{ p.sieges2024 }}</td>
+          <td class="num">{{ p.groupe2026 }}</td>
+          <td>{{ p.statut }}</td>
+        </tr>
+        {%- endfor %}
+        <tr><th scope="row">Indépendants (Dedecker, Lachaert)</th><td class="num">n.a.</td><td class="num">0</td><td class="num">2</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cite">Sources : {% cite "wiki-2024", "vrt-dedecker", "vrt-lachaert", "rtbf-1312-saga" %}. Participation en 2024 : 88,45 %.</p>
+</section>
+
+<section class="block prose">
+  <h2>Et les autres listes ?</h2>
+  <p>Sans siège en 2024 : Chez Nous (0,92 %), Collectif Citoyen (0,51 %), VoorU (0,62 %), Team Fouad Ahidar (0,36 % au national mais 4,78 % à Bruxelles, tout près du seuil de 5 %) et Volt (0,10 %). Aucune donnée de 2026 n'a été trouvée sur ces formations. {% cite "wiki-2024", "wiki-bxl" %}</p>
+  <h3>Communauté germanophone</h3>
+  <p>La coalition ProDG (régionaliste), CSP (chrétien-démocrate) et PFF (libéral) d'Oliver Paasch gouverne depuis juin 2024 ; SP, Vivant et Ecolo sont dans l'opposition. Pour la Chambre, les électeurs germanophones votent dans la circonscription de Liège. {% cite "belga-ostbelgien" %}</p>
+  <h3>Qui gouverne où ?</h3>
+  <ul>
+    <li><strong>Fédéral</strong> : N-VA, MR, Les Engagés, Vooruit, CD&V (affaires courantes depuis le 12/12/2026).</li>
+    <li><strong>Wallonie et Fédération Wallonie-Bruxelles</strong> : MR et Les Engagés. {% cite "wiki-dolimont" %}</li>
+    <li><strong>Région bruxelloise</strong> : gouvernement Dilliès (MR) depuis le 14/02/2026, avec MR, PS et Les Engagés côté francophone ; Groen, Vooruit, Anders et CD&V côté néerlandophone. {% cite "wiki-dillies", "moustique-bxl" %}</li>
+    <li><strong>Flandre</strong> : gouvernement Diependaele, N-VA, Vooruit et CD&V (composition de 2024, à confirmer).</li>
+  </ul>
+  <p>Les mêmes partis s'affrontent donc au fédéral tout en restant partenaires dans les régions. Une élection anticipée ne concernerait que le niveau fédéral. {% cite "lavenir-1512-pilet" %}</p>
+</section>

@@ -1,0 +1,121 @@
+---
+layout: layouts/page.njk
+title: "Comparer les partis"
+kicker: "Côte à côte"
+lead: "Les positions des douze partis, thème par thème, et leurs votes sur cinq textes marquants. Choisissez les partis et les thèmes qui vous intéressent : chaque position est datée et sourcée."
+description: "Comparateur neutre des positions des partis belges (fiscalité, indexation, pensions, chômage, santé, sortie de crise, institutions) et de leurs votes à la Chambre."
+permalink: /comparer/
+scripts: ["/assets/js/comparer.js"]
+toc:
+  - { id: "positions", label: "Positions par thème" }
+  - { id: "votes", label: "Votes à la Chambre" }
+  - { id: "lecture", label: "Ce que montrent les tableaux" }
+---
+{% import "partials/macros.njk" as m %}
+
+<div class="callout callout--neutral prose">
+  <span class="callout-title">Avant de comparer</span>
+  <p>Ce tableau ne retient que des positions <strong>sourcées et datées</strong>. « ND » signifie qu'aucune source n'a été trouvée dans cette recherche, pas que le parti n'a pas de position. Les positions de 2024 viennent de deux analyses secondaires des programmes, qui couvrent surtout les partis francophones ; les positions des partis néerlandophones sont donc moins documentées. Les propositions faites par Bart De Wever comme Premier ministre sont des compromis de coalition, pas le programme de la N-VA. {% cite "cne-2024", "fftf-2024" %}</p>
+</div>
+
+<section class="block" id="positions">
+  <h2>Positions par thème</h2>
+
+  <form id="compare-form" class="compare-controls" hidden onsubmit="return false">
+    <fieldset>
+      <legend>Partis</legend>
+      <div class="check-row">
+        {%- for p in partis %}
+        <label class="check"><input type="checkbox" name="parti" value="{{ p.slug }}" data-groupe="{% if p.groupe == 'national' %}fr nl{% else %}{{ p.groupe }}{% endif %} {% if p.statut == 'Majorité sortante' %}maj{% else %}opp{% endif %}" checked> {{ p.sigle }}</label>
+        {%- endfor %}
+      </div>
+      <div class="compare-actions">
+        <button type="button" class="link-btn" data-select="parti:all">Tous</button>
+        <button type="button" class="link-btn" data-select="parti:fr">Francophones</button>
+        <button type="button" class="link-btn" data-select="parti:nl">Néerlandophones</button>
+        <button type="button" class="link-btn" data-select="parti:maj">Majorité sortante</button>
+        <button type="button" class="link-btn" data-select="parti:opp">Opposition</button>
+        <button type="button" class="link-btn" data-select="parti:none">Aucun</button>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Thèmes</legend>
+      <div class="check-row">
+        {%- for t in themes %}
+        <label class="check"><input type="checkbox" name="theme" value="{{ t.id }}" checked> {{ t.court }}</label>
+        {%- endfor %}
+      </div>
+      <div class="compare-actions">
+        <button type="button" class="link-btn" data-select="theme:all">Tous</button>
+        <button type="button" class="link-btn" data-select="theme:none">Aucun</button>
+      </div>
+    </fieldset>
+    <p id="compare-status" class="small muted" role="status" aria-live="polite"></p>
+  </form>
+
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Tableau comparatif des positions (défilement horizontal)">
+    <table id="compare-table" class="compare-table">
+      <caption class="visually-hidden">Positions des partis par thème</caption>
+      <thead>
+        <tr>
+          <th scope="col">Thème</th>
+          {%- for p in partis %}
+          <th scope="col" data-parti="{{ p.slug }}"><a href="/partis/{{ p.slug }}/">{{ p.sigle }}</a><span class="theme-q">{{ p.statut }}</span></th>
+          {%- endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {%- for t in themes %}
+        <tr data-theme="{{ t.id }}">
+          <th scope="row">{{ t.titre }}<span class="theme-q">{{ t.question }}</span></th>
+          {%- for p in partis %}
+          {%- set pos = p.positions[t.id] %}
+          <td data-parti="{{ p.slug }}">{% if pos.texte == "ND" %}<span class="nd">ND</span>{% else %}{{ pos.texte }} {{ pos.src | cites | safe }}{% endif %}</td>
+          {%- endfor %}
+        </tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block" id="votes">
+  <h2>Votes à la Chambre (2025-2026)</h2>
+  <p class="prose">{{ votes.intro }}</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Tableau des votes (défilement horizontal)">
+    <table class="compare-table" style="min-width: 640px">
+      <caption class="visually-hidden">Votes des groupes sur cinq textes</caption>
+      <thead>
+        <tr>
+          <th scope="col">Parti</th>
+          {%- for v in votes.textes %}
+          <th scope="col">{{ v.titre }}<span class="theme-q">{{ v.date }}</span></th>
+          {%- endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {%- for p in partis %}
+        <tr>
+          <th scope="row"><a href="/partis/{{ p.slug }}/">{{ p.sigle }}</a></th>
+          {%- for v in votes.textes %}
+          <td style="min-width:auto">{{ m.vote(p.votes[v.id]) }}</td>
+          {%- endfor %}
+        </tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="cite">Sources :
+    {%- for v in votes.textes %} {{ v.titre }} {{ v.src | cites | safe }}{% if not loop.last %} ·{% endif %}{% endfor %}.
+    Ecolo et Groen forment un groupe commun.
+  </p>
+</section>
+
+<section class="block prose" id="lecture">
+  <h2>Ce que montrent ces tableaux</h2>
+  <ul>
+    <li><strong>Les clivages ne suivent pas toujours majorité et opposition.</strong> La taxe sur les plus-values a été votée par la majorité avec le PS et le PTB, qui la jugeaient pourtant trop faible ; Ecolo-Groen s'est abstenu ; VB, Anders et DéFI ont voté contre. Sur le regroupement familial, VB et Open Vld ont voté avec la majorité. Sur le nucléaire, l'opposition de gauche s'est divisée. {% cite "dh-plusvalues", "rtbf-chomage-1807", "btimes-nucleaire" %}</li>
+    <li><strong>Certains partis ont changé de position.</strong> Le MR voulait en 2024 maintenir l'exonération des plus-values sur actions, puis a voté la taxe, présentée comme un compromis de coalition. Vooruit avait accepté le plafonnement de l'index en novembre 2025 avant d'en faire une ligne rouge un an plus tard. Les Engagés sont passés d'une taxe « one shot » en 2024 à une demande chiffrée de 1 à 1,5 milliard. {% cite "fftf-2024", "rtbf-budget-nov2025", "21news-0111" %}</li>
+    <li><strong>Trois axes plutôt qu'un.</strong> Le MR et la N-VA, alliés sur le refus de nouveaux impôts, s'opposent sur la révision de la Constitution. Les Engagés et Vooruit, proches sur la contribution du capital, se sont retrouvés dans des camps différents lors de la dernière nuit, selon le récit de Rousseau. Une lecture purement gauche-droite induirait en erreur : budget, institutions et sortie de crise sont trois questions distinctes.</li>
+  </ul>
+</section>

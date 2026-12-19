@@ -1,0 +1,70 @@
+---
+layout: layouts/page.njk
+title: "Méthode et sources"
+kicker: "Transparence"
+lead: "Comment ce site a été construit, ce qu'il garantit et ce qu'il ne sait pas encore. Toutes les sources utilisées sont listées ci-dessous."
+description: "Méthode, règles de neutralité, points à vérifier et liste complète des sources du site Voter en connaissance de cause."
+permalink: /methode/
+toc:
+  - { id: "principes", label: "Nos principes" }
+  - { id: "recherche", label: "Comment la recherche a été menée" }
+  - { id: "a-verifier", label: "Points à vérifier" }
+  - { id: "sources", label: "Toutes les sources" }
+  - { id: "contribuer", label: "Signaler une erreur" }
+---
+<section class="block prose" id="principes">
+  <h2>Nos principes</h2>
+  <ul>
+    <li><strong>Aucune consigne de vote.</strong> Le site décrit des faits, des positions et des votes ; il ne recommande aucun parti.</li>
+    <li><strong>Même traitement pour tous.</strong> Chaque parti a une fiche de même structure. Les partis sont classés par groupe linguistique puis par ordre alphabétique. Aucune couleur partisane n'est utilisée.</li>
+    <li><strong>Tout est sourcé et daté.</strong> Chaque information renvoie à sa source. Les positions sont attribuées à ceux qui les expriment.</li>
+    <li><strong>Les incertitudes sont visibles.</strong> Une information qui ne repose que sur le titre d'un article est marquée <span class="cite-flag">titre seul</span> ; une source anonyme, partisane ou unique est signalée de la même façon. Quand rien n'a été trouvé, nous écrivons « ND » plutôt que de deviner.</li>
+    <li><strong>Les versions concurrentes sont exposées.</strong> Sur la responsabilité de la chute, par exemple, nous présentons les trois récits sans trancher.</li>
+    <li><strong>Premier ministre ≠ parti.</strong> Les propositions de Bart De Wever comme chef d'un gouvernement de coalition sont distinguées du programme de la N-VA.</li>
+  </ul>
+</section>
+
+<section class="block prose" id="recherche">
+  <h2>Comment la recherche a été menée</h2>
+  <p>Le contenu repose sur une recherche documentaire menée le {{ site.updatedLabel }} à partir de la presse belge francophone et néerlandophone (RTBF, Le Soir, La Libre, L'Avenir, DH, L'Echo, VRT NWS, Bruzz, De Standaard…), de médias internationaux, de sources officielles (Constitution, Chambre, SPF Intérieur, SPF Affaires étrangères, Banque nationale, Commission européenne, INASTI) et d'analyses de politologues (CRISP, ULB, UAntwerpen).</p>
+  <p>Limites connues : certains articles payants n'ont été lus qu'en partie ; certains sites bloquent la consultation automatique ; une partie des faits ne repose donc que sur des titres, signalés comme tels. Les positions thématiques des partis néerlandophones sont moins documentées que celles des partis francophones. Le <a href="{{ site.repo }}/blob/main/docs/recherche-crise-politique-belge-2026.md">rapport de recherche complet</a> accompagne le code source du site.</p>
+  <p>Ce site a été conçu comme une base à <strong>mettre à jour</strong> : la date de l'élection, la liste des articles à réviser, les programmes 2027 et les nouveaux tests électoraux restent à venir.</p>
+</section>
+
+<section class="block" id="a-verifier">
+  <h2>Points à vérifier</h2>
+  <p class="prose">État des sources au {{ site.updatedLabel }}. Ces points sont signalés dans le texte là où ils apparaissent.</p>
+  <div class="table-wrap" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Point</th><th scope="col">État des sources</th><th scope="col">Statut</th><th scope="col">Où vérifier</th></tr></thead>
+      <tbody>
+        {%- for v in verifier %}
+        <tr><th scope="row">{{ v.point }}</th><td>{{ v.etat }}</td><td><span class="tag tag--warn">{{ v.statut }}</span></td><td>{{ v.ou }}</td></tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block" id="sources">
+  <h2>Toutes les sources ({{ sources.length }})</h2>
+  {%- set categories = ["Officiel", "Crise", "Budget", "Enjeux", "Partis", "Sondages", "Scénarios", "Voter", "S'informer"] %}
+  {%- for cat in categories %}
+  {%- set items = sources | where("categorie", cat) %}
+  {%- if items.length %}
+  <details class="more"{% if loop.first %} open{% endif %}>
+    <summary>{{ cat }} ({{ items.length }})</summary>
+    <ul class="small">
+      {%- for s in items %}
+      <li><strong>{{ s.media }}</strong>{% if s.date %} ({{ s.date }}){% endif %} : <a href="{{ s.url }}" rel="noopener">{{ s.titre }}</a>{% if s.fiabilite %} <span class="cite-flag">{{ s.fiabilite }}</span>{% endif %}</li>
+      {%- endfor %}
+    </ul>
+  </details>
+  {%- endif %}
+  {%- endfor %}
+</section>
+
+<section class="block prose" id="contribuer">
+  <h2>Signaler une erreur ou proposer une mise à jour</h2>
+  <p>Vous avez repéré une erreur, une information dépassée ou une source manquante ? <a href="{{ site.repo }}/issues">Ouvrez un ticket</a> en indiquant la page concernée et, si possible, une source. Le code et les données du site sont publics : <a href="{{ site.repo }}">{{ site.repo | replace("https://", "") }}</a>.</p>
+</section>

@@ -1,0 +1,206 @@
+---
+layout: layouts/page.njk
+title: "Les enjeux"
+kicker: "Comprendre"
+lead: "Le gouvernement est tombé sur le budget, mais ce qui se joue va bien au-delà : déficit et dette, indexation des salaires, pensions, chômage, soins de santé, fiscalité. Ce qui est déjà voté, ce qui était sur la table, et ce que chaque camp en dit."
+description: "Finances publiques belges, réformes déjà votées (chômage, pensions, plus-values), indexation et mobilisation sociale. Les enjeux de la crise de décembre 2026."
+permalink: /enjeux/
+scripts: []
+toc:
+  - { id: "questions", label: "Les grandes questions" }
+  - { id: "finances", label: "Déficit et dette" }
+  - { id: "indexation", label: "Indexation" }
+  - { id: "chomage", label: "Chômage" }
+  - { id: "pensions", label: "Pensions" }
+  - { id: "fiscalite", label: "Fiscalité" }
+  - { id: "social", label: "Syndicats et patronat" }
+---
+{% import "partials/macros.njk" as m %}
+
+<section class="block" id="questions">
+  <h2>Les grandes questions de ce scrutin</h2>
+  <p class="prose">Ces questions ne sont pas des consignes : ce sont les arbitrages sur lesquels les partis s'opposent. Les <a href="/comparer/">positions de chacun</a> sont détaillées dans le comparateur.</p>
+  <ul class="cards">
+    <li><div class="card"><h3>Combien et comment assainir ?</h3><p>Faut-il viser 10 milliards d'ici 2029, ou davantage comme le suggère la Banque nationale (environ 25) ? Et à quel rythme ?</p></div></li>
+    <li><div class="card"><h3>Économies ou nouvelles recettes ?</h3><p>Le MR refuse de nouvelles recettes au-delà d'un neuvième de l'effort ; Vooruit, Les Engagés, le PS et le PTB veulent faire davantage contribuer les grandes fortunes.</p></div></li>
+    <li><div class="card"><h3>Toucher à l'indexation ?</h3><p>Déjà plafonnée pour les revenus élevés en 2026 et 2028, l'indexation automatique a été la principale ligne de rupture.</p></div></li>
+    <li><div class="card"><h3>Quelle place pour les soins de santé ?</h3><p>L'offre finale comptait près de 1,5 milliard d'économies en santé, que Vooruit jugeait excessives.</p></div></li>
+    <li><div class="card"><h3>Garder ou défaire les réformes votées ?</h3><p>Chômage limité dans le temps, réforme des pensions, taxe sur les plus-values : elles sont en vigueur, mais contestées par une partie des partis.</p></div></li>
+    <li><div class="card"><h3>Réformer l'État ?</h3><p>La voie choisie pour aller aux élections, l'article 195, permettrait à la prochaine législature de réviser la Constitution.</p></div></li>
+  </ul>
+</section>
+
+<section class="block" id="finances">
+  <h2>Sans nouvelles mesures, le déficit filerait vers 6,4 % du PIB en 2029</h2>
+  <div class="prose">
+    <p>Les deux principales institutions de prévision s'accordent sur la tendance : le déficit se creuse après 2026 et la dette se dirige vers 115-117 % du PIB. Leurs chiffres diffèrent toutefois, parce que leurs dates d'arrêt et hypothèses diffèrent. Les projections de la Banque nationale (BNB), arrêtées fin novembre, n'incluent pas le paquet de 10 milliards. {% cite "bnb-projections", "ce-previsions" %}</p>
+  </div>
+  <div class="chart-grid">
+    {{ m.bars([
+      { parti: "2025", valeur: 5.2 },
+      { parti: "2026", valeur: 4.7 },
+      { parti: "2027", valeur: 5.1 },
+      { parti: "2028", valeur: 5.8 },
+      { parti: "2029", valeur: 6.4 }
+    ], "Déficit public projeté par la BNB", "En % du PIB, sans nouvelles mesures (projections de décembre 2026 ; 2025 = réalisé)", 8) }}
+    {{ m.bars([
+      { parti: "2025", valeur: 108.1 },
+      { parti: "2026", valeur: 109.3 },
+      { parti: "2027", valeur: 110.5 },
+      { parti: "2028", valeur: 113.4 },
+      { parti: "2029", valeur: 117.0 }
+    ], "Dette publique projetée par la BNB", "En % du PIB, sans nouvelles mesures (projections de décembre 2026)", 140) }}
+  </div>
+  <div class="table-wrap" tabindex="0">
+    <table>
+      <caption>Projections comparées <span class="small">En % du PIB, sauf mention. n.d. : non disponible.</span></caption>
+      <thead><tr><th scope="col">Indicateur</th><th scope="col" class="num">2025</th><th scope="col" class="num">2026</th><th scope="col" class="num">2027</th><th scope="col" class="num">2028</th><th scope="col" class="num">2029</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Solde public – BNB (12/2026)</th><td class="num">-5,2</td><td class="num">-4,7</td><td class="num">-5,1</td><td class="num">-5,8</td><td class="num">-6,4</td></tr>
+        <tr><th scope="row">Solde public – Commission (17/11/2026)</th><td class="num">n.d.</td><td class="num">-5,2</td><td class="num">-5,5</td><td class="num">-5,7</td><td class="num">n.d.</td></tr>
+        <tr><th scope="row">Dette publique – BNB</th><td class="num">108,1</td><td class="num">109,3</td><td class="num">110,5</td><td class="num">113,4</td><td class="num">117,0</td></tr>
+        <tr><th scope="row">Dette publique – Commission</th><td class="num">n.d.</td><td class="num">111,2</td><td class="num">113,4</td><td class="num">115,8</td><td class="num">n.d.</td></tr>
+        <tr><th scope="row">Inflation (IPCH) – BNB, %</th><td class="num">3,0</td><td class="num">3,7</td><td class="num">3,8</td><td class="num">1,6</td><td class="num">1,3</td></tr>
+        <tr><th scope="row">Croissance réelle – BNB, %</th><td class="num">0,9</td><td class="num">0,8</td><td class="num">0,9</td><td class="num">1,1</td><td class="num">1,2</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cite">Sources : {% cite "bnb-projections", "ce-previsions" %}</p>
+  <div class="prose">
+    <h3>Ce qu'en disent les institutions</h3>
+    <ul>
+      <li>La Belgique fait l'objet d'une <strong>procédure européenne pour déficit excessif depuis juillet 2024</strong>. Selon le Brussels Times (source unique sur ce point), l'objectif serait un déficit de 2,1 % en 2029. {% cite "bsignal-1212", "btimes-1711" %}</li>
+      <li>Mi-avril 2026, <strong>Moody's a abaissé la note de la Belgique</strong> de Aa3 à A1, en estimant que les mesures du gouvernement ne stabiliseraient pas la dette. La Wallonie a été dégradée dans la foulée (de A3 à Baa1). Le taux à dix ans tourne autour de 4 %. {% cite "lalibre-2104-moodys", "bsignal-1212" %}</li>
+      <li>Le 18 décembre, le gouverneur de la BNB Pierre Wunsch a déclaré que « l'argent est épuisé ». Selon lui, les 10 milliards « auraient suffi à rassurer les marchés », mais il faudrait environ <strong>25 milliards</strong> (environ 5 par an) pour repasser sous 3 %. Il prévient que les partis qui promettraient plus de dépenses et moins d'impôts « ne seront pas crédibles ». {% cite "bsignal-1812-wunsch", "lalibre-1812-wunsch" %}</li>
+      <li>La <strong>défense</strong> ajoute une pression : 1,6 % du PIB en 2026 et 1,9 % en 2028 en comptabilité nationale selon la Commission ; le gouvernement parle de 2 % selon la définition de l'OTAN. Les deux chiffres ne reposent pas sur la même définition. {% cite "ce-previsions", "vrt-defense" %}</li>
+      <li>Les <strong>Régions</strong> sont aussi sous pression : S&P maintient Bruxelles à A avec perspective négative ; la Flandre restait à 865 millions de l'équilibre en février 2026. {% cite "lalibre-2909-sp", "vrt-flandre-budget" %}</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="indexation">
+  <h2>L'indexation, point de rupture et enjeu de pouvoir d'achat</h2>
+  <div class="prose">
+    <p>L'indexation automatique adapte salaires, allocations et pensions à l'évolution des prix. La règle <strong>déjà adoptée</strong> (accord de novembre 2025, votée le 29 mai 2026) la limite à un montant forfaitaire au-delà de <strong>4 000 € bruts</strong> pour les salaires et de <strong>2 000 € bruts</strong> pour les allocations et pensions, en 2026 et en 2028. {% cite "rtbf-budget-nov2025", "vrt-index-limitee" %}</p>
+    <div class="callout">
+      <span class="callout-title">Exemple</span>
+      <p>Pour un salaire de 5 000 € bruts et un index de 2 %, la hausse est de 80 € au lieu de 100 €. Pour un salaire de 3 000 €, rien ne change : la hausse reste de 60 €.</p>
+    </div>
+    <p>L'offre refusée en décembre y ajoutait trois mesures (lissage de l'indice santé, report de l'indexation, adaptation limitée à 1 % du revenu d'intégration et des allocations ONEM), soit environ 730 millions en 2029. Pour un chroniqueur de la RTBF, ces mécanismes se rapprochent d'un saut d'index. Les présidents du MR, des Engagés et du CD&V affirment au contraire qu'aucun saut d'index n'était prévu. {% cite "rtbf-3011", "lavenir-1312-weekend" %}</p>
+    <p>Avec une inflation projetée à 3,7 % en 2026 et 3,8 % en 2027, chaque report d'indexation coûte davantage aux ménages, et rapporte davantage au budget, qu'en période d'inflation faible (déduction tirée des projections de la BNB, pas une estimation publiée). <strong>Aucune étude indépendante de l'effet net des mesures sur le pouvoir d'achat n'a été trouvée</strong> : la limitation de l'indexation et la hausse de certains impôts indirects réduisent le revenu disponible, la hausse de la quotité exemptée l'augmente. {% cite "bnb-projections" %}</p>
+  </div>
+</section>
+
+<section class="block" id="chomage">
+  <h2>Chômage limité dans le temps : une réforme déjà en vigueur</h2>
+  <div class="prose">
+    <p>La <strong>limitation des allocations de chômage dans le temps</strong> a été votée dans la loi-programme de la nuit du 17 au 18 juillet 2025, par la majorité contre l'opposition, l'Open Vld (aujourd'hui Anders) s'abstenant. Les Engagés ont obtenu que la compensation versée aux CPAS passe de 234 à 300 millions pour 2026 et 2027. {% cite "rtbf-chomage-1807" %}</p>
+    <p>Le suivi publié par l'ONEM début décembre 2026 fournit des arguments à chaque camp. L'ONEM précise que ce suivi n'est pas une évaluation de la réforme. {% cite "bx1-onem" %}</p>
+  </div>
+  <div class="table-wrap" tabindex="0">
+    <table>
+      <caption>Suivi de la limitation du chômage (ONEM, décembre 2026)</caption>
+      <thead><tr><th scope="col">Indicateur</th><th scope="col" class="num">Nombre</th></tr></thead>
+      <tbody>
+        <tr><td>Personnes concernées par la limitation, janvier 2026</td><td class="num">≈ 295 000</td></tr>
+        <tr><td>Personnes concernées au 30 septembre 2026</td><td class="num">&lt; 147 000</td></tr>
+        <tr><td>Personnes arrivées en fin de droits</td><td class="num">137 130</td></tr>
+        <tr><td>… dont emploi salarié trouvé</td><td class="num">19 687</td></tr>
+        <tr><td>… dont lancées comme indépendants</td><td class="num">1 579</td></tr>
+        <tr><td>… dont revenu d'intégration (CPAS) obtenu</td><td class="num">59 089</td></tr>
+        <tr><td>Demandes de revenu d'intégration refusées</td><td class="num">13 688</td></tr>
+        <tr><td>Sorties du 1<sup>er</sup> semestre introuvables dans les données (emploi, sécurité sociale, RIS)</td><td class="num">27 582 (31,4 %)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="two-col">
+    <div class="panel"><h3>Ce que dit le ministre</h3><p>Le ministre de l'Emploi David Clarinval (MR) souligne que 27,3 % des personnes arrivées en fin de droits en avril travaillaient en septembre. {% cite "bx1-onem" %}</p></div>
+    <div class="panel"><h3>Ce que dit l'opposition</h3><p>Le PS parle d'un « échec » de la réforme (3 décembre 2026). {% cite "dh-ps-chomage" %}</p></div>
+  </div>
+</section>
+
+<section class="block" id="pensions">
+  <h2>Pensions : la réforme Jambon votée en mai 2026</h2>
+  <div class="prose">
+    <p>La réforme des pensions portée par Jan Jambon (N-VA) a été votée dans la nuit du 28 au 29 mai 2026, par la majorité contre l'opposition, Anders s'abstenant. Elle a été publiée au Moniteur belge le 1<sup>er</sup> juin. L'âge légal reste à 67 ans. {% cite "inasti-pensions", "rtbf-pensions" %}</p>
+    <p>Selon un résumé de presse (à vérifier dans le texte de loi), la pension anticipée devient possible à 60 ans après 42 ans de carrière, une année compte comme complète à partir de 156 jours au lieu de 104, les militaires et cheminots sont progressivement alignés sur le régime général et la pension des fonctionnaires est calculée sur toute la carrière. {% cite "dh-pensions" %}</p>
+    <p>Un <strong>malus</strong> s'applique à partir de 2027 en cas de départ anticipé, sauf si l'on a 35 années d'au moins 156 jours effectivement prestés et 7 020 jours au total. Il ne s'applique jamais à l'âge légal. Son taux dépend de l'année de naissance : {% cite "inasti-pensions" %}</p>
+  </div>
+  <div class="two-col">
+    <div class="table-wrap" tabindex="0">
+      <table>
+        <caption>Malus par année de départ anticipé</caption>
+        <thead><tr><th scope="col">Année de naissance</th><th scope="col" class="num">Malus</th></tr></thead>
+        <tbody>
+          <tr><td>1960 ou avant</td><td class="num">0 %</td></tr>
+          <tr><td>1961 à 1965</td><td class="num">2 %</td></tr>
+          <tr><td>1966 à 1974</td><td class="num">4 %</td></tr>
+          <tr><td>1975 et après</td><td class="num">5 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" tabindex="0">
+      <table>
+        <caption>Bonus par année travaillée au-delà de l'âge légal</caption>
+        <thead><tr><th scope="col">Année de naissance</th><th scope="col" class="num">Bonus</th></tr></thead>
+        <tbody>
+          <tr><td>1962 ou avant</td><td class="num">2 %</td></tr>
+          <tr><td>1963 à 1972</td><td class="num">4 %</td></tr>
+          <tr><td>1973 et après</td><td class="num">5 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <p class="prose">La FEB a qualifié la réforme de « nécessaire ». La FGTB la juge « juridiquement fragile » et le PTB coordonne un recours collectif ; des syndicats ont annoncé des recours devant la Cour constitutionnelle, dont le dépôt effectif n'a pas été vérifié. {% cite "dh-pensions", "cgsp-pensions" %}</p>
+</section>
+
+<section class="block" id="fiscalite">
+  <h2>Fiscalité : ce qui a déjà changé</h2>
+  <ul class="prose">
+    <li><strong>Taxe de 10 % sur les plus-values</strong> sur actifs financiers des particuliers, votée le 3 avril 2026 et applicable au 1<sup>er</sup> janvier 2026, avec une exonération annuelle de 10 000 € par personne. Fait notable : PS et PTB ont voté pour avec la majorité, Ecolo-Groen s'est abstenu, VB, Anders et DéFI ont voté contre (source unique pour le détail des votes). {% cite "dh-plusvalues", "itaa-arizona" %}</li>
+    <li><strong>Quotité exemptée d'impôt</strong> portée à 11 550 € pour l'exercice d'imposition 2027 ; l'objectif de 15 600 € est reporté à 2030. Le quotient conjugal sera réduit de moitié d'ici 2029. {% cite "itaa-arizona" %}</li>
+    <li><strong>TVA</strong> : passent de 6 à 12 % les séjours en hôtel et camping, le sport, les activités récréatives et les repas à emporter ou livrés ; les boissons non alcoolisées dans l'horeca passent de 21 à 12 %. {% cite "rtbf-budget-nov2025" %}</li>
+    <li><strong>Taxe sur les comptes-titres</strong> doublée, de 0,15 à 0,30 %, et taxe bancaire de 150 millions par an. {% cite "rtbf-budget-nov2025" %}</li>
+    <li>En santé, une dizaine de mesures sur les malades de longue durée doivent rapporter 1,9 milliard d'ici 2029. La Justice reçoit environ un milliard de plus, dont 600 millions surtout pour la surpopulation carcérale. {% cite "rtbf-budget-nov2025" %}</li>
+  </ul>
+  <p class="prose">Sur la table de la dernière négociation, mais non adoptés : contribution supplémentaire des plus grandes fortunes (1,1 à 1,5 Md€ selon les versions), taxation progressive des comptes-titres au-delà d'un million, précompte mobilier à 33 % sur les gros revenus mobiliers. Une hausse de la TVA de 21 à 22 % avait été écartée dès l'été. {% cite "rtbf-3011", "lavenir-1312-weekend", "lavenir-1212-tva" %}</p>
+</section>
+
+<section class="block" id="social">
+  <h2>Syndicats et patronat lisent la chute en sens opposés</h2>
+  <div class="table-wrap" tabindex="0">
+    <table>
+      <caption>Grandes mobilisations contre la politique du gouvernement <span class="small">Chiffres de participation selon la police et selon les organisateurs.</span></caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Action</th><th scope="col">Participation</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+        <tr><td>13/02/2025</td><td>Grève et manifestation nationale</td><td>Manifestation de masse</td><td>{% cite "apnews-1302" %}</td></tr>
+        <tr><td>Fin novembre 2025</td><td>Grève nationale de trois jours</td><td>≈ 300 000 au total (chiffre variable selon les sources)</td><td>{% cite "moustique-manifs" %}</td></tr>
+        <tr><td>12/05/2026</td><td>Manifestation nationale</td><td>40 000 (police) – 75 000 (syndicats)</td><td>{% cite "lavenir-0910-manif" %}</td></tr>
+        <tr><td>09/10/2026</td><td>« Pas dans nos poches » (FGTB, CSC)</td><td>30 000 (police) – 50 000 (FGTB)</td><td>{% cite "lavenir-0910-manif" %}</td></tr>
+        <tr><td>23/11/2026</td><td>Front commun CSC-FGTB-Synova ; espace aérien fermé</td><td>50 000 – 70 000</td><td>{% cite "lavenir-2311-manif" %}</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="two-col">
+    <div class="panel">
+      <h3>Côté syndicats</h3>
+      <ul>
+        <li>La FGTB voit dans la démission « l'occasion de changer de cap ».</li>
+        <li>La CSC juge le déficit « alarmant » mais refuse des économies « sur le dos des travailleurs ».</li>
+        <li>Synova se dit « profondément déçu ».</li>
+        <li>La Coalition Climat regrette l'absence du climat dans les discussions.</li>
+      </ul>
+      <p>{% cite "rtbf-1212-reactions", "dh-1912-csc" %}</p>
+    </div>
+    <div class="panel">
+      <h3>Côté employeurs</h3>
+      <ul>
+        <li>La FEB (Pieter Timmermans) prévient que « les problèmes de ce pays ne disparaîtront pas pour autant ».</li>
+        <li>Febelfin réclame une « politique budgétaire crédible ».</li>
+        <li>L'UCM parle d'« une folie » : 74,6 % des PME wallonnes et bruxelloises interrogées disent que la crise nuit déjà à leur activité.</li>
+        <li>Voka appelle à éviter des élections anticipées ; Agoria juge le moment « le pire possible ».</li>
+      </ul>
+      <p>{% cite "rtbf-1212-reactions", "bsignal-1212" %}</p>
+    </div>
+  </div>
+</section>
