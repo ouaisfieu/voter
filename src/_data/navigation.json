@@ -3,6 +3,7 @@
     { "url": "/crise/", "label": "La crise" },
     { "url": "/enjeux/", "label": "Les enjeux" },
     { "url": "/partis/", "label": "Les partis" },
+    { "url": "/test/", "label": "Test d'affinité" },
     { "url": "/comparer/", "label": "Comparer" },
     { "url": "/sondages/", "label": "Sondages" },
     { "url": "/scenarios/", "label": "Et maintenant ?" },

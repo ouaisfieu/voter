@@ -1,0 +1,1472 @@
+{
+  "maj": "19/12/2026",
+  "themes": {
+    "budget": "Budget et fiscalité",
+    "social": "Emploi et sécurité sociale",
+    "energie": "Énergie",
+    "migration": "Migration",
+    "institutions": "Institutions",
+    "securite": "Défense",
+    "societe": "Société"
+  },
+  "libelles": {
+    "avis": {
+      "1": "D'accord",
+      "0": "Nuancé",
+      "-1": "Pas d'accord"
+    },
+    "classes": {
+      "1": "pour",
+      "0": "abstention",
+      "-1": "contre"
+    },
+    "bases": {
+      "programme": "Programme du parti",
+      "site": "Site du parti",
+      "comparatif": "Analyse externe du programme",
+      "vote": "Vote à la Chambre",
+      "declaration": "Déclaration d'un dirigeant"
+    }
+  },
+  "affirmations": [
+    {
+      "id": "budget",
+      "theme": "budget",
+      "texte": "Pour réduire le déficit, l'État doit d'abord faire des économies plutôt que lever de nouveaux impôts.",
+      "contexte": "Sans nouvelles mesures, le déficit se creuserait après 2026. Le gouvernement sortant cherchait 10 milliards d'euros d'ici 2029 et s'est divisé sur la part des économies et celle des nouvelles recettes.",
+      "src": [
+        "rtbf-chrono",
+        "lavenir-1212-bataille"
+      ]
+    },
+    {
+      "id": "fortune",
+      "theme": "budget",
+      "texte": "Il faut instaurer un impôt sur les grandes fortunes.",
+      "contexte": "La « contribution des épaules les plus larges » a été l'un des points de rupture de la nuit du 11 au 12 décembre 2026.",
+      "src": [
+        "lavenir-1212-bataille"
+      ]
+    },
+    {
+      "id": "plusvalues",
+      "theme": "budget",
+      "texte": "Les plus-values réalisées sur les actions doivent être taxées.",
+      "contexte": "La Chambre a voté le 3 avril 2026 une taxe de 10 % sur les plus-values, avec des exonérations.",
+      "src": [
+        "dh-plusvalues"
+      ]
+    },
+    {
+      "id": "index",
+      "theme": "social",
+      "texte": "L'indexation automatique des salaires et des allocations doit être maintenue telle quelle.",
+      "contexte": "Les salaires et allocations suivent automatiquement les prix. Un plafonnement partiel a été décidé fin 2025, et un gel a été proposé en octobre 2026.",
+      "src": [
+        "rtbf-budget-nov2025",
+        "lavenir-1212-tva"
+      ]
+    },
+    {
+      "id": "chomage",
+      "theme": "social",
+      "texte": "Les allocations de chômage doivent être limitées dans le temps.",
+      "contexte": "La limitation a été votée en juillet 2025. La prochaine majorité pourra la confirmer, la modifier ou l'abroger.",
+      "src": [
+        "rtbf-chomage-1807"
+      ]
+    },
+    {
+      "id": "pension",
+      "theme": "social",
+      "texte": "L'âge légal de la pension doit revenir à 65 ans.",
+      "contexte": "L'âge légal passera à 67 ans en 2030. La réforme de mai 2026 maintient cet objectif et ajoute un malus en cas de départ anticipé.",
+      "src": [
+        "inasti-pensions",
+        "rtbf-pensions"
+      ]
+    },
+    {
+      "id": "nucleaire",
+      "theme": "energie",
+      "texte": "La Belgique doit construire de nouvelles centrales nucléaires, y compris de petits réacteurs (SMR).",
+      "contexte": "La loi de sortie du nucléaire a été abrogée en mai 2025. La question est maintenant de savoir s'il faut construire de nouveaux réacteurs.",
+      "src": [
+        "btimes-nucleaire"
+      ]
+    },
+    {
+      "id": "regroupement",
+      "theme": "migration",
+      "texte": "Les conditions du regroupement familial doivent être durcies.",
+      "contexte": "Des conditions plus strictes ont été votées le 17 juillet 2025.",
+      "src": [
+        "bt-regroupement"
+      ]
+    },
+    {
+      "id": "asile",
+      "theme": "migration",
+      "texte": "La politique d'asile doit devenir plus stricte.",
+      "contexte": "Il s'agit des procédures, des retours et des conditions d'accueil des demandeurs d'asile.",
+      "src": [
+        "belga-asile"
+      ]
+    },
+    {
+      "id": "regions",
+      "theme": "institutions",
+      "texte": "Une nouvelle réforme de l'État doit transférer davantage de compétences aux Régions et Communautés.",
+      "contexte": "La N-VA fait du confédéralisme son premier objectif. D'autres partis veulent au contraire refédéraliser certaines compétences, comme la santé.",
+      "src": [
+        "nva-programme-2024",
+        "defi-axe1"
+      ]
+    },
+    {
+      "id": "defense",
+      "theme": "securite",
+      "texte": "La Belgique doit augmenter rapidement ses dépenses militaires.",
+      "contexte": "En 2024, la trajectoire prévue visait 2 % du PIB en 2035. Certains partis voulaient y arriver beaucoup plus vite, d'autres garder ce rythme ou ne pas augmenter.",
+      "src": [
+        "belga-otan"
+      ]
+    },
+    {
+      "id": "neutralite",
+      "theme": "societe",
+      "texte": "Les agents des services publics en contact avec le public ne doivent pas porter de signes religieux visibles.",
+      "contexte": "Le débat oppose la « neutralité exclusive » (interdiction) et la « neutralité inclusive » (autorisation), avec des positions intermédiaires pour les seules fonctions d'autorité.",
+      "src": [
+        "dh-voile-2021"
+      ]
+    },
+    {
+      "id": "cannabis",
+      "theme": "societe",
+      "texte": "La production et la vente de cannabis doivent être légalisées et encadrées par l'État.",
+      "contexte": "Plusieurs partis proposent un marché réglementé, sur le modèle canadien notamment ; d'autres veulent maintenir l'interdiction.",
+      "src": [
+        "belga-drogues"
+      ]
+    }
+  ],
+  "positions": {
+    "defi": {
+      "budget": {
+        "pos": null,
+        "texte": "Aucune position générale trouvée sur l'arbitrage entre économies et impôts.",
+        "src": [
+          "defi-axe1"
+        ],
+        "base": "programme"
+      },
+      "fortune": {
+        "pos": -1,
+        "texte": "Contre l'impôt sur la fortune ; propose plutôt un précompte unique de 25 % sur tous les revenus du capital.",
+        "src": [
+          "cne-2024",
+          "fftf-2024"
+        ],
+        "base": "comparatif"
+      },
+      "plusvalues": {
+        "pos": 1,
+        "texte": "Précompte unique de 25 % sur tous les revenus du capital, plus-values comprises.",
+        "src": [
+          "fftf-2024"
+        ],
+        "base": "comparatif"
+      },
+      "index": {
+        "pos": null,
+        "texte": "Aucune position trouvée dans les sources consultées.",
+        "src": [],
+        "base": "programme"
+      },
+      "chomage": {
+        "pos": -1,
+        "texte": "Pas de limitation dans le temps ; « bouclier social » portant les allocations à 1 300 €.",
+        "src": [
+          "belga-chomage",
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "pension": {
+        "pos": -1,
+        "texte": "Contre le retour de l'âge légal à 65 ans.",
+        "src": [
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "nucleaire": {
+        "pos": 1,
+        "texte": "Prolonger Doel 4 et Tihange 3 de vingt ans, investir dans les SMR et le nucléaire de nouvelle génération, avec de nouvelles centrales « à l'horizon 2040 ».",
+        "src": [
+          "defi-nucleaire"
+        ],
+        "base": "site"
+      },
+      "regroupement": {
+        "pos": -1,
+        "texte": "A voté contre le durcissement le 17/07/2025. Le programme ne traite que de l'interdiction d'enfermer des enfants en centre fermé.",
+        "src": [
+          "bt-regroupement",
+          "defi-axe1"
+        ],
+        "base": "vote"
+      },
+      "asile": {
+        "pos": 0,
+        "texte": "Pour une gestion de l'asile « humaine, durable et efficace », une politique européenne commune et des critères de régularisation clairs.",
+        "src": [
+          "defi-axe1"
+        ],
+        "base": "programme"
+      },
+      "regions": {
+        "pos": -1,
+        "texte": "Contre le confédéralisme ; veut refédéraliser la santé, la sécurité sociale et la lutte contre la pauvreté.",
+        "src": [
+          "defi-axe1"
+        ],
+        "base": "programme"
+      },
+      "defense": {
+        "pos": 1,
+        "texte": "Investir 2 % du PIB dans la Défense.",
+        "src": [
+          "defi-axe1"
+        ],
+        "base": "programme"
+      },
+      "neutralite": {
+        "pos": 1,
+        "texte": "Neutralité totale dans les services publics, sans distinction selon le contact avec le public ; contre le voile dans les administrations.",
+        "src": [
+          "dh-voile-2021",
+          "rtbf-defi-2024"
+        ],
+        "base": "declaration"
+      },
+      "cannabis": {
+        "pos": null,
+        "texte": "Aucune position trouvée dans les sources consultées.",
+        "src": [],
+        "base": "programme"
+      }
+    },
+    "ecolo": {
+      "budget": {
+        "pos": -1,
+        "texte": "Veut assouplir les règles budgétaires européennes (investissements verts hors calcul) et propose de nouvelles recettes, dont un impôt sur les fortunes.",
+        "src": [
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "fortune": {
+        "pos": 1,
+        "texte": "Impôt sur les fortunes de plus d'1 million d'euros.",
+        "src": [
+          "cne-2024",
+          "fftf-2024"
+        ],
+        "base": "comparatif"
+      },
+      "plusvalues": {
+        "pos": 1,
+        "texte": "Taxer à 30 % les plus-values exceptionnelles. S'est abstenu sur la taxe de 10 % votée en 2026.",
+        "src": [
+          "fftf-2024",
+          "dh-plusvalues"
+        ],
+        "base": "comparatif"
+      },
+      "index": {
+        "pos": 1,
+        "texte": "Préserver et étendre l'indexation automatique.",
+        "src": [
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "chomage": {
+        "pos": -1,
+        "texte": "Contre la limitation dans le temps.",
+        "src": [
+          "belga-chomage",
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "pension": {
+        "pos": 0,
+        "texte": "Retour à 65 ans seulement pour certains métiers pénibles.",
+        "src": [
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "nucleaire": {
+        "pos": -1,
+        "texte": "Contre la prolongation et contre de nouvelles grandes centrales ; seul parti de gauche à citer la fermeture des derniers réacteurs d'ici 2035.",
+        "src": [
+          "belga-nucleaire"
+        ],
+        "base": "comparatif"
+      },
+      "regroupement": {
+        "pos": -1,
+        "texte": "A voté contre le durcissement le 17/07/2025.",
+        "src": [
+          "bt-regroupement"
+        ],
+        "base": "vote"
+      },
+      "asile": {
+        "pos": -1,
+        "texte": "Pas de durcissement : plaide pour une politique plus sûre et plus humaine.",
+        "src": [
+          "belga-asile"
+        ],
+        "base": "comparatif"
+      },
+      "regions": {
+        "pos": 0,
+        "texte": "Programme commun avec Groen : quatre Régions, mais un fédéral qui a le dernier mot en cas de blocage et une circonscription fédérale (« fédéralisme collaboratif »).",
+        "src": [
+          "rtbf-ecolo-groen-inst"
+        ],
+        "base": "programme"
+      },
+      "defense": {
+        "pos": 0,
+        "texte": "Garder l'objectif de 2 % du PIB en 2035, sans accélérer.",
+        "src": [
+          "belga-otan"
+        ],
+        "base": "comparatif"
+      },
+      "neutralite": {
+        "pos": 0,
+        "texte": "Défend la « neutralité inclusive » et refuse une interdiction générale, mais admet l'interdiction pour les fonctions d'autorité (police, justice…).",
+        "src": [
+          "ecolo-signes",
+          "dh-voile-2021"
+        ],
+        "base": "declaration"
+      },
+      "cannabis": {
+        "pos": 1,
+        "texte": "« Réglementer le marché du cannabis pour mieux contrôler sa production et sa distribution », sans logique commerciale (point 31.9).",
+        "src": [
+          "ecolo-justice"
+        ],
+        "base": "programme"
+      }
+    },
+    "les-engages": {
+      "budget": {
+        "pos": 0,
+        "texte": "Politique budgétaire « rigoureuse et vigoureuse » et plafond d'endettement dans la Constitution, sans arbitrage chiffré entre économies et impôts.",
+        "src": [
+          "le-programme-2024",
+          "cne-2024"
+        ],
+        "base": "programme"
+      },
+      "fortune": {
+        "pos": 0,
+        "texte": "Programme 2024 : taxe « one shot » sur la fortune. En 2026 : prélèvement progressif sur les actifs financiers de plus de 500 000 €.",
+        "src": [
+          "cne-2024",
+          "lalibre-1007"
+        ],
+        "base": "comparatif"
+      },
+      "plusvalues": {
+        "pos": 1,
+        "texte": "A voté la taxe de 10 % le 03/04/2026 et plaidé ensuite pour un prélèvement sur les gros portefeuilles. Position du programme 2024 non trouvée.",
+        "src": [
+          "dh-plusvalues",
+          "lalibre-1007"
+        ],
+        "base": "vote"
+      },
+      "index": {
+        "pos": 0,
+        "texte": "Limiter l'indexation des plus hauts salaires (ce qui est devenu le plafond de 4 000 € bruts).",
+        "src": [
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "chomage": {
+        "pos": 1,
+        "texte": "Limiter à deux ans, avec un montant de départ plus élevé et des contrats proposés dans le public, l'associatif ou le privé.",
+        "src": [
+          "cne-2024",
+          "belga-chomage"
+        ],
+        "base": "comparatif"
+      },
+      "pension": {
+        "pos": -1,
+        "texte": "Contre le retour de l'âge légal à 65 ans.",
+        "src": [
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "nucleaire": {
+        "pos": 1,
+        "texte": "Prolonger jusqu'en 2045 et construire « l'équivalent de deux à quatre nouveaux réacteurs » d'ici 2035.",
+        "src": [
+          "belga-nucleaire"
+        ],
+        "base": "comparatif"
+      },
+      "regroupement": {
+        "pos": 1,
+        "texte": "A voté le durcissement le 17/07/2025, avec la majorité. Position du programme 2024 non trouvée.",
+        "src": [
+          "bt-regroupement"
+        ],
+        "base": "vote"
+      },
+      "asile": {
+        "pos": 0,
+        "texte": "« Accueillir les demandeurs d'asile avec dignité », mais « réduire drastiquement » le nombre d'étrangers en séjour irrégulier.",
+        "src": [
+          "le-programme-2024"
+        ],
+        "base": "programme"
+      },
+      "regions": {
+        "pos": -1,
+        "texte": "« Faire de l'État fédéral le chef d'orchestre du pays » ; refédéraliser la santé.",
+        "src": [
+          "le-programme-2024"
+        ],
+        "base": "programme"
+      },
+      "defense": {
+        "pos": 1,
+        "texte": "Augmenter le budget de la Défense, sans échéance précise.",
+        "src": [
+          "belga-otan"
+        ],
+        "base": "comparatif"
+      },
+      "neutralite": {
+        "pos": 1,
+        "texte": "Pas de signes convictionnels pour l'agent qui exerce une fonction d'autorité ou est en contact direct avec la population.",
+        "src": [
+          "le-signes",
+          "dh-voile-2021"
+        ],
+        "base": "site"
+      },
+      "cannabis": {
+        "pos": 1,
+        "texte": "Légaliser le cannabis récréatif, avec production et vente contrôlées par l'État (selon l'agence Belga ; le programme parle d'« encadrer » la consommation).",
+        "src": [
+          "belga-drogues",
+          "le-programme-2024"
+        ],
+        "base": "comparatif"
+      }
+    },
+    "mr": {
+      "budget": {
+        "pos": 1,
+        "texte": "Plafonner les dépenses publiques à 50 % du PIB ; en 2026, refus de nouvelles recettes au-delà de la « règle du neuvième ».",
+        "src": [
+          "cne-2024",
+          "lavenir-1212-tva"
+        ],
+        "base": "comparatif"
+      },
+      "fortune": {
+        "pos": -1,
+        "texte": "Contre l'impôt sur la fortune.",
+        "src": [
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "plusvalues": {
+        "pos": -1,
+        "texte": "Programme 2024 : maintien de l'exonération des plus-values sur actions. A voté la taxe de 10 % en 2026, par compromis de coalition.",
+        "src": [
+          "cne-2024",
+          "dh-plusvalues"
+        ],
+        "base": "comparatif"
+      },
+      "index": {
+        "pos": 1,
+        "texte": "Statu quo sur l'indexation automatique.",
+        "src": [
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "chomage": {
+        "pos": 1,
+        "texte": "Deux ans maximum, sauf pour les plus de 55 ans, avec des allocations plus élevées au début.",
+        "src": [
+          "cne-2024",
+          "belga-chomage"
+        ],
+        "base": "comparatif"
+      },
+      "pension": {
+        "pos": -1,
+        "texte": "Contre le retour de l'âge légal à 65 ans.",
+        "src": [
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "nucleaire": {
+        "pos": 1,
+        "texte": "Chapitre « La construction de nouveaux réacteurs nucléaires en Belgique » ; jusqu'à 12 GW de nucléaire en 2050.",
+        "src": [
+          "mr-programme-2024",
+          "belga-nucleaire"
+        ],
+        "base": "programme"
+      },
+      "regroupement": {
+        "pos": 1,
+        "texte": "Chapitre « Des conditions de revenus renforcées pour bénéficier du regroupement familial ».",
+        "src": [
+          "mr-programme-2024",
+          "belga-asile"
+        ],
+        "base": "programme"
+      },
+      "asile": {
+        "pos": 1,
+        "texte": "Politique de retour renforcée et davantage de places en centres fermés.",
+        "src": [
+          "mr-programme-2024",
+          "belga-asile"
+        ],
+        "base": "programme"
+      },
+      "regions": {
+        "pos": 0,
+        "texte": "Veut des « compétences mieux réparties » : refédéraliser la prévention en santé, mais régionaliser le patrimoine.",
+        "src": [
+          "mr-programme-2024"
+        ],
+        "base": "programme"
+      },
+      "defense": {
+        "pos": 1,
+        "texte": "Chapitre « L'augmentation de nos dépenses militaires » ; 40 000 militaires d'ici 2040.",
+        "src": [
+          "mr-programme-2024",
+          "belga-otan"
+        ],
+        "base": "programme"
+      },
+      "neutralite": {
+        "pos": 1,
+        "texte": "Chapitre « L'interdiction de signes convictionnels dans la fonction publique », pour toutes les fonctions.",
+        "src": [
+          "mr-programme-2024",
+          "dh-voile-2021"
+        ],
+        "base": "programme"
+      },
+      "cannabis": {
+        "pos": -1,
+        "texte": "Des sanctions pénales « même pour un joint », avec le choix entre un parcours de soins et la prison (Georges-Louis Bouchez, 28/03/2024).",
+        "src": [
+          "dh-bouchez-cannabis"
+        ],
+        "base": "declaration"
+      }
+    },
+    "ps": {
+      "budget": {
+        "pos": -1,
+        "texte": "Veut assouplir les règles budgétaires européennes et financer ses mesures par de nouvelles recettes (fortunes, plus-values).",
+        "src": [
+          "cne-2024",
+          "fftf-2024"
+        ],
+        "base": "comparatif"
+      },
+      "fortune": {
+        "pos": 1,
+        "texte": "Pour un impôt sur la fortune, au niveau européen.",
+        "src": [
+          "cne-2024",
+          "fftf-2024"
+        ],
+        "base": "comparatif"
+      },
+      "plusvalues": {
+        "pos": 1,
+        "texte": "Taxer à 30 % les plus-values exceptionnelles. A voté la taxe de 10 % en 2026.",
+        "src": [
+          "fftf-2024",
+          "dh-plusvalues"
+        ],
+        "base": "comparatif"
+      },
+      "index": {
+        "pos": 1,
+        "texte": "Préserver et étendre l'indexation automatique.",
+        "src": [
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "chomage": {
+        "pos": -1,
+        "texte": "Contre la limitation dans le temps.",
+        "src": [
+          "belga-chomage",
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "pension": {
+        "pos": 0,
+        "texte": "Pension à 65 ans avec 42 ans de carrière (40 pour les métiers pénibles).",
+        "src": [
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "nucleaire": {
+        "pos": 0,
+        "texte": "Prolonger Doel 4 et Tihange 3 de dix ans ; rien sur de nouveaux réacteurs ; objectif de 100 % d'énergie renouvelable en 2050.",
+        "src": [
+          "ps-energie"
+        ],
+        "base": "programme"
+      },
+      "regroupement": {
+        "pos": -1,
+        "texte": "A voté contre le durcissement le 17/07/2025.",
+        "src": [
+          "bt-regroupement"
+        ],
+        "base": "vote"
+      },
+      "asile": {
+        "pos": -1,
+        "texte": "Contre la fermeture de l'accueil à certains groupes ; titre de séjour temporaire pour les personnes vulnérables présentes depuis plus de 18 mois.",
+        "src": [
+          "ps-asile",
+          "belga-asile"
+        ],
+        "base": "programme"
+      },
+      "regions": {
+        "pos": -1,
+        "texte": "« Une septième réforme de l'État en 2024 n'est ni nécessaire ni souhaitable » (Paul Magnette, 2022).",
+        "src": [
+          "dh-magnette-2022"
+        ],
+        "base": "declaration"
+      },
+      "defense": {
+        "pos": 0,
+        "texte": "Garder l'objectif de 2 % en 2035, sans accélérer, et miser sur une défense européenne.",
+        "src": [
+          "belga-otan",
+          "ps-defense"
+        ],
+        "base": "comparatif"
+      },
+      "neutralite": {
+        "pos": 0,
+        "texte": "Interdire les signes religieux visibles pour les agents qui exercent une fonction d'autorité, pas pour tous les agents.",
+        "src": [
+          "ps-laicite"
+        ],
+        "base": "programme"
+      },
+      "cannabis": {
+        "pos": 1,
+        "texte": "« Autoriser et réglementer la production et la consommation de cannabis » dans un marché encadré par l'État.",
+        "src": [
+          "ps-justice"
+        ],
+        "base": "programme"
+      }
+    },
+    "ptb-pvda": {
+      "budget": {
+        "pos": -1,
+        "texte": "Des recettes nouvelles, surtout par un impôt sur les fortunes ; veut supprimer les règles budgétaires européennes.",
+        "src": [
+          "belga-deficit",
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "fortune": {
+        "pos": 1,
+        "texte": "« Taxe des millionnaires » : 2 % au-delà de 5 M€, 3 % au-delà de 10 M€.",
+        "src": [
+          "dwm-rijkentaks",
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "plusvalues": {
+        "pos": 1,
+        "texte": "A voté la taxe de 10 % en 2026, tout en réclamant une « vraie taxe des millionnaires ».",
+        "src": [
+          "dh-plusvalues",
+          "btimes-1212-reactions"
+        ],
+        "base": "vote"
+      },
+      "index": {
+        "pos": 1,
+        "texte": "Préserver et étendre l'indexation automatique.",
+        "src": [
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "chomage": {
+        "pos": -1,
+        "texte": "Contre la limitation dans le temps.",
+        "src": [
+          "belga-chomage",
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "pension": {
+        "pos": 1,
+        "texte": "Ramener l'âge légal à 65 ans ; pension anticipée après 40 ans de carrière.",
+        "src": [
+          "dwm-pensioen",
+          "cne-2024"
+        ],
+        "base": "comparatif"
+      },
+      "nucleaire": {
+        "pos": -1,
+        "texte": "Contre la prolongation négociée avec Engie et contre de nouveaux réacteurs ou SMR, jugés trop chers et trop lents.",
+        "src": [
+          "pvda-energie"
+        ],
+        "base": "programme"
+      },
+      "regroupement": {
+        "pos": -1,
+        "texte": "A voté contre le durcissement le 17/07/2025.",
+        "src": [
+          "bt-regroupement"
+        ],
+        "base": "vote"
+      },
+      "asile": {
+        "pos": -1,
+        "texte": "Pas de durcissement.",
+        "src": [
+          "belga-asile"
+        ],
+        "base": "comparatif"
+      },
+      "regions": {
+        "pos": -1,
+        "texte": "« Wij zijn één » : pour l'unité de la Belgique et contre de nouvelles scissions.",
+        "src": [
+          "pvda-eenheid"
+        ],
+        "base": "programme"
+      },
+      "defense": {
+        "pos": -1,
+        "texte": "Non à la hausse du budget militaire ; l'OTAN est qualifiée d'« alliance offensive ».",
+        "src": [
+          "pvda-defensie",
+          "belga-otan"
+        ],
+        "base": "site"
+      },
+      "neutralite": {
+        "pos": -1,
+        "texte": "Contre l'interdiction du voile au travail, sans distinction selon les postes (Raoul Hedebouw, 2021).",
+        "src": [
+          "dh-voile-2021"
+        ],
+        "base": "declaration"
+      },
+      "cannabis": {
+        "pos": 1,
+        "texte": "« La légalisation et la réglementation constituent la meilleure option, mais sous contrôle public. »",
+        "src": [
+          "ptb-drogues"
+        ],
+        "base": "programme"
+      }
+    },
+    "anders": {
+      "budget": {
+        "pos": 1,
+        "texte": "Surtout des économies (soins de santé, chômage limité dans le temps) pour financer une baisse des impôts sur le travail.",
+        "src": [
+          "belga-deficit"
+        ],
+        "base": "comparatif"
+      },
+      "fortune": {
+        "pos": null,
+        "texte": "Signaux contradictoires : selon la VRT, l'Open Vld s'est dit favorable en 2024 à « davantage taxer les grandes fortunes » dans De Stemtest, mais le parti refuse toute hausse d'impôts en 2026.",
+        "src": [
+          "bruzz-1312"
+        ],
+        "base": "comparatif"
+      },
+      "plusvalues": {
+        "pos": -1,
+        "texte": "A voté contre la taxe de 10 % et déposé 33 amendements (2026) ; « pas de hausse d'impôts » (13/12/2026).",
+        "src": [
+          "dh-plusvalues",
+          "bruzz-1312"
+        ],
+        "base": "vote"
+      },
+      "index": {
+        "pos": null,
+        "texte": "Aucune position récente et vérifiable trouvée.",
+        "src": [],
+        "base": "programme"
+      },
+      "chomage": {
+        "pos": 1,
+        "texte": "Allocation plus élevée au début, puis dégressive, et fin après deux ans.",
+        "src": [
+          "belga-chomage"
+        ],
+        "base": "comparatif"
+      },
+      "pension": {
+        "pos": -1,
+        "texte": "Garder 67 ans ; inciter financièrement à travailler plus longtemps.",
+        "src": [
+          "dwm-pensioen"
+        ],
+        "base": "comparatif"
+      },
+      "nucleaire": {
+        "pos": 1,
+        "texte": "Prolonger jusqu'en 2045 ; modifier ou abroger la loi de sortie pour construire des SMR.",
+        "src": [
+          "belga-nucleaire"
+        ],
+        "base": "comparatif"
+      },
+      "regroupement": {
+        "pos": 1,
+        "texte": "A voté le durcissement le 17/07/2025, depuis l'opposition.",
+        "src": [
+          "bt-regroupement"
+        ],
+        "base": "vote"
+      },
+      "asile": {
+        "pos": 1,
+        "texte": "Durcissement modéré : procédures plus rapides et expulsions plus efficaces.",
+        "src": [
+          "belga-asile"
+        ],
+        "base": "comparatif"
+      },
+      "regions": {
+        "pos": 0,
+        "texte": "« Liberale staatshervorming » : quatre entités fédérées et un fédéral qui tranche en cas de crise, sans parler de confédéralisme.",
+        "src": [
+          "openvld-democratie"
+        ],
+        "base": "site"
+      },
+      "defense": {
+        "pos": 1,
+        "texte": "Atteindre 2 % du PIB dès 2029.",
+        "src": [
+          "belga-otan"
+        ],
+        "base": "comparatif"
+      },
+      "neutralite": {
+        "pos": null,
+        "texte": "Aucune position trouvée (le parti n'avait pas répondu à la DH en 2021).",
+        "src": [
+          "dh-voile-2021"
+        ],
+        "base": "declaration"
+      },
+      "cannabis": {
+        "pos": 1,
+        "texte": "Sortir le cannabis du droit pénal et le légaliser sur le modèle canadien.",
+        "src": [
+          "openvld-ethiek"
+        ],
+        "base": "site"
+      }
+    },
+    "cdv": {
+      "budget": {
+        "pos": 0,
+        "texte": "Pas de position tranchée : selon l'agence Belga, le programme baisse les impôts sans compensation suffisante.",
+        "src": [
+          "belga-deficit"
+        ],
+        "base": "comparatif"
+      },
+      "fortune": {
+        "pos": -1,
+        "texte": "« Kiest niet voor een vermogensbelasting » (ne choisit pas l'impôt sur la fortune).",
+        "src": [
+          "dwm-rijkentaks"
+        ],
+        "base": "comparatif"
+      },
+      "plusvalues": {
+        "pos": 1,
+        "texte": "Taxer à 15 % les plus-values réalisées sur actions et produits financiers, avec 6 000 € d'exonération.",
+        "src": [
+          "dwm-rijkentaks"
+        ],
+        "base": "comparatif"
+      },
+      "index": {
+        "pos": null,
+        "texte": "Pas de position de programme trouvée ; en 2026, Sammy Mahdi affirme qu'aucun saut d'index n'était sur la table.",
+        "src": [
+          "lavenir-1312-weekend"
+        ],
+        "base": "declaration"
+      },
+      "chomage": {
+        "pos": 1,
+        "texte": "Supprimer progressivement les allocations sur trois ans.",
+        "src": [
+          "belga-chomage"
+        ],
+        "base": "comparatif"
+      },
+      "pension": {
+        "pos": -1,
+        "texte": "Départ flexible entre 62 et 67 ans avec un bonus-malus, sans retour de l'âge légal à 65 ans.",
+        "src": [
+          "dwm-pensioen"
+        ],
+        "base": "comparatif"
+      },
+      "nucleaire": {
+        "pos": 1,
+        "texte": "Prolonger Doel 4 et Tihange 3 jusqu'en 2045 et disposer d'un démonstrateur SMR en Flandre d'ici 2035.",
+        "src": [
+          "cdenv-energie"
+        ],
+        "base": "site"
+      },
+      "regroupement": {
+        "pos": 1,
+        "texte": "A voté le durcissement le 17/07/2025, avec la majorité.",
+        "src": [
+          "bt-regroupement"
+        ],
+        "base": "vote"
+      },
+      "asile": {
+        "pos": 1,
+        "texte": "Durcissement modéré : procédures plus rapides et expulsions plus efficaces.",
+        "src": [
+          "belga-asile"
+        ],
+        "base": "comparatif"
+      },
+      "regions": {
+        "pos": 0,
+        "texte": "Des compétences « plus claires et plus homogènes », des entités fédérées plus fortes et un fédéral plus efficace.",
+        "src": [
+          "cdenv-staat"
+        ],
+        "base": "site"
+      },
+      "defense": {
+        "pos": 1,
+        "texte": "Atteindre 2 % du PIB « au plus vite », en 2035 au plus tard.",
+        "src": [
+          "belga-otan"
+        ],
+        "base": "comparatif"
+      },
+      "neutralite": {
+        "pos": null,
+        "texte": "Aucune position nationale trouvée (le parti n'avait pas répondu à la DH en 2021).",
+        "src": [
+          "dh-voile-2021"
+        ],
+        "base": "declaration"
+      },
+      "cannabis": {
+        "pos": -1,
+        "texte": "Page de position « CD&V zegt nee tegen drugs ».",
+        "src": [
+          "cdenv-drugs"
+        ],
+        "base": "site"
+      }
+    },
+    "groen": {
+      "budget": {
+        "pos": -1,
+        "texte": "Des recettes nouvelles, surtout un impôt sur la fortune, pour financer salaires et allocations.",
+        "src": [
+          "belga-deficit"
+        ],
+        "base": "comparatif"
+      },
+      "fortune": {
+        "pos": 1,
+        "texte": "0,4 % entre 2,5 et 5 M€, 0,8 % entre 5 et 10 M€, 1,2 % au-delà.",
+        "src": [
+          "dwm-rijkentaks"
+        ],
+        "base": "comparatif"
+      },
+      "plusvalues": {
+        "pos": 1,
+        "texte": "Juge la taxe de 10 % trop faible : les « épaules les plus larges » échappent à l'effort (30/06/2025).",
+        "src": [
+          "groen-meerwaarde"
+        ],
+        "base": "site"
+      },
+      "index": {
+        "pos": 1,
+        "texte": "Étendre l'indexation automatique des salaires à tous les travailleurs.",
+        "src": [
+          "groen-lonen"
+        ],
+        "base": "site"
+      },
+      "chomage": {
+        "pos": -1,
+        "texte": "Pas de suppression progressive des allocations.",
+        "src": [
+          "belga-chomage"
+        ],
+        "base": "comparatif"
+      },
+      "pension": {
+        "pos": -1,
+        "texte": "Garder 67 ans, mais permettre la pension après 42 ans de carrière.",
+        "src": [
+          "dwm-pensioen",
+          "pmag-pensioen"
+        ],
+        "base": "comparatif"
+      },
+      "nucleaire": {
+        "pos": 0,
+        "texte": "Ne parle pas de prolongation ; se dit « pas contre » de petits réacteurs sûrs et sans déchets dangereux (2022).",
+        "src": [
+          "belga-nucleaire"
+        ],
+        "base": "comparatif"
+      },
+      "regroupement": {
+        "pos": -1,
+        "texte": "Assouplir le regroupement familial ; a voté contre le durcissement le 17/07/2025.",
+        "src": [
+          "belga-asile",
+          "bt-regroupement"
+        ],
+        "base": "comparatif"
+      },
+      "asile": {
+        "pos": -1,
+        "texte": "Pas de durcissement.",
+        "src": [
+          "belga-asile"
+        ],
+        "base": "comparatif"
+      },
+      "regions": {
+        "pos": 0,
+        "texte": "Programme commun avec Ecolo : quatre Régions, mais un fédéral qui a le dernier mot en cas de blocage (« fédéralisme collaboratif »).",
+        "src": [
+          "rtbf-ecolo-groen-inst"
+        ],
+        "base": "programme"
+      },
+      "defense": {
+        "pos": 0,
+        "texte": "Garder l'objectif de 2 % en 2035, sans accélérer ; la défense est « nécessaire » mais ne doit jamais être un but en soi.",
+        "src": [
+          "belga-otan",
+          "groen-defensie"
+        ],
+        "base": "comparatif"
+      },
+      "neutralite": {
+        "pos": -1,
+        "texte": "« We schrappen verbodsbepalingen over het dragen van levensbeschouwelijke tekenen » : supprimer les interdictions de signes convictionnels.",
+        "src": [
+          "groen-diversiteit"
+        ],
+        "base": "site"
+      },
+      "cannabis": {
+        "pos": 1,
+        "texte": "Légaliser et réglementer le cannabis, à usage médical et récréatif.",
+        "src": [
+          "belga-drogues"
+        ],
+        "base": "comparatif"
+      }
+    },
+    "n-va": {
+      "budget": {
+        "pos": 1,
+        "texte": "Financer toute nouvelle dépense par « des économies et des réformes ailleurs » ; vendre des participations publiques plutôt que lever de nouveaux impôts.",
+        "src": [
+          "nva-programme-2024",
+          "belga-deficit"
+        ],
+        "base": "programme"
+      },
+      "fortune": {
+        "pos": -1,
+        "texte": "Pas de nouveaux impôts : économies et ventes d'actifs.",
+        "src": [
+          "belga-deficit"
+        ],
+        "base": "comparatif"
+      },
+      "plusvalues": {
+        "pos": -1,
+        "texte": "Programme 2024 : pas de nouveaux impôts, et extension de l'exonération des revenus du capital. A voté la taxe de 10 % en 2026, par compromis de coalition.",
+        "src": [
+          "nva-programme-2024",
+          "belga-deficit",
+          "dh-plusvalues"
+        ],
+        "base": "programme"
+      },
+      "index": {
+        "pos": -1,
+        "texte": "« Netto-index » : n'indexer que le salaire net quand plusieurs indexations se suivent, et freiner la hausse des allocations.",
+        "src": [
+          "nva-programme-2024"
+        ],
+        "base": "programme"
+      },
+      "chomage": {
+        "pos": 1,
+        "texte": "Deux ans maximum, avec des allocations qui baissent plus vite.",
+        "src": [
+          "nva-programme-2024",
+          "belga-chomage"
+        ],
+        "base": "programme"
+      },
+      "pension": {
+        "pos": -1,
+        "texte": "Garder 67 ans ; pension complète après 45 ans de carrière, anticipée après 42 ans.",
+        "src": [
+          "dwm-pensioen",
+          "pmag-pensioen"
+        ],
+        "base": "comparatif"
+      },
+      "nucleaire": {
+        "pos": 1,
+        "texte": "Abroger la loi de sortie, prolonger les centrales, préparer de nouvelles centrales et soutenir les SMR.",
+        "src": [
+          "nva-programme-2024",
+          "belga-nucleaire"
+        ],
+        "base": "programme"
+      },
+      "regroupement": {
+        "pos": 1,
+        "texte": "Durcir le regroupement familial.",
+        "src": [
+          "belga-asile"
+        ],
+        "base": "comparatif"
+      },
+      "asile": {
+        "pos": 1,
+        "texte": "Politique d'asile plus stricte, « migration contrôlée ».",
+        "src": [
+          "belga-asile",
+          "nva-programme-2024"
+        ],
+        "base": "comparatif"
+      },
+      "regions": {
+        "pos": 1,
+        "texte": "« Le confédéralisme est aujourd'hui le premier et le plus essentiel objectif de notre action politique. »",
+        "src": [
+          "nva-programme-2024"
+        ],
+        "base": "programme"
+      },
+      "defense": {
+        "pos": 1,
+        "texte": "Une trajectoire de croissance accélérée vers 2 % du PIB.",
+        "src": [
+          "belga-otan"
+        ],
+        "base": "comparatif"
+      },
+      "neutralite": {
+        "pos": 1,
+        "texte": "Neutralité stricte : pas de symboles religieux visibles au guichet, arrangements pratiques possibles ailleurs (Cieltje Van Achter, 2021).",
+        "src": [
+          "dh-voile-2021"
+        ],
+        "base": "declaration"
+      },
+      "cannabis": {
+        "pos": -1,
+        "texte": "Pas de tolérance : « geen ruimte voor gedoogbeleid ».",
+        "src": [
+          "nva-programme-2024",
+          "belga-drogues"
+        ],
+        "base": "programme"
+      }
+    },
+    "vlaams-belang": {
+      "budget": {
+        "pos": 1,
+        "texte": "Des coupes (chômage limité, moins d'asile) et des ventes d'actifs, mais aussi une forte baisse de l'impôt sur le revenu.",
+        "src": [
+          "belga-deficit"
+        ],
+        "base": "comparatif"
+      },
+      "fortune": {
+        "pos": -1,
+        "texte": "Rejette toute forme d'impôt sur la fortune.",
+        "src": [
+          "dwm-rijkentaks"
+        ],
+        "base": "comparatif"
+      },
+      "plusvalues": {
+        "pos": -1,
+        "texte": "A voté contre la taxe de 10 % en 2026.",
+        "src": [
+          "dh-plusvalues"
+        ],
+        "base": "vote"
+      },
+      "index": {
+        "pos": 1,
+        "texte": "« Raak de automatische indexering niet aan » : ne pas toucher à l'indexation automatique.",
+        "src": [
+          "vb-index"
+        ],
+        "base": "site"
+      },
+      "chomage": {
+        "pos": 1,
+        "texte": "Limiter dans le temps, avec des exceptions (plus de 55 ans, aidants proches).",
+        "src": [
+          "belga-chomage"
+        ],
+        "base": "comparatif"
+      },
+      "pension": {
+        "pos": 1,
+        "texte": "Contre les 67 ans : pension complète après 66 000 heures (environ 40 ans) et, sinon, dès 65 ans.",
+        "src": [
+          "vb-pension-2024"
+        ],
+        "base": "programme"
+      },
+      "nucleaire": {
+        "pos": 1,
+        "texte": "Prolonger jusqu'en 2045 et créer une entreprise énergétique flamande pour investir dans de nouvelles centrales.",
+        "src": [
+          "belga-nucleaire"
+        ],
+        "base": "comparatif"
+      },
+      "regroupement": {
+        "pos": 1,
+        "texte": "A voté le durcissement le 17/07/2025, depuis l'opposition.",
+        "src": [
+          "bt-regroupement"
+        ],
+        "base": "vote"
+      },
+      "asile": {
+        "pos": 1,
+        "texte": "Politique d'asile beaucoup plus stricte, quitte à s'écarter des règles européennes.",
+        "src": [
+          "belga-asile"
+        ],
+        "base": "comparatif"
+      },
+      "regions": {
+        "pos": 1,
+        "texte": "Vise l'indépendance de la Flandre.",
+        "src": [
+          "bt-vb-independance"
+        ],
+        "base": "comparatif"
+      },
+      "defense": {
+        "pos": 1,
+        "texte": "Porter le budget de la Défense à 2 % du PIB.",
+        "src": [
+          "belga-otan"
+        ],
+        "base": "comparatif"
+      },
+      "neutralite": {
+        "pos": 1,
+        "texte": "Maintenir l'interdiction du foulard aux guichets (08/10/2024).",
+        "src": [
+          "vb-hoofddoek"
+        ],
+        "base": "site"
+      },
+      "cannabis": {
+        "pos": -1,
+        "texte": "Interdiction, sauf usage médical.",
+        "src": [
+          "belga-drogues"
+        ],
+        "base": "comparatif"
+      }
+    },
+    "vooruit": {
+      "budget": {
+        "pos": 0,
+        "texte": "Un mélange : réformes, économies sur le fonctionnement politique et « contribution équitable des épaules les plus fortes ».",
+        "src": [
+          "vooruit-begroting"
+        ],
+        "base": "site"
+      },
+      "fortune": {
+        "pos": 1,
+        "texte": "Programme 2024 : 0,3 % sur les actifs financiers au-delà d'1 M€ ; aujourd'hui, une « miljonairsbijdrage ».",
+        "src": [
+          "dwm-rijkentaks",
+          "vooruit-begroting"
+        ],
+        "base": "comparatif"
+      },
+      "plusvalues": {
+        "pos": 1,
+        "texte": "Revendique la taxe de 10 % sur les plus-values comme l'une de ses mesures.",
+        "src": [
+          "vooruit-begroting"
+        ],
+        "base": "site"
+      },
+      "index": {
+        "pos": 1,
+        "texte": "« De index altijd te beschermen » : toujours protéger l'indexation.",
+        "src": [
+          "vooruit-koopkracht"
+        ],
+        "base": "site"
+      },
+      "chomage": {
+        "pos": 0,
+        "texte": "Programme 2024 : pas de limite dans le temps, mais plus de contrôles et de sanctions. A voté la limitation en juillet 2025, dans la majorité.",
+        "src": [
+          "belga-chomage",
+          "rtbf-chomage-1807"
+        ],
+        "base": "comparatif"
+      },
+      "pension": {
+        "pos": 0,
+        "texte": "Pension complète après 42 ans de carrière ; mise sur la durée de carrière plutôt que sur l'âge légal.",
+        "src": [
+          "dwm-pensioen",
+          "pmag-pensioen"
+        ],
+        "base": "comparatif"
+      },
+      "nucleaire": {
+        "pos": 0,
+        "texte": "A accepté de prolonger Doel 4 et Tihange 3 et veut « évaluer » le rôle du nucléaire ; rien sur de nouveaux réacteurs.",
+        "src": [
+          "vooruit-energie",
+          "belga-nucleaire"
+        ],
+        "base": "site"
+      },
+      "regroupement": {
+        "pos": 1,
+        "texte": "A voté le durcissement le 17/07/2025, avec la majorité. Position du programme 2024 non trouvée.",
+        "src": [
+          "bt-regroupement"
+        ],
+        "base": "vote"
+      },
+      "asile": {
+        "pos": 1,
+        "texte": "Durcissement modéré : procédures plus rapides et politique de retour plus stricte.",
+        "src": [
+          "belga-asile"
+        ],
+        "base": "comparatif"
+      },
+      "regions": {
+        "pos": 0,
+        "texte": "La réforme de l'État n'est « jamais un but en soi », mais le parti n'a « pas de tabous ».",
+        "src": [
+          "vooruit-politiek"
+        ],
+        "base": "site"
+      },
+      "defense": {
+        "pos": 0,
+        "texte": "Garder l'objectif de 2 % en 2035, sans accélérer.",
+        "src": [
+          "belga-otan"
+        ],
+        "base": "comparatif"
+      },
+      "neutralite": {
+        "pos": -1,
+        "texte": "Les fonctionnaires devraient pouvoir porter des signes religieux, sauf dans les fonctions en uniforme (Conner Rousseau, 2021).",
+        "src": [
+          "dh-voile-2021"
+        ],
+        "base": "declaration"
+      },
+      "cannabis": {
+        "pos": -1,
+        "texte": "Contre la légalisation complète ; priorité à la santé publique.",
+        "src": [
+          "belga-drogues"
+        ],
+        "base": "comparatif"
+      }
+    }
+  }
+}

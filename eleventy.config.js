@@ -51,6 +51,29 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("cites", (ids) => renderCites(ids));
   eleventyConfig.addFilter("source", (id) => sourcesById.get(id));
 
+  // JSON à insérer dans <script type="application/json"> : « < » est échappé
+  // pour qu'aucune chaîne ne puisse fermer la balise.
+  eleventyConfig.addFilter("jsonScript", (value) => JSON.stringify(value).replace(/</g, "\\u003c"));
+
+  eleventyConfig.addFilter("testStats", (test) => {
+    const all = Object.values(test.positions).flatMap((byId) => Object.values(byId));
+    const inconnues = all.filter((p) => p.pos === null).length;
+    return { total: all.length, inconnues, trouvees: all.length - inconnues };
+  });
+
+  // Données minimales du test d'affinité pour le script : les textes et les
+  // sources des positions sont déjà dans la page (section « Toutes les positions »).
+  eleventyConfig.addFilter("testPayload", (test, partis) => ({
+    affirmations: test.affirmations.map(({ id, theme, texte }) => ({ id, theme: test.themes[theme], texte })),
+    partis: partis.map((p) => ({ slug: p.slug, sigle: p.sigle, groupe: p.groupe })),
+    positions: Object.fromEntries(
+      Object.entries(test.positions).map(([slug, byId]) => [
+        slug,
+        Object.fromEntries(Object.entries(byId).map(([id, p]) => [id, p.pos])),
+      ])
+    ),
+  }));
+
   // Nombres à la belge : 28,1
   eleventyConfig.addFilter("pct", (n, digits = 1) =>
     typeof n === "number" ? frNumber(digits).format(n) : n ?? "n.d."

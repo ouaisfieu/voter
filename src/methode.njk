@@ -27,18 +27,33 @@ toc:
 <section class="block prose" id="recherche">
   <h2>Comment la recherche a été menée</h2>
   <p>Le contenu repose sur une recherche documentaire menée le {{ site.updatedLabel }} à partir de la presse belge francophone et néerlandophone (RTBF, Le Soir, La Libre, L'Avenir, DH, L'Echo, VRT NWS, Bruzz, De Standaard…), de médias internationaux, de sources officielles (Constitution, Chambre, SPF Intérieur, SPF Affaires étrangères, Banque nationale, Commission européenne, INASTI) et d'analyses de politologues (CRISP, ULB, UAntwerpen).</p>
-  <p>Limites connues : certains articles payants n'ont été lus qu'en partie ; certains sites bloquent la consultation automatique ; une partie des faits ne repose donc que sur des titres, signalés comme tels. Les positions thématiques des partis néerlandophones sont moins documentées que celles des partis francophones. Le <a href="{{ site.repo }}/blob/main/docs/recherche-crise-politique-belge-2026.md">rapport de recherche complet</a> accompagne le code source du site.</p>
+  <p>Limites connues : certains articles payants n'ont été lus qu'en partie ; certains sites bloquent la consultation automatique ; une partie des faits ne repose donc que sur des titres, signalés comme tels. Les positions thématiques des partis néerlandophones sont moins documentées que celles des partis francophones, sauf sur les treize sujets du test d'affinité. Le <a href="{{ site.repo }}/blob/main/docs/recherche-crise-politique-belge-2026.md">rapport de recherche complet</a> accompagne le code source du site.</p>
+  <p><strong>Le test d'affinité</strong> repose sur un relevé distinct : pour chaque parti et chaque affirmation, nous avons d'abord cherché le programme officiel de 2024, puis le site du parti, ses votes à la Chambre et enfin les analyses de presse ou d'organisations qui comparent les programmes. La base retenue est affichée à côté de chaque position. <a href="/test/#calcul">Comment le test est calculé</a></p>
   <p>Ce site a été conçu comme une base à <strong>mettre à jour</strong> : la date de l'élection, la liste des articles à réviser, les programmes 2027 et les nouveaux tests électoraux restent à venir.</p>
 </section>
 
 <section class="block" id="a-verifier">
   <h2>Points à vérifier</h2>
-  <p class="prose">État des sources au {{ site.updatedLabel }}. Ces points sont signalés dans le texte là où ils apparaissent.</p>
+  {%- set regles = verifier | selectattr("verifie") %}
+  {%- set ouverts = verifier | rejectattr("verifie") %}
+  <p class="prose">La première version du site signalait vingt points fragiles. Ils ont été revérifiés le {{ site.updatedLabel }}, en priorité dans les textes officiels : {{ regles.length }} sont réglés, en tout ou en partie, et le texte du site a été corrigé en conséquence ; {{ ouverts.length }} restent ouverts et sont signalés là où ils apparaissent.</p>
+  <h3>Réglés lors de la vérification</h3>
+  <div class="table-wrap" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Point</th><th scope="col">Ce que disent les sources</th><th scope="col">Statut</th></tr></thead>
+      <tbody>
+        {%- for v in regles %}
+        <tr><th scope="row">{{ v.point }}</th><td>{{ v.etat }} {{ v.src | cites | safe }}</td><td><span class="tag tag--accent">{{ v.statut }}</span></td></tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+  <h3>Toujours ouverts</h3>
   <div class="table-wrap" tabindex="0">
     <table>
       <thead><tr><th scope="col">Point</th><th scope="col">État des sources</th><th scope="col">Statut</th><th scope="col">Où vérifier</th></tr></thead>
       <tbody>
-        {%- for v in verifier %}
+        {%- for v in ouverts %}
         <tr><th scope="row">{{ v.point }}</th><td>{{ v.etat }}</td><td><span class="tag tag--warn">{{ v.statut }}</span></td><td>{{ v.ou }}</td></tr>
         {%- endfor %}
       </tbody>
@@ -48,7 +63,7 @@ toc:
 
 <section class="block" id="sources">
   <h2>Toutes les sources ({{ sources.length }})</h2>
-  {%- set categories = ["Officiel", "Crise", "Budget", "Enjeux", "Partis", "Sondages", "Scénarios", "Voter", "S'informer"] %}
+  {%- set categories = ["Officiel", "Crise", "Budget", "Enjeux", "Partis", "Programmes", "Sondages", "Scénarios", "Voter", "S'informer"] %}
   {%- for cat in categories %}
   {%- set items = sources | where("categorie", cat) %}
   {%- if items.length %}
