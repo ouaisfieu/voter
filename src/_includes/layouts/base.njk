@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title and page.url != "/" %}{{ title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ description or site.description }}">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_BE">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ title or site.title }}">
+  <meta property="og:description" content="{{ description or site.description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>
+    // Applique le thème choisi avant l'affichage pour éviter un flash.
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body class="{{ bodyClass }}">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="{{ site.title }}, accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="28" height="28"><rect width="64" height="64" rx="14" fill="currentColor"/><path d="M18 33l9 9 19-21" fill="none" stroke="var(--bg)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-text">{{ site.title }}</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principale">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav id="nav-principale" class="site-nav" aria-label="Navigation principale">
+        <ul>
+          {%- for item in navigation.principale %}
+          <li><a href="{{ item.url }}"{% if page.url.startsWith(item.url) %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+          {%- endfor %}
+        </ul>
+        <button class="theme-toggle" type="button" aria-label="Changer de thème (clair, sombre, automatique)" title="Thème">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          <span class="theme-label">Auto</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="update-banner" role="note">
+    <div class="wrap">
+      <strong>Situation au {{ site.updatedLabel }}.</strong>
+      La crise évolue vite : vérifiez toujours la date des informations et consultez les sources officielles.
+      <a href="/methode/">Notre méthode</a>
+    </div>
+  </div>
+
+  <main id="contenu" tabindex="-1">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-title">{{ site.title }}</p>
+        <p>Un site d'information indépendant, neutre et sourcé. Il ne donne aucune consigne de vote et n'est lié à aucun parti, syndicat ou média.</p>
+        <p class="small">Contenu à jour au {{ site.updatedLabel }}. Une erreur, une source manquante ? <a href="{{ site.repo }}/issues">Signalez-la</a>.</p>
+      </div>
+      <nav aria-label="Pages utiles">
+        <p class="footer-title">Comprendre</p>
+        <ul>
+          {%- for item in navigation.principale %}
+          <li><a href="{{ item.url }}">{{ item.label }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+      <nav aria-label="Ressources">
+        <p class="footer-title">Ressources</p>
+        <ul>
+          {%- for item in navigation.secondaire %}
+          <li><a href="{{ item.url }}">{{ item.label }}</a></li>
+          {%- endfor %}
+          <li><a href="https://elections.fgov.be/" rel="noopener">Portail officiel des élections</a></li>
+          <li><a href="{{ site.repo }}" rel="noopener">Code source</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+  {%- for s in scripts %}
+  <script src="{{ s }}" defer></script>
+  {%- endfor %}
+</body>
+</html>

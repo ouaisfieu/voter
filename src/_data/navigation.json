@@ -1,0 +1,17 @@
+{
+  "principale": [
+    { "url": "/crise/", "label": "La crise" },
+    { "url": "/enjeux/", "label": "Les enjeux" },
+    { "url": "/partis/", "label": "Les partis" },
+    { "url": "/comparer/", "label": "Comparer" },
+    { "url": "/sondages/", "label": "Sondages" },
+    { "url": "/scenarios/", "label": "Et maintenant ?" },
+    { "url": "/voter/", "label": "Comment voter" }
+  ],
+  "secondaire": [
+    { "url": "/systeme-electoral/", "label": "Le système électoral" },
+    { "url": "/s-informer/", "label": "S'informer et vérifier" },
+    { "url": "/lexique/", "label": "Lexique" },
+    { "url": "/methode/", "label": "Méthode et sources" }
+  ]
+}

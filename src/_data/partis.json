@@ -1,0 +1,448 @@
+[
+  {
+    "slug": "defi",
+    "sigle": "DéFI",
+    "nom": "Démocrate Fédéraliste Indépendant",
+    "groupe": "fr",
+    "famille": "Parti francophone, libéral social, attaché à Bruxelles et à la laïcité",
+    "president": "Sophie Rohonyi",
+    "presidentNote": "Élue en juillet 2024, toujours présidente en juin 2026 ; aucune source de décembre 2026.",
+    "presidentSrc": ["dh-rohonyi", "lalibre-2006-rohonyi"],
+    "figures": "François De Smet, seul député fédéral",
+    "statut": "Opposition",
+    "voix2024": 1.20,
+    "sieges2024": 1,
+    "groupe2026": 1,
+    "regions": "Dans l'opposition partout.",
+    "profil": "DéFI ne compte plus qu'un député fédéral, François De Smet. Sa présidente Sophie Rohonyi présente le parti comme « une alternative à la violence de la droite et au yaka simpliste de la gauche ».",
+    "profilSrc": ["lalibre-2006-rohonyi"],
+    "crise": [
+      { "date": "12/12/2026", "texte": "François De Smet lance aux cinq partis de l'Arizona : « Honte à vous ».", "src": ["lalibre-1212-reactions"] },
+      { "date": "15/12/2026", "texte": "Selon De Smet, Les Engagés et le MR « prouvent qu'il est très difficile de gouverner avec les nationalistes flamands sans perdre une partie de leur âme ».", "src": ["dh-1512-desmet"] },
+      { "date": "17/12/2026", "texte": "Appelle les partis francophones à ne voter aucune déclaration de révision et estime que « les élections, ce n'est pas pour demain ».", "src": ["rtbf-1712-direct", "rtbf-1812-passisur"] }
+    ],
+    "positions": {
+      "fiscalite": { "texte": "Programme 2024 : précompte unique de 25 % sur tous les revenus du capital ; contre l'impôt sur la fortune.", "src": ["fftf-2024"] },
+      "indexation": { "texte": "ND" },
+      "pensions": { "texte": "Programme 2024 : contre le retour de l'âge de la pension à 65 ans.", "src": ["cne-2024"] },
+      "chomage": { "texte": "Programme 2024 : pas de limitation dans le temps ; « bouclier social » portant les allocations à 1 300 €.", "src": ["cne-2024"] },
+      "sante": { "texte": "ND" },
+      "sortie": { "texte": "Doute que des élections soient imminentes (« pas pour demain », 17/12/2026).", "src": ["rtbf-1712-direct"] },
+      "constitution": { "texte": "Les francophones ne doivent voter aucune déclaration de révision (17/12/2026).", "src": ["rtbf-1712-direct"] }
+    },
+    "votes": { "nucleaire": "ND", "chomage": "Contre", "regroupement": "Contre", "plusvalues": "Contre", "pensions": "Contre" },
+    "sondages": [
+      { "region": "Bruxelles", "valeur": 5.4, "src": ["bx1-ipsos"] }
+    ]
+  },
+  {
+    "slug": "ecolo",
+    "sigle": "Ecolo",
+    "nom": "Écologistes confédérés pour l'organisation de luttes originales",
+    "groupe": "fr",
+    "famille": "Parti écologiste francophone ; groupe commun Ecolo-Groen à la Chambre",
+    "president": "Marie-Colline Leroy et Gilles Vanden Burre (coprésidence)",
+    "presidentNote": "Coprésidence validée le 15/03/2026.",
+    "presidentSrc": ["lavenir-ecolo"],
+    "figures": "Sarah Schlitz (groupe Ecolo-Groen)",
+    "statut": "Opposition",
+    "voix2024": 2.93,
+    "sieges2024": 3,
+    "groupe2026": 3,
+    "regions": "Dans l'opposition au fédéral, en Wallonie et en Fédération Wallonie-Bruxelles. À Bruxelles, c'est Groen (son parti frère néerlandophone) qui gouverne, pas Ecolo.",
+    "profil": "Ecolo forme avec Groen un groupe commun à la Chambre (9 sièges au total). Ses coprésidents ont été renouvelés en mars 2026.",
+    "profilSrc": ["lavenir-ecolo"],
+    "crise": [
+      { "date": "12/12/2026", "texte": "Les coprésidents qualifient l'Arizona de « chronique d'un échec annoncé », minée par « une obsession de l'austérité ».", "src": ["lalibre-1212-reactions"] },
+      { "date": "16/12/2026", "texte": "Ecolo-Groen propose de limiter la formation d'un gouvernement à trois mois, après quoi le Parlement voterait pour poursuivre ou retourner aux urnes.", "src": ["lavenir-1612-scenario"] },
+      { "date": "17/12/2026", "texte": "Sarah Schlitz veut que l'électeur puisse « choisir le projet de société qu'il veut ».", "src": ["lavenir-1712-partis"] }
+    ],
+    "positions": {
+      "fiscalite": { "texte": "Programme 2024 : impôt sur les fortunes de plus d'1 M€, plus-values exceptionnelles taxées à 30 %, fin de la voiture de société. Abstention sur la taxe de 10 % sur les plus-values (2026).", "src": ["fftf-2024", "dh-plusvalues"] },
+      "indexation": { "texte": "Programme 2024 : maintenir et étendre l'indexation automatique.", "src": ["cne-2024"] },
+      "pensions": { "texte": "Programme 2024 : pension à 65 ans pour certains métiers pénibles.", "src": ["cne-2024"] },
+      "chomage": { "texte": "Programme 2024 : contre la limitation dans le temps.", "src": ["cne-2024"] },
+      "sante": { "texte": "ND" },
+      "sortie": { "texte": "Pour des élections rapides ; propose de limiter les formations de gouvernement à trois mois.", "src": ["lavenir-1712-partis", "lavenir-1612-scenario"] },
+      "constitution": { "texte": "ND" }
+    },
+    "votes": { "nucleaire": "Contre", "chomage": "Contre", "regroupement": "Contre", "plusvalues": "Abstention", "pensions": "Contre" },
+    "sondages": [
+      { "region": "Wallonie", "valeur": 7.2, "src": ["lavenir-1812-ipsos"] },
+      { "region": "Bruxelles", "valeur": 7.7, "src": ["bx1-ipsos"] }
+    ]
+  },
+  {
+    "slug": "les-engages",
+    "sigle": "Les Engagés",
+    "nom": "Les Engagés",
+    "groupe": "fr",
+    "famille": "Parti centriste francophone (ancien cdH, refondé en 2022)",
+    "president": "Yvan Verougstraete",
+    "presidentNote": "S'exprime au nom du parti le 12/12/2026.",
+    "presidentSrc": ["dh-verougstraete"],
+    "figures": "Maxime Prévot (vice-Premier ministre sortant), Vanessa Matz (ministre sortante)",
+    "statut": "Majorité sortante",
+    "voix2024": 6.77,
+    "sieges2024": 14,
+    "groupe2026": 14,
+    "regions": "Gouverne en Wallonie (avec le MR), en Fédération Wallonie-Bruxelles (ministre-présidente Elisabeth Degryse) et à Bruxelles.",
+    "profil": "Partenaire du MR dans tous les gouvernements francophones, le parti a pourtant défendu au fédéral une contribution accrue du capital et moins d'économies en santé, des positions proches de celles de Vooruit.",
+    "profilSrc": ["21news-0111"],
+    "crise": [
+      { "date": "01/11/2026", "texte": "Met sur la table des pistes fiscales : taxe sur les plus-values plus élevée, taxe boursière, « exit tax » renforcée, sociétés de management… au moins 1 à 1,5 Md€ demandés aux « épaules les plus larges ». Le MR et la N-VA réagissent négativement.", "src": ["21news-0111"] },
+      { "date": "12/12/2026", "texte": "Yvan Verougstraete estime que « les élections seules ne suffiront pas » et juge trop fragile une majorité alternative avec Anders et Dedecker.", "src": ["btimes-1212-reactions"] },
+      { "date": "13/12/2026", "texte": "Maxime Prévot appelle les cinq partis à « se ressaisir une dernière fois ».", "src": ["bsignal-1212"] },
+      { "date": "16/12/2026", "texte": "Verougstraete : « nous sommes en route vers de nouvelles élections », tout en ajoutant qu'« il ne faut jamais dire jamais ».", "src": ["21news-1712"] },
+      { "date": "17/12/2026", "texte": "Prévot juge les élections probables mais rappelle que « beaucoup de matchs sont gagnés par un goal dans les arrêts de jeu » ; il veut « moderniser » l'État plutôt qu'une grande réforme.", "src": ["lavenir-1712-partis"] }
+    ],
+    "crisePrudence": "Des sources anonymes citées par la DH prêtent aux Engagés des refus lors de la dernière nuit (Bpost, SNCB, statut d'artiste, coopération au développement). Une autre source conteste cette version : elle n'est pas établie.",
+    "positions": {
+      "fiscalite": { "texte": "Prélèvement progressif sur les actifs financiers de plus de 500 000 € (juillet 2026) ; au moins 1 à 1,5 Md€ des « épaules les plus larges » (01/11/2026). Programme 2024 : taxe « one shot » sur la fortune.", "src": ["lalibre-1007", "21news-0111", "fftf-2024"] },
+      "indexation": { "texte": "Programme 2024 : limiter l'indexation des plus hauts salaires (devenu le plafond de 4 000 €). Affirme qu'aucun saut d'index n'était sur la table (11/2026).", "src": ["cne-2024", "rtbf-3011"] },
+      "pensions": { "texte": "Programme 2024 : contre le retour à 65 ans. A voté la réforme des pensions (05/2026).", "src": ["cne-2024", "rtbf-pensions"] },
+      "chomage": { "texte": "Programme 2024 : limitation à deux ans avec un montant de départ plus élevé. Vote conditionné à 300 M€ de compensation pour les CPAS (07/2025).", "src": ["cne-2024", "rtbf-chomage-1807"] },
+      "sante": { "texte": "Réduire les économies en santé et en politique sociale (01/11/2026).", "src": ["21news-0111"] },
+      "sortie": { "texte": "Préfère une relance, mais reconnaît être « en route vers de nouvelles élections » (16/12/2026).", "src": ["21news-1712"] },
+      "constitution": { "texte": "Passer par une déclaration de révision (Vanessa Matz) ; « moderniser » l'État sans grande réforme (Prévot, 17/12/2026).", "src": ["lavenir-1712-partis"] }
+    },
+    "votes": { "nucleaire": "ND", "chomage": "Pour", "regroupement": "Pour", "plusvalues": "Pour", "pensions": "Pour" },
+    "sondages": [
+      { "region": "Wallonie", "valeur": 14.8, "src": ["lavenir-1812-ipsos"] },
+      { "region": "Bruxelles", "valeur": 10.7, "src": ["bx1-ipsos"] }
+    ]
+  },
+  {
+    "slug": "mr",
+    "sigle": "MR",
+    "nom": "Mouvement Réformateur",
+    "groupe": "fr",
+    "famille": "Parti libéral francophone",
+    "president": "Georges-Louis Bouchez",
+    "presidentNote": "Cité comme président fin 2026.",
+    "presidentSrc": ["lavenir-1712-partis"],
+    "figures": "Sophie Wilmès (personnalité la plus populaire en Wallonie et à Bruxelles selon Ipsos), David Clarinval (ministre de l'Emploi sortant)",
+    "statut": "Majorité sortante",
+    "voix2024": 10.26,
+    "sieges2024": 20,
+    "groupe2026": 20,
+    "regions": "Gouverne en Wallonie (gouvernement Dolimont), en Fédération Wallonie-Bruxelles et à Bruxelles, où Boris Dilliès (MR) est ministre-président depuis le 14/02/2026.",
+    "profil": "Premier parti francophone en 2024, le MR refuse toute nouvelle taxe au-delà de la règle de l'accord de coalition, qui limite les nouvelles recettes à un neuvième de l'effort. Il est le seul parti de la majorité sortante à refuser ouvertement la voie de la révision de la Constitution.",
+    "profilSrc": ["rtbf-chrono", "lavenir-1712-partis"],
+    "crise": [
+      { "date": "Été 2026", "texte": "S'oppose « catégoriquement » à la hausse de la TVA de 21 à 22 % proposée par le Premier ministre ; la mesure est abandonnée.", "src": ["lavenir-1212-tva"] },
+      { "date": "12/12/2026", "texte": "Bouchez avait des réserves sur « une vingtaine de lignes » du tableau final ; il écrit aux membres qu'« hier, il était clairement possible de faire un accord » et estime qu'il ne restait que 10 % du chemin.", "src": ["rtbf-chrono", "lalibre-1212-vooruit"] },
+      { "date": "13/12/2026", "texte": "Demande un « Bart De Wever II, le retour ».", "src": ["rtbf-1312-saga"] },
+      { "date": "17/12/2026", "texte": "Veut « former un budget le plus rapidement possible », rejette une « aventure institutionnelle » et dit non à une révision de la Constitution « demain, après-demain et encore le mois prochain ».", "src": ["lavenir-1712-partis"] },
+      { "date": "18/12/2026", "texte": "Veut profiter des congés pour ramener Vooruit à la table ; entre Vooruit et Anders, donne la priorité aux socialistes.", "src": ["rtbf-1812-passisur"] }
+    ],
+    "positions": {
+      "fiscalite": { "texte": "Pas de nouvelles recettes au-delà de la règle du neuvième ; contre la hausse de TVA (été 2026) ; contre l'impôt sur la fortune (programme 2024). Programme 2024 : maintien de l'exonération des plus-values sur actions, mais vote de la taxe de 10 % en 2026 (compromis de coalition).", "src": ["lavenir-1212-tva", "cne-2024", "dh-plusvalues"] },
+      "indexation": { "texte": "Programme 2024 : statu quo. Affirme qu'aucun saut d'index n'était prévu (11/2026).", "src": ["cne-2024", "rtbf-3011"] },
+      "pensions": { "texte": "Programme 2024 : contre le retour à 65 ans. A voté la réforme des pensions (05/2026).", "src": ["cne-2024", "rtbf-pensions"] },
+      "chomage": { "texte": "Programme 2024 : deux ans maximum, sauf pour les plus de 55 ans. Le ministre de l'Emploi sortant, David Clarinval, est MR.", "src": ["cne-2024", "bx1-onem"] },
+      "sante": { "texte": "ND" },
+      "sortie": { "texte": "Relance « De Wever II » ; contre des élections anticipées.", "src": ["rtbf-1312-saga", "lavenir-1712-partis"] },
+      "constitution": { "texte": "Non à la révision « demain, après-demain et encore le mois prochain » (17/12/2026).", "src": ["lavenir-1712-partis"] }
+    },
+    "votes": { "nucleaire": "Pour", "chomage": "Pour", "regroupement": "Pour", "plusvalues": "Pour", "pensions": "Pour" },
+    "sondages": [
+      { "region": "Wallonie", "valeur": 21.6, "src": ["lavenir-1812-ipsos"] },
+      { "region": "Bruxelles", "valeur": 16.6, "src": ["bx1-ipsos"] }
+    ]
+  },
+  {
+    "slug": "ps",
+    "sigle": "PS",
+    "nom": "Parti Socialiste",
+    "groupe": "fr",
+    "famille": "Parti socialiste francophone",
+    "president": "Paul Magnette",
+    "presidentNote": "Réélu en 2023 ; s'exprime comme président le 12/12/2026.",
+    "presidentSrc": ["rtbf-magnette", "lalibre-1212-reactions"],
+    "figures": "Pierre-Yves Dermagne",
+    "statut": "Opposition",
+    "voix2024": 8.04,
+    "sieges2024": 16,
+    "groupe2026": 16,
+    "regions": "Dans l'opposition au fédéral et en Wallonie ; gouverne à Bruxelles depuis février 2026.",
+    "profil": "Premier parti de Wallonie dans les sondages de 2026, le PS est passé d'une prudence sur le calendrier à un appel clair aux élections.",
+    "profilSrc": ["rtbf-1312-saga", "lavenir-1712-partis"],
+    "crise": [
+      { "date": "03/12/2026", "texte": "Qualifie d'« échec » la réforme du chômage.", "src": ["dh-ps-chomage"] },
+      { "date": "12/12/2026", "texte": "Paul Magnette dénonce une « lamentable perte de temps et d'argent » et réclame une « révolution fiscale ».", "src": ["lalibre-1212-reactions"] },
+      { "date": "13/12/2026", "texte": "Après avoir refusé d'« ajouter du chaos au chaos », juge que des élections début 2027 ne seraient « pas un scénario catastrophe ».", "src": ["rtbf-1312-saga"] },
+      { "date": "17/12/2026", "texte": "Magnette parle de « la seule issue logique », met en garde contre des « manœuvres dilatoires » autour de la liste d'articles : « le peuple tranchera ».", "src": ["lavenir-1712-partis"] }
+    ],
+    "positions": {
+      "fiscalite": { "texte": "« Révolution fiscale » (12/12/2026). Programme 2024 : plus-values exceptionnelles taxées à 30 %, impôt européen sur la fortune. A voté la taxe de 10 % sur les plus-values (2026).", "src": ["lalibre-1212-reactions", "fftf-2024", "dh-plusvalues"] },
+      "indexation": { "texte": "Programme 2024 : maintenir et étendre l'indexation automatique.", "src": ["cne-2024"] },
+      "pensions": { "texte": "Programme 2024 : retour à 65 ans avec 42 ans de carrière (40 pour les métiers pénibles).", "src": ["cne-2024"] },
+      "chomage": { "texte": "Contre la limitation dans le temps (programme 2024) ; parle d'« échec » de la réforme (03/12/2026).", "src": ["cne-2024", "dh-ps-chomage"] },
+      "sante": { "texte": "Dénonce 2 Md€ d'économies supplémentaires en santé dans l'offre finale (Dermagne).", "src": ["rtbf-9milliards"] },
+      "sortie": { "texte": "Élections : « la seule issue logique » (17/12/2026).", "src": ["lavenir-1712-partis"] },
+      "constitution": { "texte": "Met en garde contre des « manœuvres dilatoires » sur la liste d'articles. Seul groupe à avoir voté contre la révision de l'art. 195 en juillet 2026.", "src": ["lavenir-1712-partis", "rtbf-0207-art195"] }
+    },
+    "votes": { "nucleaire": "Abstention", "chomage": "Contre", "regroupement": "Contre", "plusvalues": "Pour", "pensions": "Contre" },
+    "sondages": [
+      { "region": "Wallonie", "valeur": 28.1, "src": ["lavenir-1812-ipsos"] },
+      { "region": "Bruxelles", "valeur": 15.9, "src": ["bx1-ipsos"] }
+    ]
+  },
+  {
+    "slug": "ptb-pvda",
+    "sigle": "PTB-PVDA",
+    "nom": "Parti du Travail de Belgique – Partij van de Arbeid",
+    "groupe": "national",
+    "famille": "Parti de gauche radicale, unitaire, présent dans les trois régions",
+    "president": "Raoul Hedebouw",
+    "presidentNote": "Présenté comme président par le parti et par La Libre le 12/12/2026.",
+    "presidentSrc": ["ptb-hedebouw", "lalibre-1212-reactions"],
+    "figures": "",
+    "statut": "Opposition",
+    "voix2024": 9.86,
+    "sieges2024": 15,
+    "groupe2026": 15,
+    "regions": "Dans l'opposition partout.",
+    "profil": "Seul grand parti national avec des listes en Flandre, en Wallonie et à Bruxelles. En forte hausse en Wallonie dans les sondages de 2026, premier parti à Bruxelles.",
+    "profilSrc": ["wiki-2024", "lavenir-1812-ipsos"],
+    "crise": [
+      { "date": "12/12/2026", "texte": "Raoul Hedebouw reproche à De Wever d'avoir préféré démissionner plutôt que de protéger le pouvoir d'achat ; réclame une « vraie taxe des millionnaires » et qualifie le budget de l'armée de « tabou intouché ».", "src": ["btimes-1212-reactions"] },
+      { "date": "13/12/2026", "texte": "Met en garde contre « 500 à 600 jours de crise politique ».", "src": ["rtbf-1312-saga"] },
+      { "date": "17/12/2026", "texte": "S'oppose à « un nouveau round de querelles communautaires » ; à la Chambre : « Arrêtez de nous faire payer ! ».", "src": ["rtbf-1712-direct"] },
+      { "date": "18/12/2026", "texte": "Souhaite des élections « dans les semaines et mois » à venir.", "src": ["rtbf-1812-passisur"] }
+    ],
+    "positions": {
+      "fiscalite": { "texte": "« Vraie taxe des millionnaires » (12/12/2026). Programme 2024 : 2 % au-delà de 5 M€, 3 % au-delà de 10 M€. A voté la taxe de 10 % sur les plus-values (2026).", "src": ["btimes-1212-reactions", "fftf-2024", "dh-plusvalues"] },
+      "indexation": { "texte": "Programme 2024 : maintenir et étendre l'indexation automatique.", "src": ["cne-2024"] },
+      "pensions": { "texte": "Programme 2024 : retour à 65 ans. Coordonne un recours collectif contre la réforme (05/2026).", "src": ["cne-2024", "dh-pensions"] },
+      "chomage": { "texte": "Programme 2024 : contre la limitation dans le temps.", "src": ["cne-2024"] },
+      "sante": { "texte": "ND" },
+      "sortie": { "texte": "Élections « dans les semaines et mois » (18/12/2026).", "src": ["rtbf-1812-passisur"] },
+      "constitution": { "texte": "Contre « un nouveau round de querelles communautaires » (17/12/2026).", "src": ["rtbf-1712-direct"] }
+    },
+    "votes": { "nucleaire": "Abstention", "chomage": "Contre", "regroupement": "Contre", "plusvalues": "Pour", "pensions": "Contre" },
+    "sondages": [
+      { "region": "Wallonie", "valeur": 24.5, "src": ["lavenir-1812-ipsos"] },
+      { "region": "Bruxelles", "valeur": 24.0, "note": "19,6 % selon Bruzz (écart non résolu)", "src": ["bx1-ipsos", "bruzz-ipsos"] },
+      { "region": "Flandre", "valeur": 6.9, "src": ["lavenir-1812-ipsos", "bruzz-ipsos"] }
+    ]
+  },
+  {
+    "slug": "anders",
+    "sigle": "Anders",
+    "nom": "Anders (ex-Open Vld)",
+    "groupe": "nl",
+    "famille": "Parti libéral flamand, rebaptisé « Anders » le 19/01/2026 ; Renew Europe",
+    "president": "Frédéric De Gucht",
+    "presidentNote": "Élu le 17/10/2025.",
+    "presidentSrc": ["vrt-degucht"],
+    "figures": "Alexia Bertrand",
+    "statut": "Opposition",
+    "voix2024": 5.45,
+    "sieges2024": 7,
+    "groupe2026": 6,
+    "regions": "Dans l'opposition au fédéral ; gouverne à Bruxelles (ministre des Finances et du Budget).",
+    "profil": "L'ancien Open Vld a changé de nom le 19 janvier 2026. Il est le seul parti d'opposition qui ne réclame pas d'élections et se propose pour remplacer Vooruit. Egbert Lachaert a quitté son groupe en septembre 2026.",
+    "profilSrc": ["lalibre-anders", "wiki-anders", "vrt-lachaert"],
+    "crise": [
+      { "date": "03/11/2026", "texte": "Frédéric De Gucht offre de remplacer Vooruit pour « appliquer une politique économique de droite ».", "src": ["lalibre-0311-degucht"] },
+      { "date": "13/12/2026", "texte": "Propose de soutenir un gouvernement relancé, depuis l'opposition ou dans la majorité, sans hausse d'impôts.", "src": ["bruzz-1312"] },
+      { "date": "17/12/2026", "texte": "Alexia Bertrand : « Nous vous tendons la main et vous claquez la porte » ; les élections seraient « le choléra pour le pays et le budget ».", "src": ["lavenir-1712-partis"] }
+    ],
+    "positions": {
+      "fiscalite": { "texte": "Pas de hausse d'impôts (13/12/2026). A voté contre la taxe sur les plus-values et déposé 33 amendements (04/2026).", "src": ["bruzz-1312", "dh-plusvalues"] },
+      "indexation": { "texte": "ND" },
+      "pensions": { "texte": "Abstention sur la réforme des pensions (05/2026).", "src": ["rtbf-pensions"] },
+      "chomage": { "texte": "Abstention de l'Open Vld sur la loi-programme (07/2025).", "src": ["rtbf-chomage-1807"] },
+      "sante": { "texte": "ND" },
+      "sortie": { "texte": "Contre les élections ; propose une majorité alternative sans Vooruit.", "src": ["lavenir-1712-partis", "bruzz-1312"] },
+      "constitution": { "texte": "ND" }
+    },
+    "votes": { "nucleaire": "ND", "chomage": "Abstention", "regroupement": "Pour", "plusvalues": "Contre", "pensions": "Abstention" },
+    "sondages": [
+      { "region": "Flandre", "valeur": 3.8, "src": ["lavenir-1812-ipsos"] }
+    ]
+  },
+  {
+    "slug": "cdv",
+    "sigle": "CD&V",
+    "nom": "Christen-Democratisch en Vlaams",
+    "groupe": "nl",
+    "famille": "Parti chrétien-démocrate flamand",
+    "president": "Sammy Mahdi",
+    "presidentNote": "Cité comme président à l'automne 2026.",
+    "presidentSrc": ["lavenir-1312-weekend"],
+    "figures": "Vincent Van Peteghem, Annelies Verlinden (ministre sortante)",
+    "statut": "Majorité sortante",
+    "voix2024": 7.98,
+    "sieges2024": 11,
+    "groupe2026": 11,
+    "regions": "Gouverne en Flandre et fait partie de la coalition bruxelloise (sans portefeuille selon la liste des ministres, à confirmer).",
+    "profil": "Partenaire le plus hésitant de l'Arizona après la chute, le CD&V renvoie la responsabilité à la fois à Vooruit et au MR et espère encore un accord.",
+    "profilSrc": ["bruzz-1312", "rtbf-1812-passisur"],
+    "crise": [
+      { "date": "13/12/2026", "texte": "Sammy Mahdi présente l'offre finale : baisse des cotisations patronales, 1 Md€ d'investissements, 1,2 Md€ demandés aux plus riches, aucun saut d'index, norme de croissance de 3 % en santé maintenue.", "src": ["lavenir-1312-weekend"] },
+      { "date": "13/12/2026", "texte": "Vincent Van Peteghem veut un « BDW II » plutôt qu'une campagne et cite trois options : gouvernement minoritaire, gouvernement avec Anders, nouvel accord de coalition.", "src": ["bruzz-1312"] },
+      { "date": "18/12/2026", "texte": "Mahdi espère un accord entre partenaires « pendant la période de Noël ».", "src": ["rtbf-1812-passisur"] }
+    ],
+    "positions": {
+      "fiscalite": { "texte": "L'offre finale demandait 1,2 Md€ aux plus riches, selon Mahdi (13/12/2026). Programme : ND.", "src": ["lavenir-1312-weekend"] },
+      "indexation": { "texte": "« Pas de saut d'index sur la table » (Mahdi, 13/12/2026).", "src": ["lavenir-1312-weekend"] },
+      "pensions": { "texte": "A voté la réforme des pensions (05/2026). Programme : ND.", "src": ["rtbf-pensions"] },
+      "chomage": { "texte": "A voté la loi-programme (07/2025).", "src": ["rtbf-chomage-1807"] },
+      "sante": { "texte": "Norme de croissance de 3 % maintenue dans l'offre finale (Mahdi, 13/12/2026).", "src": ["lavenir-1312-weekend"] },
+      "sortie": { "texte": "Relance « BDW II » (13/12) ; espère un accord à Noël (18/12/2026).", "src": ["bruzz-1312", "rtbf-1812-passisur"] },
+      "constitution": { "texte": "ND" }
+    },
+    "votes": { "nucleaire": "ND", "chomage": "Pour", "regroupement": "Pour", "plusvalues": "Pour", "pensions": "Pour" },
+    "sondages": [
+      { "region": "Flandre", "valeur": 13.0, "src": ["lavenir-1812-ipsos"] }
+    ]
+  },
+  {
+    "slug": "groen",
+    "sigle": "Groen",
+    "nom": "Groen",
+    "groupe": "nl",
+    "famille": "Parti écologiste flamand ; groupe commun Ecolo-Groen à la Chambre",
+    "president": "Aimen Horch",
+    "presidentNote": "Élu en mars 2026 (titre d'article uniquement).",
+    "presidentSrc": ["vrt-groen"],
+    "figures": "Matti Vandemaele",
+    "statut": "Opposition",
+    "voix2024": 4.65,
+    "sieges2024": 6,
+    "groupe2026": 6,
+    "regions": "Dans l'opposition au fédéral ; gouverne à Bruxelles (ministre de la Mobilité).",
+    "profil": "Parti frère d'Ecolo, avec lequel il forme un groupe commun à la Chambre. Nos sources ne documentent pas ses positions thématiques récentes.",
+    "profilSrc": ["wiki-dillies"],
+    "crise": [
+      { "date": "17/12/2026", "texte": "Matti Vandemaele se réjouit de la fin de l'expérience « De Wever-Rousseau », mais note qu'avec une porte encore ouverte à la relance « on en est au même point qu'il y a une semaine ».", "src": ["bruzz-1712"] },
+      { "date": "17/12/2026", "texte": "Veut que l'article 23 de la Constitution (droit de mener une vie conforme à la dignité humaine) reste hors de la liste de révision.", "src": ["bruzz-1712"] }
+    ],
+    "positions": {
+      "fiscalite": { "texte": "ND" },
+      "indexation": { "texte": "ND" },
+      "pensions": { "texte": "ND" },
+      "chomage": { "texte": "ND" },
+      "sante": { "texte": "ND" },
+      "sortie": { "texte": "Salue la fin de l'expérience Arizona (17/12/2026).", "src": ["bruzz-1712"] },
+      "constitution": { "texte": "Exclure l'article 23 de la liste de révision (17/12/2026).", "src": ["bruzz-1712"] }
+    },
+    "votes": { "nucleaire": "Contre", "chomage": "Contre", "regroupement": "Contre", "plusvalues": "Abstention", "pensions": "Contre" },
+    "sondages": [
+      { "region": "Flandre", "valeur": 6.6, "src": ["lavenir-1812-ipsos"] }
+    ]
+  },
+  {
+    "slug": "n-va",
+    "sigle": "N-VA",
+    "nom": "Nieuw-Vlaamse Alliantie",
+    "groupe": "nl",
+    "famille": "Parti nationaliste flamand",
+    "president": "Valerie Van Peel",
+    "presidentNote": "Élue le 26/04/2025 avec 96,26 % ; aucune source de décembre 2026, aucun changement signalé.",
+    "presidentSrc": ["lalibre-vanpeel"],
+    "figures": "Bart De Wever (Premier ministre démissionnaire), Jan Jambon (ministre des Pensions sortant), Axel Ronse (chef de groupe)",
+    "statut": "Majorité sortante",
+    "voix2024": 16.71,
+    "sieges2024": 24,
+    "groupe2026": 23,
+    "regions": "Gouverne en Flandre (gouvernement Diependaele, avec Vooruit et le CD&V selon la composition de 2024, à confirmer).",
+    "profil": "Premier parti de Belgique en 2024, la N-VA a dirigé le gouvernement fédéral pour la première fois. Jean-Marie Dedecker, élu sur sa liste, a quitté son groupe le 3 février 2025. Attention : les propositions de Bart De Wever comme Premier ministre (TVA, loi de stabilité) sont des compromis de coalition, pas le programme de la N-VA.",
+    "profilSrc": ["politico-dewever", "vrt-dedecker"],
+    "crise": [
+      { "date": "13/10/2026", "texte": "Bart De Wever, comme Premier ministre, propose une « loi de stabilité » qui gèlerait l'indexation ; elle s'enlise.", "src": ["lavenir-1212-tva"] },
+      { "date": "12/12/2026", "texte": "De Wever remet la démission du gouvernement, avant l'échéance du 31 décembre qu'il s'était fixée.", "src": ["rtbf-chrono"] },
+      { "date": "13/12/2026", "texte": "Le chef de groupe Axel Ronse annonce que la N-VA ne votera pas de dissolution de la Chambre.", "src": ["bruzz-1312"] },
+      { "date": "17/12/2026", "texte": "De Wever ne voit pas la « maturité » espérée : si la répartition des sièges ne permet plus de majorité, « la population doit à nouveau trancher ». Il engage la voie de l'article 195 et cite la suppression du Sénat comme sujet largement soutenu.", "src": ["bruzz-1712", "rtbf-1712-direct"] }
+    ],
+    "positions": {
+      "fiscalite": { "texte": "Programme : ND. Comme Premier ministre, De Wever a proposé une TVA à 22 % et un taux unique de 9 % (été 2026, abandonné face au MR).", "src": ["lavenir-1212-tva"] },
+      "indexation": { "texte": "« Loi de stabilité » gelant l'indexation, proposée par De Wever comme Premier ministre (13/10/2026).", "src": ["lavenir-1212-tva"] },
+      "pensions": { "texte": "Réforme portée par le ministre Jan Jambon (N-VA), votée en mai 2026.", "src": ["rtbf-pensions"] },
+      "chomage": { "texte": "A voté la loi-programme (07/2025).", "src": ["rtbf-chomage-1807"] },
+      "sante": { "texte": "ND (l'offre finale du Premier ministre comptait 1,479 Md€ d'économies en santé).", "src": ["rtbf-dernier-tableau"] },
+      "sortie": { "texte": "Refuse une dissolution le 13/12 ; le 17/12, De Wever juge que la population doit trancher.", "src": ["bruzz-1312", "bruzz-1712"] },
+      "constitution": { "texte": "Pour une déclaration de révision (art. 195). Selon La Libre, la N-VA répète qu'un gouvernement avec le PS supposerait le confédéralisme.", "src": ["rtbf-1712-direct", "lalibre-1912-chaos"] }
+    },
+    "votes": { "nucleaire": "ND", "chomage": "Pour", "regroupement": "Pour", "plusvalues": "Pour", "pensions": "Pour" },
+    "sondages": [
+      { "region": "Flandre", "valeur": 22.2, "src": ["lavenir-1812-ipsos"] }
+    ]
+  },
+  {
+    "slug": "vlaams-belang",
+    "sigle": "Vlaams Belang",
+    "nom": "Vlaams Belang",
+    "groupe": "nl",
+    "famille": "Parti nationaliste flamand indépendantiste ; Patriotes pour l'Europe. Wikipedia le classe « de la droite à l'extrême droite » ; le parti se dit « droite nationaliste » et « conservateur ».",
+    "president": "Tom Van Grieken",
+    "presidentNote": "Président depuis 2014 ; porte-parole le 12/12/2026.",
+    "presidentSrc": ["wiki-vb", "vb-1212"],
+    "figures": "Barbara Pas (cheffe de groupe)",
+    "statut": "Opposition",
+    "voix2024": 13.77,
+    "sieges2024": 20,
+    "groupe2026": 20,
+    "regions": "Dans l'opposition partout. La plupart des partis refusent de gouverner avec lui (le « cordon sanitaire »), avec des premières brèches locales en 2024.",
+    "profil": "Premier parti de Flandre dans tous les sondages de 2026, à 30 % en décembre. Il vise une république flamande indépendante par sécession pacifique.",
+    "profilSrc": ["wiki-vb", "lavenir-1812-ipsos"],
+    "crise": [
+      { "date": "12/12/2026", "texte": "Tom Van Grieken : « Het woord is nu aan de kiezer » (la parole est maintenant à l'électeur) ; Barbara Pas estime que le Roi aurait dû accepter la première démission.", "src": ["vb-1212"] },
+      { "date": "14/12/2026", "texte": "Lance une procédure parlementaire sur une révision de la Constitution.", "src": ["btimes-1412"] },
+      { "date": "17/12/2026", "texte": "Soutient la démarche de De Wever et veut que tous les articles de la Constitution figurent dans la liste de révision.", "src": ["bruzz-1712"] }
+    ],
+    "positions": {
+      "fiscalite": { "texte": "Priorités affichées : pouvoir d'achat, impôts, sécurité, immigration (27/11/2026, selon un média proche du parti). A voté contre la taxe sur les plus-values.", "src": ["vnieuws-2711", "dh-plusvalues"] },
+      "indexation": { "texte": "ND" },
+      "pensions": { "texte": "ND" },
+      "chomage": { "texte": "ND" },
+      "sante": { "texte": "ND" },
+      "sortie": { "texte": "Élections immédiates (12/12/2026).", "src": ["vb-1212"] },
+      "constitution": { "texte": "Tous les articles dans la liste de révision ; indépendance de la Flandre.", "src": ["bruzz-1712", "wiki-vb"] }
+    },
+    "votes": { "nucleaire": "ND", "chomage": "Contre", "regroupement": "Pour", "plusvalues": "Contre", "pensions": "Contre" },
+    "sondages": [
+      { "region": "Flandre", "valeur": 30.0, "src": ["lavenir-1812-ipsos"] }
+    ]
+  },
+  {
+    "slug": "vooruit",
+    "sigle": "Vooruit",
+    "nom": "Vooruit",
+    "groupe": "nl",
+    "famille": "Parti socialiste flamand",
+    "president": "Conner Rousseau",
+    "presidentNote": "Toujours présenté comme président les 30/11 et 14/12/2026 ; aucun départ de la présidence trouvé (il a quitté la table des négociations dans la nuit du 12/12).",
+    "presidentSrc": ["bruzz-3011", "bruzz-1412"],
+    "figures": "Frank Vandenbroucke (ministre de la Santé sortant)",
+    "statut": "Majorité sortante",
+    "voix2024": 8.11,
+    "sieges2024": 13,
+    "groupe2026": 13,
+    "regions": "Gouverne en Flandre et à Bruxelles.",
+    "profil": "Vooruit a rejeté l'offre finale de Bart De Wever dans la nuit du 11 au 12 décembre, au nom de trois conditions : protéger le pouvoir d'achat et l'indexation, protéger les soins de santé, et obtenir une contribution supplémentaire des plus grandes fortunes.",
+    "profilSrc": ["rtbf-dernier-tableau", "bruzz-1412"],
+    "crise": [
+      { "date": "25/11/2026", "texte": "Ultimatum : des garanties sur l'index et une contribution des millionnaires, sinon « qu'ils cherchent une autre majorité ».", "src": ["bruzz-2511"] },
+      { "date": "12/12/2026 (1 h 45)", "texte": "Conner Rousseau rejette l'offre finale et quitte les négociations : « Prendre ses responsabilités signifie parfois aussi oser dire non ».", "src": ["dh-coulisses", "lalibre-1212-rousseau"] },
+      { "date": "14/12/2026", "texte": "N'exclut pas un De Wever II, mais seulement avec des « garanties très claires » ; affirme que c'est De Wever qui a « débranché la prise ».", "src": ["bruzz-1412"] },
+      { "date": "17/12/2026", "texte": "Constate que « le Premier ministre a décidé de franchir le pas vers des élections ».", "src": ["lalibre-1712-espoir"] }
+    ],
+    "positions": {
+      "fiscalite": { "texte": "Contribution des millionnaires : 1,5 Md€ demandés, puis 1,1-1,2 Md€ ; juge insuffisant le 1,149 Md€ de l'offre finale.", "src": ["rtbf-3011", "rtbf-dernier-tableau"] },
+      "indexation": { "texte": "Protéger l'indexation : ligne rouge (25/11 et 14/12/2026). Avait accepté le plafonnement de l'index en novembre 2025.", "src": ["bruzz-2511", "bruzz-1412", "rtbf-budget-nov2025"] },
+      "pensions": { "texte": "Refuse « la facture sur les pensions » (10/12/2026). A voté la réforme des pensions (05/2026).", "src": ["21news-1012", "rtbf-pensions"] },
+      "chomage": { "texte": "A voté la loi-programme (07/2025).", "src": ["rtbf-chomage-1807"] },
+      "sante": { "texte": "Protéger les soins : ligne rouge ; « trop is te veel » (Frank Vandenbroucke).", "src": ["rtbf-dernier-tableau"] },
+      "sortie": { "texte": "De Wever II seulement avec des « garanties très claires » (14/12) ; constate le choix des élections (17/12/2026).", "src": ["bruzz-1412", "lalibre-1712-espoir"] },
+      "constitution": { "texte": "ND" }
+    },
+    "votes": { "nucleaire": "ND", "chomage": "Pour", "regroupement": "Pour", "plusvalues": "Pour", "pensions": "Pour" },
+    "sondages": [
+      { "region": "Flandre", "valeur": 16.3, "src": ["lavenir-1812-ipsos"] }
+    ]
+  }
+]

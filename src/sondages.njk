@@ -1,0 +1,81 @@
+---
+layout: layouts/page.njk
+title: "Les sondages"
+kicker: "Intentions de vote"
+lead: "Ce que disent les enquêtes en Flandre, en Wallonie et à Bruxelles, et comment les lire sans se tromper. Un sondage n'est pas une élection : c'est une photographie, avec une marge d'erreur."
+description: "Derniers sondages d'intentions de vote en Belgique (Ipsos, Dedicated) par région, avec dates, échantillons, marges d'erreur et précautions de lecture."
+permalink: /sondages/
+toc:
+  - { id: "dernier", label: "Le dernier sondage" }
+  - { id: "flandre", label: "Flandre" }
+  - { id: "wallonie", label: "Wallonie" }
+  - { id: "bruxelles", label: "Bruxelles" }
+  - { id: "precautions", label: "Bien lire un sondage" }
+---
+{% import "partials/macros.njk" as m %}
+
+<section class="block" id="dernier">
+  <h2>Le dernier sondage : Grand Baromètre Ipsos de décembre 2026</h2>
+  <div class="table-wrap prose" tabindex="0">
+    <table>
+      <tbody>
+        <tr><th scope="row">Commanditaires</th><td>{{ sondages.dernier.institut }}</td></tr>
+        <tr><th scope="row">Terrain</th><td>{{ sondages.dernier.terrain }}</td></tr>
+        <tr><th scope="row">Publication</th><td>{{ sondages.dernier.publication }}</td></tr>
+        <tr><th scope="row">Échantillon</th><td>{{ sondages.dernier.echantillon }}</td></tr>
+        <tr><th scope="row">Marge d'erreur</th><td>{{ sondages.dernier.marge }}</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cite">Sources : {{ sondages.dernier.src | cites | safe }}</p>
+  <div class="chart-grid">
+    {%- for r in sondages.regions %}
+    {{ m.bars(r.dernier, r.nom, "Intentions de vote pour la Chambre, en % (Ipsos, 18/12/2026)", 40) }}
+    {%- endfor %}
+  </div>
+</section>
+
+{%- for r in sondages.regions %}
+<section class="block" id="{{ r.id }}">
+  <h2>{{ r.nom }} : l'évolution en 2026</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Sondages en {{ r.nom }}">
+    <table>
+      <caption>Intentions de vote pour la Chambre en {{ r.nom }} (%) <span class="small">n.c. : non communiqué dans nos sources · n.d. : non disponible</span></caption>
+      <thead>
+        <tr>
+          <th scope="col">Sondage</th>
+          <th scope="col">Terrain</th>
+          <th scope="col">Publication</th>
+          {%- for pa in r.partis %}<th scope="col" class="num">{{ pa }}</th>{% endfor %}
+          <th scope="col">Source</th>
+        </tr>
+      </thead>
+      <tbody>
+        {%- for h in r.historique %}
+        <tr{% if loop.last %} class="is-highlight"{% endif %}>
+          <th scope="row">{{ h.label }}</th>
+          <td>{{ h.terrain }}</td>
+          <td>{{ h.publication }}</td>
+          {%- for pa in r.partis %}<td class="num">{{ h.valeurs[pa] | pct }}</td>{% endfor %}
+          <td>{{ h.src | cites | safe }}</td>
+        </tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+  {%- for n in r.notes %}
+  <div class="callout{% if loop.first %} callout--warn{% endif %} prose"><p>{{ n }} {{ r.notesSrc[loop.index0] | cites | safe }}</p></div>
+  {%- endfor %}
+</section>
+{%- endfor %}
+
+<section class="block prose" id="precautions">
+  <h2>Bien lire un sondage</h2>
+  <ul>
+    {%- for p in sondages.precautions %}
+    <li>{{ p }}</li>
+    {%- endfor %}
+  </ul>
+  <p>Côté personnalités, Sophie Wilmès (MR), Raoul Hedebouw (PTB) et Paul Magnette (PS) forment le trio de tête en Wallonie en décembre 2026 ; Sophie Wilmès, Bart De Wever et Paul Magnette à Bruxelles. {% cite "bx1-ipsos" %}</p>
+  <p>Pour les sondages flamands, l'agrégateur <a href="https://www.allepeilingen.be/" rel="noopener">AllePeilingen</a> rassemble les enquêtes publiées. Le Vlaams Belang reste sous « cordon sanitaire » : la plupart des partis refusent de gouverner avec lui, ce qui pèse sur la formation d'une majorité quel que soit son score. {% cite "wiki-vb" %}</p>
+</section>

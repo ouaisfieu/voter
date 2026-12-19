@@ -1,0 +1,11 @@
+{
+  "title": "Voter en connaissance de cause",
+  "shortTitle": "Voter",
+  "tagline": "Comprendre la crise politique belge de décembre 2026 avant d'aller voter",
+  "description": "Site d'information neutre et sourcé : chute du gouvernement De Wever, enjeux budgétaires, positions des partis, sondages, scénarios d'élections anticipées et mode d'emploi du vote en Belgique.",
+  "lang": "fr-BE",
+  "updated": "2026-12-19",
+  "updatedLabel": "19 décembre 2026",
+  "url": "https://ouaisfieu.github.io/voter",
+  "repo": "https://github.com/ouaisfieu/voter"
+}

@@ -1,0 +1,95 @@
+---
+layout: layouts/base.njk
+title: "Accueil"
+description: "Le gouvernement De Wever est tombé le 12 décembre 2026. Ce site neutre et sourcé explique la crise, les enjeux, les positions des partis et comment voter si des élections anticipées ont lieu."
+bodyClass: home
+---
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Belgique · Crise politique de décembre 2026</p>
+    <h1>Comprendre la crise avant d'aller voter</h1>
+    <p class="lead">Le gouvernement fédéral de Bart De Wever est tombé le 12 décembre 2026, faute d'accord sur le budget. Des élections anticipées se profilent, sans date officielle. Ce site rassemble, en un seul endroit, ce qu'il faut savoir pour voter en connaissance de cause : les faits, les enjeux, les positions de chaque parti et le mode d'emploi du vote. Sans consigne de vote, avec une source pour chaque information.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="/crise/">Comprendre la crise en 5 minutes</a>
+      <a class="btn btn-ghost" href="/comparer/">Comparer les partis</a>
+      <a class="btn btn-ghost" href="/voter/">Comment voter</a>
+    </div>
+
+    <div class="facts">
+      <div class="fact">
+        <span class="fact-value">12/12/2026</span>
+        <span class="fact-label">Le Roi accepte la démission du gouvernement, qui passe en affaires courantes.</span>
+        {% cite "rtbf-chrono" %}
+      </div>
+      <div class="fact">
+        <span class="fact-value">&lt; 1 Md€</span>
+        <span class="fact-label">L'écart restant entre partenaires sur un effort de 10 milliards d'ici 2029, selon le MR.</span>
+        {% cite "rtbf-chrono", "lalibre-1812-wunsch" %}
+      </div>
+      <div class="fact">
+        <span class="fact-value">Mi-mars 2027 ?</span>
+        <span class="fact-label">Date d'élection la plus souvent citée (14 ou 21 mars), mais rien n'est officiel.</span>
+        {% cite "lavenir-1812-art195" %}
+      </div>
+      <div class="fact">
+        <span class="fact-value">6,4 %</span>
+        <span class="fact-label">Déficit public prévu en 2029 sans nouvelles mesures (Banque nationale).</span>
+        {% cite "bnb-projections" %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap page-body">
+  <section class="block">
+    <h2>L'essentiel en cinq points</h2>
+    <ul class="key-points prose">
+      <li><strong>Pourquoi le gouvernement est tombé.</strong> Les cinq partis de la coalition « Arizona » (N-VA, MR, Les Engagés, Vooruit, CD&V) ne se sont pas mis d'accord sur la répartition d'un effort budgétaire de 10 milliards d'euros. Vooruit voulait protéger l'indexation et les soins de santé et faire davantage contribuer les grandes fortunes ; le MR refusait de nouvelles recettes au-delà de la règle de l'accord de coalition. {% cite "rtbf-chrono", "rtbf-dernier-tableau" %}</li>
+      <li><strong>Qui est responsable ?</strong> Les versions divergent : certains accusent Vooruit, qui a dit non à l'offre finale ; Vooruit accuse Bart De Wever d'avoir « débranché la prise » ; d'autres pointent aussi le MR. <a href="/crise/#recits">Les trois récits</a> {% cite "lalibre-1212-vooruit", "bruzz-1412", "btimes-1412" %}</li>
+      <li><strong>La suite n'est pas tranchée.</strong> Le 17 décembre, Bart De Wever a engagé la voie d'une déclaration de révision de la Constitution (article 195), qui mène à des élections dans les quarante jours. Le MR s'y oppose et plaide pour relancer la coalition. <a href="/scenarios/">Les scénarios</a> {% cite "rtbf-1712-direct", "lavenir-1712-partis" %}</li>
+      <li><strong>Le problème budgétaire reste entier.</strong> Selon le gouverneur de la Banque nationale, il faudrait environ 25 milliards pour revenir sous 3 % de déficit, soit deux fois et demie le paquet qui a échoué. <a href="/enjeux/">Les enjeux</a> {% cite "bsignal-1812-wunsch" %}</li>
+      <li><strong>Si l'on vote en 2027,</strong> seule la Chambre serait renouvelée, pour une législature courte qui s'arrêterait en 2029. Après le 31 janvier 2027, on voterait sur papier dans la quasi-totalité de la Flandre. <a href="/voter/">Comment voter</a> {% cite "constitution-chambre", "lavenir-0112-papier" %}</li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <h2>Explorer le dossier</h2>
+    <ul class="cards">
+      <li><a class="card" href="/crise/"><h3>La crise, pas à pas <span class="card-arrow" aria-hidden="true">→</span></h3><p>De la formation de l'Arizona à la nuit du Lambermont : chronologie, causes et versions concurrentes.</p></a></li>
+      <li><a class="card" href="/enjeux/"><h3>Les enjeux <span class="card-arrow" aria-hidden="true">→</span></h3><p>Déficit, dette, indexation, pensions, chômage, fiscalité : ce qui est déjà voté et ce qui reste à trancher.</p></a></li>
+      <li><a class="card" href="/partis/"><h3>Les 12 partis <span class="card-arrow" aria-hidden="true">→</span></h3><p>Présidents, sièges, rôle dans la crise et positions de chaque parti, francophone et néerlandophone.</p></a></li>
+      <li><a class="card" href="/comparer/"><h3>Comparer <span class="card-arrow" aria-hidden="true">→</span></h3><p>Les positions des partis côte à côte, thème par thème, et leurs votes à la Chambre.</p></a></li>
+      <li><a class="card" href="/sondages/"><h3>Les sondages <span class="card-arrow" aria-hidden="true">→</span></h3><p>Ce que disent les dernières enquêtes en Flandre, en Wallonie et à Bruxelles, et comment les lire.</p></a></li>
+      <li><a class="card" href="/scenarios/"><h3>Et maintenant ? <span class="card-arrow" aria-hidden="true">→</span></h3><p>Affaires courantes, article 46 ou 195, date possible du scrutin, relance sans Vooruit : les issues possibles.</p></a></li>
+      <li><a class="card" href="/voter/"><h3>Comment voter <span class="card-arrow" aria-hidden="true">→</span></h3><p>Qui vote, procuration, Belges de l'étranger, vote papier ou électronique, checklist du jour J.</p></a></li>
+      <li><a class="card" href="/systeme-electoral/"><h3>Le système électoral <span class="card-arrow" aria-hidden="true">→</span></h3><p>150 sièges, 11 circonscriptions, seuil de 5 %, méthode D'Hondt : avec un simulateur pour comprendre.</p></a></li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <h2>Les derniers développements</h2>
+    <ol class="timeline prose">
+      {%- for e in chronologie | reverse %}{% if loop.index <= 4 %}
+      <li class="{% if e.important %}is-important{% endif %}">
+        <span class="timeline-date">{{ e.date }}</span>
+        <span class="timeline-title">{{ e.titre }}</span>
+        <p class="timeline-text">{{ e.texte }} {{ e.src | cites | safe }}</p>
+      </li>
+      {%- endif %}{% endfor %}
+    </ol>
+    <p><a href="/crise/#chronologie">Toute la chronologie</a></p>
+  </section>
+
+  <section class="block">
+    <div class="callout callout--warn prose">
+      <span class="callout-title">Ce que l'on ne sait pas encore</span>
+      <p>Au {{ site.updatedLabel }}, il n'y a ni date d'élection officielle, ni liste d'articles à réviser déposée, ni dissolution votée. Les partis n'ont pas encore publié de programme pour 2027 et aucun test électoral n'a été annoncé. Ce site sera mis à jour au fil des étapes ; les informations incertaines sont signalées comme telles.</p>
+      <p><a href="/methode/#a-verifier">Voir la liste des points à vérifier</a></p>
+    </div>
+  </section>
+
+  <section class="block prose">
+    <h2>Un site neutre : notre engagement</h2>
+    <p>Chaque parti est présenté selon la même structure, dans l'ordre alphabétique de son groupe linguistique, sans couleur partisane. Les positions sont attribuées et datées, avec un lien vers leur source. Quand nous n'avons pas trouvé de source, nous l'écrivons plutôt que de deviner. Les propositions faites par un Premier ministre au nom de sa coalition sont distinguées du programme de son parti. <a href="/methode/">Lire notre méthode</a></p>
+  </section>
+</div>

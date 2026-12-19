@@ -1,0 +1,130 @@
+---
+layout: layouts/page.njk
+title: "Comment voter"
+kicker: "Mode d'emploi"
+lead: "Qui vote, comment, où, avec quoi, et que faire si l'on ne peut pas se déplacer. Les règles ci-dessous sont celles des élections fédérales ; vérifiez toujours les instructions officielles dès qu'une date sera fixée."
+description: "Mode d'emploi du vote aux élections fédérales belges : qui peut voter, vote obligatoire, procuration, Belges de l'étranger, vote papier ou électronique, checklist du jour J."
+permalink: /voter/
+toc:
+  - { id: "qui", label: "Qui vote ?" }
+  - { id: "obligatoire", label: "Vote obligatoire" }
+  - { id: "papier", label: "Papier ou électronique" }
+  - { id: "jour-j", label: "Le jour du vote" }
+  - { id: "procuration", label: "Procuration" }
+  - { id: "etranger", label: "Belges de l'étranger" }
+  - { id: "checklist", label: "Ma checklist" }
+---
+
+<div class="callout callout--warn prose">
+  <span class="callout-title">Aucune date n'est encore fixée</span>
+  <p>Au {{ site.updatedLabel }}, il n'y a pas de date d'élection officielle (le 14 ou le 21 mars 2027 sont les plus cités). Avec une campagne de quarante jours et des convocations envoyées environ quinze jours avant, le calendrier sera serré : préparez-vous tôt. <a href="/scenarios/#date">Le point sur la date</a></p>
+</div>
+
+<section class="block prose" id="qui">
+  <h2>Qui vote ?</h2>
+  <ul>
+    <li><strong>Les citoyens belges de 18 ans et plus</strong>, inscrits au registre de la population (art. 61 de la Constitution). {% cite "constitution-senat" %}</li>
+    <li><strong>Pas les jeunes de 16 et 17 ans</strong> : le vote dès 16 ans ne vaut que pour les élections européennes, à la suite d'un arrêt de la Cour constitutionnelle de 2024. Aucun changement n'a été trouvé pour le fédéral. {% cite "curia-35-2024", "chambre-1280" %}</li>
+    <li><strong>Pas les résidents étrangers</strong> : les citoyens de l'Union européenne vivant en Belgique peuvent voter aux élections communales et européennes, les autres résidents étrangers aux communales, mais aucun ne vote aux élections fédérales.</li>
+    <li><strong>Les Belges de l'étranger</strong> inscrits auprès d'un poste consulaire (voir plus bas).</li>
+  </ul>
+  <p>Une élection anticipée ne renouvellerait <strong>que la Chambre des représentants</strong> : pas de vote régional, communautaire ni européen ce jour-là. {% cite "lavenir-1512-pilet" %}</p>
+</section>
+
+<section class="block prose" id="obligatoire">
+  <h2>Le vote est obligatoire</h2>
+  <p>Le vote fédéral est obligatoire et secret (art. 62 de la Constitution). La Flandre a supprimé l'obligation pour ses seules élections locales en 2024 : <strong>pour la Chambre, l'obligation reste valable partout</strong>. {% cite "constitution-senat", "lavenir-flandre-communales" %}</p>
+  <ul>
+    <li>Une première absence non justifiée expose à une réprimande ou à une amende de 40 à 80 €, jusqu'à 200 € en récidive.</li>
+    <li>Quatre absences en quinze ans entraînent la radiation des listes électorales pour dix ans.</li>
+    <li>En pratique, ces sanctions « ne sont pas systématiquement appliquées ».</li>
+    <li>Si vous ne pouvez pas voter, envoyez votre justification au juge de paix de votre canton, ou donnez procuration.</li>
+  </ul>
+  <p>{% cite "parismatch-sanctions", "rtbf-2024-vote" %}</p>
+</section>
+
+<section class="block" id="papier">
+  <h2>Papier ou électronique : ce qui change en 2027</h2>
+  <div class="prose">
+    <p>Le contrat des machines de vote de première génération, utilisées par la plupart des communes flamandes, expire en janvier 2027 et ne sera pas renouvelé. <strong>Après le 31 janvier 2027, on voterait sur papier dans la quasi-totalité de la Flandre</strong>, selon la ministre flamande Hilde Crevits. Le SPF Intérieur a demandé aux communes de s'y préparer. {% cite "lavenir-0112-papier", "rtbf-2011-communes" %}</p>
+  </div>
+  <div class="table-wrap" tabindex="0">
+    <table>
+      <caption>Mode de vote probable en cas d'élection après le 31 janvier 2027 <span class="small">Heures de clôture : règles habituelles, à confirmer par les instructions officielles de 2027.</span></caption>
+      <thead><tr><th scope="col">Où ?</th><th scope="col">Mode de vote</th><th scope="col">Bureaux ouverts</th></tr></thead>
+      <tbody>
+        <tr><td>Wallonie (hors communes germanophones)</td><td>Papier (crayon rouge)</td><td>8 h – 14 h</td></tr>
+        <tr><td>Flandre (quasi-totalité)</td><td>Papier (crayon rouge)</td><td>8 h – 14 h</td></tr>
+        <tr><td>Dix communes flamandes : Bocholt, Bree, Dilsen-Stokkem, Kinrooi, Lennik, Maaseik, Putte, Saint-Trond, Tongres, Wemmel</td><td>Électronique (2<sup>e</sup> génération)</td><td>8 h – 16 h</td></tr>
+        <tr><td>Bruxelles-Capitale</td><td>Électronique (2<sup>e</sup> génération)</td><td>8 h – 16 h</td></tr>
+        <tr><td>Communauté germanophone (9 communes)</td><td>Électronique (2<sup>e</sup> génération)</td><td>8 h – 16 h</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cite">Sources : {% cite "lavenir-0112-papier", "jeminforme", "elections-vote-electronique" %}. L'Avenir mentionne « 17 communes bruxelloises » alors que la Région en compte 19 : vérifiez sur le portail officiel.</p>
+  <p class="prose">Un bureau papier accueille au maximum 800 électeurs, contre 1 000 pour un bureau électronique : il faudra davantage de bureaux, d'isoloirs et d'assesseurs. {% cite "rtbf-2011-communes" %}</p>
+</section>
+
+<section class="block prose" id="jour-j">
+  <h2>Le jour du vote, étape par étape</h2>
+  <ol>
+    <li><strong>Recevez votre convocation</strong> par la poste, au moins quinze jours avant le scrutin. Elle indique votre bureau de vote. En cas de perte, un duplicata peut être demandé à la commune, uniquement dans la semaine qui précède l'élection. {% cite "rtbf-2024-vote" %}</li>
+    <li><strong>Présentez-vous</strong> à votre bureau avec votre convocation et votre carte d'identité. {% cite "rtbf-2024-vote" %}</li>
+    <li><strong>Votez pour une seule liste</strong> : soit en case de tête (vous soutenez l'ordre de la liste), soit pour un ou plusieurs candidats de cette même liste (votes de préférence). Voter pour des candidats de listes différentes rend le vote nul. <a href="/systeme-electoral/#bulletin">Comment le vote est compté</a> {% cite "brochure-2024" %}</li>
+    <li><strong>À Bruxelles</strong>, on choisit d'abord la langue (listes francophones ou néerlandophones) sur la machine ; on peut voter pour n'importe quel parti de l'un des deux groupes. {% cite "jeminforme" %}</li>
+  </ol>
+  <p>Pour les personnes en situation de handicap, le SPF Intérieur publie un document sur l'<a href="https://elections.fgov.be/sites/default/files/inline-files/Accessibilite_des_bureaux_de_vote.pdf" rel="noopener">accessibilité des bureaux de vote</a>. Les assesseurs sont désignés d'office ; ceux qui font défaut s'exposent à des amendes plus élevées que celles des électeurs. {% cite "parismatch-sanctions" %}</p>
+</section>
+
+<section class="block prose" id="procuration">
+  <h2>Je ne peux pas me déplacer : la procuration</h2>
+  <p>On peut donner procuration à un autre électeur, pour <strong>sept motifs</strong> seulement, chacun avec son justificatif : {% cite "jeminforme", "rtbf-2024-vote" %}</p>
+  <div class="table-wrap" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Motif</th><th scope="col">Justificatif</th></tr></thead>
+      <tbody>
+        <tr><td>Maladie ou infirmité</td><td>Certificat médical</td></tr>
+        <tr><td>Raisons professionnelles</td><td>Attestation de l'employeur</td></tr>
+        <tr><td>Activité d'indépendant</td><td>Attestation du bourgmestre</td></tr>
+        <tr><td>Privation de liberté</td><td>Attestation de l'établissement</td></tr>
+        <tr><td>Convictions religieuses</td><td>Attestation de l'autorité religieuse</td></tr>
+        <tr><td>Études</td><td>Attestation de l'établissement d'enseignement</td></tr>
+        <tr><td>Séjour temporaire à l'étranger (raison non professionnelle)</td><td>Attestation du bourgmestre, à demander au plus tard le samedi précédant le scrutin</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li>Un mandataire ne peut détenir <strong>qu'une seule procuration</strong>.</li>
+    <li>Le formulaire diffère selon la région ; il est disponible auprès de la commune et sur le portail officiel.</li>
+    <li>Le mandataire vote d'abord dans son propre bureau, puis dans celui du mandant, avec sa convocation tamponnée, la procuration, le justificatif et sa carte d'identité.</li>
+  </ul>
+</section>
+
+<section class="block prose" id="etranger">
+  <h2>Je vis à l'étranger</h2>
+  <p>Les Belges inscrits auprès d'un poste consulaire choisissent une modalité parmi cinq : {% cite "diplomatie-horsue", "diplomatie-ue" %}</p>
+  <ol>
+    <li>en personne dans leur commune belge de rattachement ;</li>
+    <li>par procuration en Belgique ;</li>
+    <li>en personne au poste consulaire (le mercredi précédant le scrutin, de 13 h à 19 h) ;</li>
+    <li>par procuration au poste consulaire ;</li>
+    <li>par la poste : le matériel est envoyé au plus tôt 24 jours avant le scrutin et doit revenir en Belgique avant la clôture.</li>
+  </ol>
+  <div class="callout callout--warn"><p>Un changement de modalité ne prend effet que le premier jour du quatrième mois qui suit la demande : une demande faite maintenant ne serait probablement pas appliquée à temps pour un scrutin en mars. La date limite d'inscription en cas d'élections anticipées n'a pas été trouvée ; consultez <a href="https://diplomatie.belgium.be/fr/pour-les-belges-letranger/elections/belge-domicilie-en-dehors-de-lunion-europeenne/manieres-de-voter" rel="noopener">le SPF Affaires étrangères</a> dès la dissolution.</p></div>
+</section>
+
+<section class="block prose" id="checklist">
+  <h2>Ma checklist</h2>
+  <p class="small muted">Cochez au fur et à mesure. Vos coches sont enregistrées uniquement sur cet appareil.</p>
+  <ul class="checklist" data-checklist="vote-2027">
+    <li><label><input type="checkbox" id="ck-date"><span>Je connais la date de l'élection (portail officiel elections.fgov.be).</span></label></li>
+    <li><label><input type="checkbox" id="ck-adresse"><span>Mon adresse est à jour à la commune (c'est là que la convocation sera envoyée).</span></label></li>
+    <li><label><input type="checkbox" id="ck-convoc"><span>J'ai reçu ma convocation et repéré mon bureau de vote.</span></label></li>
+    <li><label><input type="checkbox" id="ck-eid"><span>Ma carte d'identité est valide et je sais où elle est.</span></label></li>
+    <li><label><input type="checkbox" id="ck-procu"><span>Si je suis absent·e : j'ai préparé ma procuration et son justificatif.</span></label></li>
+    <li><label><input type="checkbox" id="ck-heure"><span>Je connais les heures d'ouverture (14 h sur papier, 16 h en électronique, à confirmer).</span></label></li>
+    <li><label><input type="checkbox" id="ck-compare"><span>J'ai comparé les positions des partis sur les sujets qui comptent pour moi.</span></label></li>
+    <li><label><input type="checkbox" id="ck-verif"><span>J'ai vérifié les informations douteuses avant de les partager.</span></label></li>
+  </ul>
+  <p><button type="button" class="link-btn" data-checklist-reset="vote-2027" hidden>Tout décocher</button></p>
+</section>

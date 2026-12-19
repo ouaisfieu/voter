@@ -1,0 +1,21 @@
+{
+  "name": "voter",
+  "version": "1.0.0",
+  "description": "Site d'information neutre pour voter en connaissance de cause après la crise politique belge de décembre 2026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "build:pages": "PATH_PREFIX=/voter/ eleventy",
+    "check": "node scripts/check-links.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "markdown-it": "^15.1.1"
+  }
+}

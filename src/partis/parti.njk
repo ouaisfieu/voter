@@ -1,0 +1,113 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: partis
+  size: 1
+  alias: p
+permalink: "/partis/{{ p.slug }}/"
+eleventyComputed:
+  title: "{{ p.sigle }}"
+  description: "{{ p.sigle }} ({{ p.nom }}) : présidence, sièges, rôle dans la crise de décembre 2026, positions et votes à la Chambre."
+---
+{% import "partials/macros.njk" as m %}
+<article class="page">
+  <header class="page-header">
+    <div class="wrap">
+      <p class="kicker"><a href="/partis/">Les partis</a> · {{ m.groupeLabel(p.groupe) }}</p>
+      <div class="party-head">
+        {{ m.badge(p, "lg") }}
+        <div>
+          <h1>{{ p.sigle }}</h1>
+          {% if p.nom != p.sigle %}<p class="lead" style="margin:0">{{ p.nom }}</p>{% endif %}
+        </div>
+      </div>
+      <div class="party-summary">
+        <div class="fact"><span class="fact-label">Présidence</span><span class="fact-value" style="font-size:1.2rem">{{ p.president }}</span><span class="cite">{{ p.presidentNote }} {{ p.presidentSrc | cites | safe }}</span></div>
+        <div class="fact"><span class="fact-label">Au fédéral</span><span class="fact-value" style="font-size:1.2rem">{{ p.statut }}</span><span class="cite">{{ p.groupe2026 }} siège{% if p.groupe2026 > 1 %}s{% endif %} dans son groupe (déduit) · {{ p.sieges2024 }} élu{% if p.sieges2024 > 1 %}s{% endif %} en 2024 ({{ p.voix2024 | pct(2) }} % des voix au national)</span></div>
+        <div class="fact"><span class="fact-label">Dernier sondage (Ipsos, 18/12/2026)</span><span class="fact-value" style="font-size:1.2rem">{% for s in p.sondages %}{{ s.region }} {{ s.valeur | pct }} %{% if not loop.last %}<br>{% endif %}{% endfor %}</span>{% for s in p.sondages %}{% if s.note %}<span class="cite">{{ s.region }} : {{ s.note }}</span>{% endif %}{% endfor %}</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page-body">
+    <section class="block prose">
+      <h2>En bref</h2>
+      <p><strong>Famille politique :</strong> {{ p.famille }}</p>
+      <p>{{ p.profil }} {{ p.profilSrc | cites | safe }}</p>
+      {% if p.figures %}<p><strong>Figures citées dans ce dossier :</strong> {{ p.figures }}</p>{% endif %}
+      <p><strong>Dans les autres gouvernements :</strong> {{ p.regions }}</p>
+    </section>
+
+    <section class="block">
+      <h2>Son rôle dans la crise</h2>
+      <ol class="timeline prose">
+        {%- for e in p.crise %}
+        <li>
+          <span class="timeline-date">{{ e.date }}</span>
+          <p class="timeline-text">{{ e.texte }} {{ e.src | cites | safe }}</p>
+        </li>
+        {%- endfor %}
+      </ol>
+      {% if p.crisePrudence %}
+      <div class="callout callout--warn prose"><span class="callout-title">À prendre avec prudence</span><p>{{ p.crisePrudence }} {% cite "dh-coulisses" %}</p></div>
+      {% endif %}
+    </section>
+
+    <section class="block">
+      <h2>Ses positions, thème par thème</h2>
+      <p class="prose small muted">« ND » : aucune source trouvée dans cette recherche, ce qui ne veut pas dire que le parti n'a pas de position. Les positions de 2024 viennent de deux analyses secondaires des programmes (une analyse syndicale et une analyse d'un cabinet fiscaliste). Aucun parti n'avait publié de programme pour 2027 au {{ site.updatedLabel }}.</p>
+      <div class="table-wrap" tabindex="0">
+        <table>
+          <thead><tr><th scope="col" style="width:28%">Thème</th><th scope="col">Position</th></tr></thead>
+          <tbody>
+            {%- for t in themes %}
+            {%- set pos = p.positions[t.id] %}
+            <tr>
+              <th scope="row">{{ t.titre }}<span class="small muted" style="display:block;font-weight:400">{{ t.question }}</span></th>
+              <td>{% if pos.texte == "ND" %}<span class="muted"><em>ND – non documenté dans nos sources</em></span>{% else %}{{ pos.texte }} {{ pos.src | cites | safe }}{% endif %}</td>
+            </tr>
+            {%- endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Ses votes à la Chambre</h2>
+      <div class="table-wrap" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Texte</th><th scope="col">Date</th><th scope="col">Vote du groupe</th></tr></thead>
+          <tbody>
+            {%- for v in votes.textes %}
+            <tr>
+              <th scope="row">{{ v.titre }}</th>
+              <td>{{ v.date }}</td>
+              <td>{{ m.vote(p.votes[v.id]) }} {{ v.src | cites | safe }}</td>
+            </tr>
+            {%- endfor %}
+          </tbody>
+        </table>
+      </div>
+      <p class="prose small muted">{{ votes.intro }}</p>
+    </section>
+
+    <section class="block prose">
+      <h2>Aller plus loin</h2>
+      <ul>
+        <li><a href="/comparer/">Comparer avec les autres partis</a></li>
+        <li><a href="/sondages/">Voir tous les sondages</a></li>
+        <li><a href="/methode/#a-verifier">Points encore à vérifier</a></li>
+      </ul>
+      <p class="small muted">Cette fiche suit la même structure pour tous les partis. Elle décrit des positions publiques et des votes ; elle ne constitue ni un programme complet ni une recommandation.</p>
+    </section>
+
+    <nav class="block" aria-label="Autres partis">
+      <h2 class="visually-hidden">Autres partis</h2>
+      <p>
+        {%- if pagination.href.previous %}<a href="{{ pagination.href.previous }}">← {{ pagination.page.previous.sigle }}</a>{% endif %}
+        {% if pagination.href.previous and pagination.href.next %} · {% endif %}
+        {%- if pagination.href.next %}<a href="{{ pagination.href.next }}">{{ pagination.page.next.sigle }} →</a>{% endif %}
+      </p>
+    </nav>
+  </div>
+</article>

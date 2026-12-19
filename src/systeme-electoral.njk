@@ -1,0 +1,106 @@
+---
+layout: layouts/page.njk
+title: "Le système électoral"
+kicker: "Comprendre"
+lead: "150 députés, 11 circonscriptions, un seuil de 5 % et la méthode D'Hondt. Comment votre bulletin devient des sièges, puis un gouvernement."
+description: "Fonctionnement des élections à la Chambre en Belgique : circonscriptions, seuil de 5 %, méthode D'Hondt, case de tête et effet dévolutif, formation du gouvernement. Avec un simulateur."
+permalink: /systeme-electoral/
+scripts: ["/assets/js/dhondt.js"]
+toc:
+  - { id: "circonscriptions", label: "Les circonscriptions" }
+  - { id: "bulletin", label: "Le bulletin" }
+  - { id: "dhondt", label: "Seuil et D'Hondt" }
+  - { id: "simulateur", label: "Simulateur" }
+  - { id: "gouvernement", label: "Du vote au gouvernement" }
+---
+{% set circos = [
+  { nom: "Anvers", sieges: 24, region: "Flandre" },
+  { nom: "Flandre orientale", sieges: 20, region: "Flandre" },
+  { nom: "Flandre occidentale", sieges: 16, region: "Flandre" },
+  { nom: "Brabant flamand", sieges: 15, region: "Flandre" },
+  { nom: "Limbourg", sieges: 12, region: "Flandre" },
+  { nom: "Bruxelles-Capitale", sieges: 16, region: "Bruxelles" },
+  { nom: "Hainaut", sieges: 17, region: "Wallonie" },
+  { nom: "Liège", sieges: 14, region: "Wallonie" },
+  { nom: "Namur", sieges: 7, region: "Wallonie" },
+  { nom: "Brabant wallon", sieges: 5, region: "Wallonie" },
+  { nom: "Luxembourg", sieges: 4, region: "Wallonie" }
+] %}
+
+<section class="block" id="circonscriptions">
+  <h2>150 sièges répartis entre 11 circonscriptions</h2>
+  <p class="prose">La Chambre compte 150 députés, élus dans onze circonscriptions : une par province, plus Bruxelles-Capitale. Le nombre de sièges dépend de la population (art. 63 de la Constitution). Voici la répartition utilisée en 2024 ; aucun arrêté la modifiant n'a été trouvé. {% cite "brochure-2024", "constitution-chambre" %}</p>
+  <div class="table-wrap" tabindex="0">
+    <table>
+      <caption>Sièges par circonscription (2024)</caption>
+      <thead><tr><th scope="col">Circonscription</th><th scope="col">Région</th><th scope="col" class="num">Sièges</th></tr></thead>
+      <tbody>
+        {%- for c in circos %}
+        <tr><td>{{ c.nom }}</td><td>{{ c.region }}</td><td class="num">{{ c.sieges }}</td></tr>
+        {%- endfor %}
+        <tr><th scope="row">Total</th><td></td><td class="num"><strong>{{ circos | sumOf("sieges") }}</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="prose small muted">On vote dans la circonscription de son domicile, pour des candidats de cette circonscription. Les électeurs de la Communauté germanophone votent dans la circonscription de Liège.</p>
+</section>
+
+<section class="block prose" id="bulletin">
+  <h2>Le bulletin : une seule liste, en tête ou pour des candidats</h2>
+  <p>On vote pour <strong>une seule liste</strong> : en case de tête, ou pour un ou plusieurs candidats de cette même liste. {% cite "brochure-2024" %}</p>
+  <ul>
+    <li><strong>Vote en case de tête :</strong> vous soutenez la liste dans l'ordre fixé par le parti.</li>
+    <li><strong>Vote de préférence :</strong> votre voix compte pour la liste et pèse sur le choix des élus parmi ses candidats.</li>
+    <li><strong>Effet dévolutif :</strong> les votes en case de tête sont redistribués aux candidats dans l'ordre de la liste, jusqu'à ce qu'ils atteignent le quotient d'éligibilité. Il <strong>reste en vigueur</strong>. Le ministre de l'Intérieur Bernard Quintin a annoncé en février 2026 un projet pour le « neutraliser » (soutenu par le Vlaams Belang ; le PS s'y oppose, Ecolo-Groen n'y est pas favorable), mais sa première lecture a été reportée à janvier. Changer les règles quelques semaines avant un scrutin paraît très improbable (déduction, non sourcée). {% cite "brochure-2024", "chambre-1280", "lavenir-1612-scenario" %}</li>
+  </ul>
+</section>
+
+<section class="block prose" id="dhondt">
+  <h2>Le seuil de 5 % et la méthode D'Hondt</h2>
+  <ol>
+    <li>Seules les listes qui obtiennent <strong>au moins 5 % des votes valables dans la circonscription</strong> participent à la répartition.</li>
+    <li>Le nombre de voix de chaque liste est divisé successivement par 1, 2, 3, 4…</li>
+    <li>Les sièges vont aux plus grands quotients obtenus, jusqu'à épuisement des sièges de la circonscription.</li>
+  </ol>
+  <p>Cette méthode avantage légèrement les grandes listes, surtout dans les petites circonscriptions : avec 4 sièges au Luxembourg, il faut bien plus que 5 % pour en obtenir un. Le seuil explique aussi qu'une liste à 4,78 % à Bruxelles (Team Fouad Ahidar en 2024) n'ait obtenu aucun siège. {% cite "brochure-2024", "wiki-bxl" %}</p>
+</section>
+
+<section class="block" id="simulateur">
+  <h2>Simulateur : de voix en sièges</h2>
+  <p class="prose">Modifiez les voix ou le nombre de sièges pour voir comment la méthode D'Hondt et le seuil de 5 % fonctionnent. Les listes A à F sont <strong>fictives</strong> : ce simulateur est pédagogique et ne constitue pas une projection.</p>
+  <div class="simulator">
+    <p id="dhondt-noscript" class="small muted">Le simulateur nécessite JavaScript. Le principe est expliqué ci-dessus.</p>
+    <form id="dhondt-form" hidden>
+      <div class="sim-grid">
+        <div class="field">
+          <label for="sieges">Sièges à pourvoir</label>
+          <input id="sieges" name="sieges" type="number" min="1" max="40" value="7" inputmode="numeric">
+        </div>
+        <div class="field" style="justify-content:flex-end">
+          <label class="check" style="align-self:flex-start"><input type="checkbox" name="seuil" checked> Appliquer le seuil de 5 %</label>
+        </div>
+      </div>
+      <div class="sim-grid">
+        {%- for l in [{ n: "Liste A", v: 32000 }, { n: "Liste B", v: 24500 }, { n: "Liste C", v: 18000 }, { n: "Liste D", v: 12500 }, { n: "Liste E", v: 7600 }, { n: "Liste F", v: 4400 }] %}
+        <div class="field" data-liste>
+          <label for="liste-{{ loop.index }}">Nom et voix</label>
+          <input type="text" id="liste-{{ loop.index }}" value="{{ l.n }}" aria-label="Nom de la liste {{ loop.index }}">
+          <input type="number" min="0" step="100" value="{{ l.v }}" aria-label="Voix de la liste {{ loop.index }}" inputmode="numeric">
+        </div>
+        {%- endfor %}
+      </div>
+    </form>
+    <div id="dhondt-result" class="sim-result" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="block prose" id="gouvernement">
+  <h2>Du vote au gouvernement</h2>
+  <ol>
+    <li><strong>Résultats :</strong> les sièges sont attribués dans chaque circonscription, puis la nouvelle Chambre se réunit (dans les deux mois selon les résumés de l'article 46, formulation exacte à vérifier). {% cite "constitution-senat" %}</li>
+    <li><strong>Consultations :</strong> le Roi reçoit les présidents de parti et désigne un ou des informateurs, puis un formateur chargé de négocier un accord de coalition.</li>
+    <li><strong>Majorité :</strong> aucun parti n'approche seul les 76 sièges : il faut une coalition. Le gouvernement compte autant de ministres francophones que néerlandophones, le Premier ministre éventuellement excepté (art. 99) ; par usage, la coalition dispose aussi d'une majorité dans chaque groupe linguistique, sans que ce soit une obligation. {% cite "constitution-chambre" %}</li>
+    <li><strong>Confiance :</strong> le gouvernement nommé doit obtenir la confiance de la Chambre (art. 96). {% cite "constitution-chambre" %}</li>
+  </ol>
+  <p>Les formations récentes ont été longues : 541 jours en 2010-2011, 239 jours en 2024-2025. Ecolo-Groen propose de limiter la formation à trois mois, au-delà desquels le Parlement voterait pour poursuivre ou retourner aux urnes. {% cite "lalibre-541", "lavenir-1612-scenario" %}</p>
+</section>

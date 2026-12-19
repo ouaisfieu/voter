@@ -1,0 +1,53 @@
+---
+layout: layouts/page.njk
+title: "S'informer et vérifier"
+kicker: "Ressources"
+lead: "Les sources officielles, les tests électoraux et les outils pour repérer les fausses informations pendant la campagne."
+description: "Où s'informer avant les élections belges : portails officiels, tests électoraux, vérification des faits et conseils contre la désinformation."
+permalink: /s-informer/
+toc:
+  - { id: "officiel", label: "Sources officielles" }
+  - { id: "tests", label: "Tests électoraux" }
+  - { id: "verifier", label: "Vérifier une info" }
+---
+<section class="block" id="officiel">
+  <h2>Les sources officielles</h2>
+  <ul class="cards">
+    <li><a class="card" href="https://elections.fgov.be/" rel="noopener"><h3>elections.fgov.be <span class="card-arrow" aria-hidden="true">↗</span></h3><p>Le portail du SPF Intérieur : date du scrutin, instructions, formulaires de procuration, résultats.</p></a></li>
+    <li><a class="card" href="https://diplomatie.belgium.be/fr/pour-les-belges-letranger/elections/belge-domicilie-en-dehors-de-lunion-europeenne/manieres-de-voter" rel="noopener"><h3>Belges de l'étranger <span class="card-arrow" aria-hidden="true">↗</span></h3><p>Le SPF Affaires étrangères : inscription et modalités de vote depuis l'étranger.</p></a></li>
+    <li><a class="card" href="https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/grondwetFR.pdf" rel="noopener"><h3>La Constitution <span class="card-arrow" aria-hidden="true">↗</span></h3><p>Texte coordonné publié par la Chambre (articles 46, 61 à 65, 195).</p></a></li>
+    <li><a class="card" href="https://www.lachambre.be/" rel="noopener"><h3>La Chambre <span class="card-arrow" aria-hidden="true">↗</span></h3><p>Composition des groupes, comptes rendus des séances et votes nominatifs.</p></a></li>
+    <li><a class="card" href="https://www.senate.be/web/fr/article/942/raw" rel="noopener"><h3>Le Sénat <span class="card-arrow" aria-hidden="true">↗</span></h3><p>Explications sur la déclaration de révision de la Constitution.</p></a></li>
+    <li><a class="card" href="https://www.nbb.be/en/publications-research/publications/economic-and-financial-publications/macroeconomic-projections-belgium" rel="noopener"><h3>Banque nationale <span class="card-arrow" aria-hidden="true">↗</span></h3><p>Projections économiques et budgétaires pour la Belgique.</p></a></li>
+  </ul>
+  <p class="prose">Pour comprendre la procédure en cours, l'explication la plus complète que nous ayons trouvée est celle de Jean Faniel (CRISP) sur l'article 195. {% cite "lavenir-1812-art195" %} Le CRISP (<a href="https://www.crisp.be/" rel="noopener">crisp.be</a>) publie aussi un vocabulaire politique de référence.</p>
+</section>
+
+<section class="block prose" id="tests">
+  <h2>Les tests électoraux</h2>
+  <p>En 2024, plusieurs tests existaient : le « Test électoral » et le « PolitiqueSwipe » de la RTBF, le test de l'UCLouvain, celui de La Libre et le Stemtest de la VRT en Flandre. {% cite "rtbf-test-2024", "rtbf-swipe-2024", "ucl-test-2024", "lalibre-test", "vrt-stemtest-2024" %}</p>
+  <div class="callout callout--warn">
+    <span class="callout-title">Attention aux tests de 2024</span>
+    <p>Ces outils ont été conçus pour un triple scrutin (fédéral, régional, européen) et pour des programmes qui datent de 2024. Pour un scrutin fédéral seul en 2027, de nouvelles éditions seront nécessaires ; aucune n'était annoncée au {{ site.updatedLabel }}.</p>
+  </div>
+  <p>Un test électoral repose sur une sélection de thèmes et une méthode propres à ses auteurs. Il aide à se situer, mais il ne donne pas de consigne de vote. Comparez les résultats de plusieurs tests et lisez les positions détaillées des partis, par exemple dans notre <a href="/comparer/">comparateur</a>.</p>
+</section>
+
+<section class="block prose" id="verifier">
+  <h2>Vérifier une information</h2>
+  <p>Les campagnes courtes favorisent les rumeurs, les montages et les chiffres sortis de leur contexte. Quelques réflexes :</p>
+  <ol>
+    <li><strong>Qui parle ?</strong> Un parti, un syndicat, une organisation patronale ou un média proche d'un parti défend un point de vue. Ce n'est pas un problème, à condition de le savoir.</li>
+    <li><strong>De quand date l'information ?</strong> La situation change vite : une déclaration du 13 décembre peut être contredite le 17.</li>
+    <li><strong>Quelle est la source du chiffre ?</strong> Un déficit « de 5 % » n'a pas le même sens selon l'année, l'institution (BNB ou Commission) et la définition retenue.</li>
+    <li><strong>Un sondage n'est pas un résultat.</strong> Vérifiez l'institut, les dates de terrain, l'échantillon et la marge d'erreur. <a href="/sondages/#precautions">Bien lire un sondage</a></li>
+    <li><strong>Avant de partager,</strong> cherchez si un média de vérification a déjà traité le sujet.</li>
+  </ol>
+  <h3>Outils de vérification</h3>
+  <ul>
+    <li><a href="https://www.rtbf.be/mot-cle/faky" rel="noopener">Faky (RTBF)</a> : plateforme de vérification des faits. {% cite "rtbf-faky" %}</li>
+    <li><a href="https://belux.edmo.eu/?p=368259" rel="noopener">EDMO BELUX</a> : synthèses « DisinfoCheck » sur la désinformation en Belgique et au Luxembourg. {% cite "edmo-belux" %}</li>
+    <li><a href="https://www.police.be/5998/fr/node/28103" rel="noopener">Police fédérale</a> : comment reconnaître les fausses informations. {% cite "police-fakenews" %}</li>
+  </ul>
+  <p class="small muted">D'autres services existent (AFP Factuel, Les Surligneurs, Knack Factcheck…), que nous n'avons pas pu vérifier dans le cadre de cette recherche.</p>
+</section>

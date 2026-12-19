@@ -1,0 +1,9 @@
+[
+  { "id": "fiscalite", "titre": "Fiscalité et contribution des plus riches", "court": "Fiscalité", "question": "Faut-il de nouvelles recettes, et qui doit contribuer ?" },
+  { "id": "indexation", "titre": "Indexation automatique", "court": "Indexation", "question": "Faut-il protéger, limiter ou geler l'indexation des salaires et allocations ?" },
+  { "id": "pensions", "titre": "Pensions", "court": "Pensions", "question": "Âge de la pension, malus et bonus, régimes spéciaux." },
+  { "id": "chomage", "titre": "Chômage limité dans le temps", "court": "Chômage", "question": "Pour ou contre la limitation des allocations de chômage à deux ans ?" },
+  { "id": "sante", "titre": "Soins de santé", "court": "Santé", "question": "Faut-il faire des économies dans les soins de santé ?" },
+  { "id": "sortie", "titre": "Sortie de crise : élections ou relance", "court": "Sortie de crise", "question": "Élections anticipées ou relance d'une coalition (« De Wever II ») ?" },
+  { "id": "constitution", "titre": "Révision de la Constitution et institutions", "court": "Institutions", "question": "Quelle position sur la déclaration de révision (art. 195) et la réforme de l'État ?" }
+]

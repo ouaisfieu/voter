@@ -1,0 +1,10 @@
+{
+  "intro": "Votes à la Chambre sur cinq textes marquants de la législature. « ND » signifie que nos sources ne donnent pas le vote de ce groupe. Pour les pensions et le chômage, les sources indiquent seulement « majorité contre opposition » (avec l'abstention de l'Open Vld/Anders) : le vote de chaque groupe d'opposition est déduit et doit être vérifié dans les comptes rendus de la Chambre.",
+  "textes": [
+    { "id": "nucleaire", "titre": "Abrogation de la loi de sortie du nucléaire", "date": "15/05/2025", "src": ["btimes-nucleaire"] },
+    { "id": "chomage", "titre": "Loi-programme : chômage limité dans le temps", "date": "17-18/07/2025", "src": ["rtbf-chomage-1807"] },
+    { "id": "regroupement", "titre": "Durcissement du regroupement familial", "date": "07/2025", "src": ["rtbf-chomage-1807"] },
+    { "id": "plusvalues", "titre": "Taxe de 10 % sur les plus-values", "date": "03/04/2026", "src": ["dh-plusvalues"] },
+    { "id": "pensions", "titre": "Réforme des pensions", "date": "28-29/05/2026", "src": ["rtbf-pensions"] }
+  ]
+}

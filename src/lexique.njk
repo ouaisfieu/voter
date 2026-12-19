@@ -1,0 +1,19 @@
+---
+layout: layouts/page.njk
+title: "Lexique"
+kicker: "Ressources"
+lead: "Affaires courantes, douzièmes provisoires, case de tête, D'Hondt, saut d'index… Les mots de la crise et du vote, expliqués simplement."
+description: "Lexique de la politique belge et des élections fédérales, pour comprendre la crise de décembre 2026."
+permalink: /lexique/
+---
+<div class="field glossary-search">
+  <label for="lexique-recherche">Chercher un terme</label>
+  <input type="search" id="lexique-recherche" placeholder="Ex. : indexation, D'Hondt…" autocomplete="off">
+  <span id="lexique-compte" class="small muted" role="status" aria-live="polite">{{ lexique.length }} termes</span>
+</div>
+<dl class="glossary">
+  {%- for t in lexique | sort(false, false, "terme") %}
+  <dt id="{{ t.terme | slugify }}" data-terme="{{ (t.terme + ' ' + t.definition) | lower | replace('é','e') | replace('è','e') | replace('ê','e') | replace('à','a') | replace('ç','c') | replace('î','i') | replace('ô','o') | replace('û','u') }}">{{ t.terme }}</dt>
+  <dd>{{ t.definition }}</dd>
+  {%- endfor %}
+</dl>
