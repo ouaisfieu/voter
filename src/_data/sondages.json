@@ -78,10 +78,10 @@
         { "label": "Ipsos, par familles (Bruzz)", "terrain": "12-16/12/2026", "publication": "19/12/2026", "valeurs": { "PTB-PVDA": 19.6, "MR": "17 (libéraux)", "PS": "18,6 (PS-Vooruit)", "Les Engagés": "n.d.", "Ecolo": "n.d.", "DéFI": "n.d." }, "src": ["bruzz-ipsos"] }
       ],
       "notes": [
-        "Les sources divergent sur le PTB-PVDA à Bruxelles en décembre : 24,0 % selon Belga et BX1, 19,6 % selon Bruzz. Pour le PS et le MR, les deux présentations concordent une fois les partis néerlandophones ajoutés ; pour le PTB-PVDA (liste unique), elles ne concordent pas. L'écart n'est pas résolu.",
+        "Les sources divergent sur le PTB-PVDA à Bruxelles en décembre : 24 % selon Belga, BX1 et L'Avenir (19/12), 19,6 % selon Bruzz. Pour le PS et le MR, les deux présentations concordent une fois les partis néerlandophones ajoutés ; pour le PTB-PVDA (liste unique), elles ne concordent pas. L'écart n'est pas résolu.",
         "À Bruxelles, on peut voter pour une liste francophone ou néerlandophone : les partis néerlandophones (Vooruit, Anders, Groen, CD&V, N-VA, VB…) y obtiennent aussi des voix."
       ],
-      "notesSrc": [["bx1-ipsos", "bruzz-ipsos"], ["wiki-bxl"]]
+      "notesSrc": [["bx1-ipsos", "lavenir-1912-ipsos", "bruzz-ipsos"], ["wiki-bxl"]]
     }
   ],
   "precautions": [

@@ -35,7 +35,7 @@ eleventyComputed:
       <p><strong>Famille politique :</strong> {{ p.famille }}</p>
       <p>{{ p.profil }} {{ p.profilSrc | cites | safe }}</p>
       {% if p.figures %}<p><strong>Figures citées dans ce dossier :</strong> {{ p.figures }}</p>{% endif %}
-      <p><strong>Dans les autres gouvernements :</strong> {{ p.regions }}</p>
+      <p><strong>Dans les autres gouvernements :</strong> {{ p.regions }}{% if p.regionsSrc %} {{ p.regionsSrc | cites | safe }}{% endif %}</p>
     </section>
 
     <section class="block">
@@ -70,6 +70,23 @@ eleventyComputed:
           </tbody>
         </table>
       </div>
+    </section>
+
+    <section class="block" id="test">
+      <h2>Ses positions dans le test d'affinité</h2>
+      <p class="prose small muted">Treize affirmations, codées à partir du programme de 2024, du site du parti, de ses votes ou de déclarations. La base de chaque position est indiquée. <a href="/test/">Faire le test</a></p>
+      {%- set lib = test.libelles %}
+      <ul class="pos-list pos-list--parti">
+        {%- for a in test.affirmations %}
+        {%- set q = test.positions[p.slug][a.id] %}
+        {%- set key = "" ~ q.pos %}
+        <li class="pos">
+          <span class="pos-party"><a href="/test/#aff-{{ a.id }}">{{ a.texte }}</a></span>
+          <span class="pos-value">{% if q.pos === none %}<span class="vote vote--nd">Introuvable</span>{% else %}<span class="vote vote--{{ lib.classes[key] }}">{{ lib.avis[key] }}</span>{% endif %}</span>
+          <span class="pos-text">{{ q.texte }} <span class="pos-base">{{ lib.bases[q.base] }}</span> {{ q.src | cites | safe }}</span>
+        </li>
+        {%- endfor %}
+      </ul>
     </section>
 
     <section class="block">

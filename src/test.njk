@@ -1,0 +1,142 @@
+---
+layout: layouts/page.njk
+title: "Test d'affinité"
+kicker: "Mes idées, leurs programmes"
+lead: "Treize affirmations sur les grands débats de la législature. Dites si vous êtes d'accord : le test calcule votre proximité avec chaque parti et vous montre, pour chaque réponse, la position du parti et sa source."
+description: "Test d'affinité politique neutre pour les élections fédérales belges : treize affirmations, positions des douze partis tirées de leurs programmes, avec la source de chaque position."
+permalink: /test/
+scripts: ["/assets/js/test.js"]
+toc:
+  - { id: "test", label: "Faire le test" }
+  - { id: "positions", label: "Toutes les positions" }
+  - { id: "calcul", label: "Comment c'est calculé" }
+---
+{%- set labels = test.libelles.avis -%}
+{%- set classes = test.libelles.classes -%}
+{%- set bases = test.libelles.bases -%}
+{%- set stats = test | testStats -%}
+
+<div class="callout callout--neutral prose">
+  <span class="callout-title">Avant de commencer</span>
+  <p><strong>Ce test n'est pas une consigne de vote.</strong> Il compare vos réponses à des positions publiques, sur treize sujets seulement. Aucun parti n'a encore publié de programme pour un scrutin anticipé : les positions viennent surtout des <strong>programmes de 2024</strong>, complétés par les sites des partis, leurs votes à la Chambre ou des déclarations de leurs dirigeants. La base de chaque position est indiquée. {{ stats.trouvees }} positions sur {{ stats.total }} ont été trouvées ; les {{ stats.inconnues }} autres sont signalées et ne comptent pas dans le calcul.</p>
+  <p class="small muted">Vos réponses restent dans votre navigateur. Rien n'est envoyé ni enregistré ailleurs.</p>
+</div>
+
+<section class="block" id="test" aria-labelledby="test-titre">
+  <h2 id="test-titre">Faire le test</h2>
+  <noscript><p class="callout callout--warn">Le test interactif a besoin de JavaScript. Toutes les positions des partis restent consultables <a href="#positions">plus bas</a>, avec leurs sources.</p></noscript>
+
+  <div id="quiz" class="quiz" hidden>
+    {# Étape 1 : où votez-vous ? #}
+    <form class="quiz-panel" data-step="start" onsubmit="return false">
+      <fieldset class="quiz-region">
+        <legend>Où votez-vous ?</legend>
+        <p class="small muted">Pour la Chambre, on vote pour une liste de sa circonscription. Le test affiche les partis qui s'y présentent habituellement.</p>
+        <label class="quiz-choice"><input type="radio" name="region" value="wallonie"> <span><strong>En Wallonie</strong> <span class="muted">listes francophones et PTB</span></span></label>
+        <label class="quiz-choice"><input type="radio" name="region" value="bruxelles"> <span><strong>À Bruxelles</strong> <span class="muted">listes francophones et néerlandophones</span></span></label>
+        <label class="quiz-choice"><input type="radio" name="region" value="flandre"> <span><strong>En Flandre</strong> <span class="muted">listes néerlandophones et PVDA</span></span></label>
+        <label class="quiz-choice"><input type="radio" name="region" value="tous" checked> <span><strong>Afficher les douze partis</strong></span></label>
+        <p class="small muted">Les électeurs des six communes à facilités de la périphérie bruxelloise peuvent aussi voter pour les listes de Bruxelles.</p>
+      </fieldset>
+      <div class="quiz-actions">
+        <button type="button" class="btn btn-primary" data-action="start">Commencer le test</button>
+        <button type="button" class="btn btn-ghost" data-action="resume" hidden>Reprendre où j'en étais</button>
+      </div>
+    </form>
+
+    {# Étape 2 : les affirmations #}
+    <div class="quiz-panel" data-step="question" hidden>
+      <div class="quiz-progress">
+        <p class="small" id="quiz-count" aria-live="polite"></p>
+        <div class="quiz-progress-track" aria-hidden="true"><span class="quiz-progress-fill"></span></div>
+      </div>
+      <p class="tag tag--accent" id="quiz-theme"></p>
+      <h3 class="quiz-statement" id="quiz-statement" tabindex="-1"></h3>
+      <div class="quiz-context small muted" id="quiz-context"></div>
+      <div class="quiz-answers" role="group" aria-labelledby="quiz-statement">
+        <button type="button" class="btn quiz-answer" data-answer="1">D'accord</button>
+        <button type="button" class="btn quiz-answer" data-answer="0">Neutre</button>
+        <button type="button" class="btn quiz-answer" data-answer="-1">Pas d'accord</button>
+      </div>
+      <label class="check quiz-important"><input type="checkbox" id="quiz-important"> Ce sujet est important pour moi (il compte double)</label>
+      <div class="quiz-nav">
+        <button type="button" class="link-btn" data-action="prev">← Affirmation précédente</button>
+        <button type="button" class="link-btn" data-action="skip">Passer cette affirmation</button>
+      </div>
+    </div>
+
+    {# Étape 3 : résultats #}
+    <div class="quiz-panel" data-step="results" hidden>
+      <h3 id="quiz-results-title" tabindex="-1">Vos résultats</h3>
+      <p class="small muted" id="quiz-summary"></p>
+      <figure class="chart">
+        <figcaption>
+          <p class="chart-title">Accord avec chaque parti</p>
+          <p class="chart-sub">Part des points d'accord sur les affirmations où le parti a une position connue. 100 % = mêmes réponses partout.</p>
+        </figcaption>
+        <ul class="bars" id="quiz-bars"></ul>
+        <div class="chart-axis" aria-hidden="true"><span></span><span><span>0 %</span><span>50 %</span><span>100 %</span></span></div>
+      </figure>
+      <div class="callout callout--warn prose">
+        <p>Un score proche ne veut pas dire « votez pour ce parti ». Treize affirmations ne résument pas un programme, et un parti qui gouverne fait des compromis. Regardez le <a href="#positions">détail des positions</a> et les <a href="/partis/">fiches des partis</a>.</p>
+      </div>
+      <div class="quiz-actions">
+        <button type="button" class="btn btn-primary" data-action="detail">Voir le détail, affirmation par affirmation</button>
+        <button type="button" class="btn btn-ghost" data-action="edit">Modifier mes réponses</button>
+        <button type="button" class="btn btn-ghost" data-action="reset">Effacer et recommencer</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="positions">
+  <h2>Toutes les positions, avec leurs sources</h2>
+  <p class="prose">Pour chaque affirmation : la position de chaque parti, sur quoi elle repose et d'où elle vient. Après le test, votre réponse s'affiche en tête de chaque affirmation et les partis sont marqués selon qu'ils partagent ou non votre avis.</p>
+  <p class="small muted" id="positions-filter-note" hidden></p>
+  <ol class="stmt-list">
+    {%- for a in test.affirmations %}
+    <li class="stmt" id="aff-{{ a.id }}" data-stmt="{{ a.id }}">
+      <details>
+        <summary>
+          <span class="stmt-num">{{ loop.index }}</span>
+          <span class="stmt-head">
+            <span class="stmt-theme">{{ test.themes[a.theme] }}</span>
+            <span class="stmt-text">{{ a.texte }}</span>
+            <span class="stmt-user" hidden></span>
+          </span>
+        </summary>
+        <div class="stmt-body">
+          <p class="small muted">{{ a.contexte }} {{ a.src | cites | safe }}</p>
+          <ul class="pos-list">
+            {%- for p in partis %}
+            {%- set pos = test.positions[p.slug][a.id] %}
+            {%- set key = "" ~ pos.pos %}
+            <li class="pos" data-parti="{{ p.slug }}" data-groupe="{{ p.groupe }}" data-pos="{{ pos.pos if pos.pos !== none else 'nd' }}">
+              <span class="pos-party"><a href="/partis/{{ p.slug }}/">{{ p.sigle }}</a></span>
+              <span class="pos-value">{% if pos.pos === none %}<span class="vote vote--nd">Introuvable</span>{% else %}<span class="vote vote--{{ classes[key] }}">{{ labels[key] }}</span>{% endif %}<span class="pos-match" hidden></span></span>
+              <span class="pos-text">{{ pos.texte }} <span class="pos-base">{{ bases[pos.base] }}</span> {{ pos.src | cites | safe }}</span>
+            </li>
+            {%- endfor %}
+          </ul>
+        </div>
+      </details>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="block prose" id="calcul">
+  <h2>Comment c'est calculé</h2>
+  <ul>
+    <li><strong>Le codage.</strong> Pour chaque affirmation, la position de chaque parti est codée « d'accord », « nuancé » ou « pas d'accord » à partir de la source citée. « Nuancé » signifie que le parti soutient une version partielle de l'affirmation (par exemple, une interdiction limitée aux fonctions d'autorité).</li>
+    <li><strong>Les points.</strong> Même réponse que le parti : 2 points. Un écart d'un cran (par exemple « d'accord » contre « nuancé ») : 1 point. Réponses opposées : 0 point. Un sujet marqué important compte double.</li>
+    <li><strong>Le score.</strong> Points obtenus divisés par le maximum possible, sur les seules affirmations auxquelles vous avez répondu et où la position du parti est connue. Le nombre d'affirmations comparées est affiché pour chaque parti.</li>
+    <li><strong>Neutre.</strong> Répondre « neutre » vous rapproche des partis nuancés et vous place à mi-chemin des autres. Passer une affirmation la retire du calcul.</li>
+    <li><strong>Programme ou actes ?</strong> Le programme de 2024 prime. Quand il ne dit rien, nous retenons le site du parti, puis son vote à la Chambre, puis une déclaration de son dirigeant. Quand un parti a voté autrement que son programme, souvent par compromis de coalition, la fiche le précise.</li>
+    <li><strong>Les sources externes.</strong> Une partie des positions vient d'analyses de programmes publiées par l'agence Belga, des syndicats (CNE) ou la presse. Ces résumés peuvent simplifier : sur le cannabis, trois d'entre eux contredisaient les programmes du PS, d'Ecolo et du PTB, que nous avons donc suivis.</li>
+    <li><strong>Les limites.</strong> Treize affirmations ne couvrent pas tout (santé, enseignement, logement, mobilité relèvent en grande partie des Régions et Communautés). Les positions évolueront avec les programmes de la prochaine campagne : ce test sera mis à jour quand ils seront publiés.</li>
+  </ul>
+  <p>Une position vous semble mal codée ? <a href="{{ site.repo }}/issues" rel="noopener">Signalez-le</a> avec la source : chaque correction est publique.</p>
+</section>
+
+<script type="application/json" id="test-data">{{ test | testPayload(partis) | jsonScript | safe }}</script>
